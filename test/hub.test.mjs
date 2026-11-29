@@ -39,7 +39,7 @@ test('改宿主文件是中等注意，非官方代理仍是高注意', () => {
   assert.equal(proxy.riskLevel, 'high-caution');
 });
 
-test('discover --dry-run 与 renderHubDocs 能校验 registry.json 并生成中文文档', async () => {
+test('discover --dry-run 与 renderHubDocs 能校验 registry.json 并生成中英文档', async () => {
   const dry = await runDiscovery({ dryRun: true });
   assert.equal(dry.dryRun, true);
   assert.ok(dry.knownCount >= 20);
@@ -50,12 +50,17 @@ test('discover --dry-run 与 renderHubDocs 能校验 registry.json 并生成中�
   assert.ok(existsSync(join(HUB_ROOT, 'README.md')));
   assert.ok(existsSync(join(HUB_ROOT, 'categories/monitor-quota.md')));
   const readme = readFileSync(join(HUB_ROOT, 'README.md'), 'utf8');
-  assert.ok(readme.includes('Antigravity 插件与扩展中文聚合中心'));
-  assert.ok(readme.includes('Lumidarin/agy-capsule'));
-  assert.ok(readme.includes('失效条目'));
-  const missingSection = readme.slice(readme.indexOf('失效条目'));
+  const readmeZh = readFileSync(join(HUB_ROOT, 'README.zh.md'), 'utf8');
+  assert.ok(readme.includes('Awesome Antigravity Hub'));
+  assert.ok(readme.includes('README.zh.md'));
+  assert.ok(readme.includes('https://github.com/Lumidarin/agy-capsule'));
+  assert.ok(readmeZh.includes('[English](README.md)'));
+  assert.ok(readmeZh.includes('https://github.com/Lumidarin/agy-capsule'));
+  assert.ok(readmeZh.includes('失效条目'));
+  const missingSection = readmeZh.slice(readmeZh.indexOf('失效条目'));
   assert.ok(missingSection.includes('coderabbitai/antigravity-plugin'));
   assert.equal(missingSection.includes('★'), false);
+  assert.ok(existsSync(join(HUB_ROOT, 'categories/zh/monitor-quota.md')));
 });
 
 test('每日收集状态只统计收件箱，不把候选算进正式目录', () => {

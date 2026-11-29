@@ -1,9 +1,7 @@
-# CLI 终端状态栏
+# CLI status line
 
-面向 Antigravity CLI（agy）的终端状态行与辅助工具。
+Status line and helpers for the Antigravity CLI (agy).
 
-| 项目 | 适配端 | 安全评级 | 风险标签 | 简介 |
-| :--- | :--- | :--- | :--- | :--- |
-| [agy-capsule-cli](https://github.com/Lumidarin/agy-capsule-cli)（★ 3） | CLI | 🟢 纯本地只读 | `纯本地` | 面向 Antigravity CLI（agy）的可定制终端 statusline 工具，支持显示上下文占用、缓存状态与当前模型配额。 |
+- [agy-capsule-cli](https://github.com/Lumidarin/agy-capsule-cli) — Status line for the Antigravity CLI (agy): context use, cache state, and the current model's quota. `Local · CLI`
 
-[返回总览](../README.md)
+[Back to the list](../README.md)

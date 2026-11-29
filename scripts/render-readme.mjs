@@ -1,38 +1,13 @@
-// 读取 data/registry.json 并自动渲染中文 README.md 与分目录索引 categories/*.md。
+// 按语言表渲染 README.md、README.zh.md 和分类页。正文随 registry 生成，不手改。
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { CATEGORIES, FLAG_TEXT, RISK_BADGE, TARGET_TEXT } from './labels.mjs';
+import { CATEGORY_ORDER, LOCALES, summaryFor } from './locales.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
-export { CATEGORIES };
-
 export function isUnavailable(item) {
   return item?.unavailable === true;
-}
-
-function renderTable(items) {
-  const header = '| 项目 | 适配端 | 安全评级 | 风险标签 | 简介 |\n| :--- | :--- | :--- | :--- | :--- |';
-  const rows = items.map((item) => {
-    const link = `[${item.name}](${item.repo})`;
-    const targets = (item.targets || []).map((t) => TARGET_TEXT[t] || t).join(' / ');
-    const badge = RISK_BADGE[item.riskLevel] || item.riskLevel;
-    const flags = (item.riskFlags || []).map((f) => `\`${FLAG_TEXT[f] || f}\``).join(' ');
-    const starsText = typeof item.stars === 'number' && !isUnavailable(item) ? `（★ ${item.stars}）` : '';
-    return `| ${link}${starsText} | ${targets} | ${badge} | ${flags} | ${item.summaryZh} |`;
-  });
-  return [header, ...rows].join('\n');
-}
-
-function renderUnavailable(items) {
-  if (!items.length) return '';
-  const header = '| 项目 | 标识 | 说明 |\n| :--- | :--- | :--- |';
-  const rows = items.map((item) => {
-    const reason = item.unavailableReason === 'github-404' ? 'GitHub 仓库不存在（404），不显示 Star' : '仓库已失效，不显示 Star';
-    return `| [${item.name}](${item.repo}) | \`${item.id}\` | ${reason} |`;
-  });
-  return `## 失效条目\n\n以下仓库在同步时无法访问，不计入上面的分类数量，也不显示 Star。\n\n${[header, ...rows].join('\n')}\n\n---\n\n`;
 }
 
 function readSite(rootDir) {
@@ -43,71 +18,145 @@ function readSite(rootDir) {
   }
 }
 
+function languageLine(locale) {
+  return LOCALES.map((item) => (item.code === locale.code ? item.label : `[${item.label}](${item.readme})`)).join(' | ');
+}
+
+function targetsOf(item, locale) {
+  return (item.targets || []).map((target) => locale.targets[target] || target).join(', ');
+}
+
+function riskShort(item, locale) {
+  return locale.risk[item.riskLevel]?.short || item.riskLevel || locale.strings.unrated;
+}
+
+function bullet(item, locale) {
+  const summary = summaryFor(item, locale.code).replace(/\s+/g, ' ');
+  const meta = [riskShort(item, locale), targetsOf(item, locale)].filter(Boolean).join(' · ');
+  return `- [${item.name}](${item.repo}) — ${summary} \`${meta}\``;
+}
+
+function fill(template, values) {
+  return template.replace(/\{(\w+)\}/g, (_, key) => values[key] ?? '');
+}
+
+function section(id, title, level = 2) {
+  return `<a id="${id}"></a>\n\n${'#'.repeat(level)} ${title}`;
+}
+
+function siteHome(pagesUrl, locale) {
+  if (!pagesUrl) return '';
+  const base = String(pagesUrl).replace(/\/$/, '');
+  return locale.siteDir ? `${base}/${locale.siteDir}/` : `${base}/`;
+}
+
+export function renderLocaleReadme(locale, { active, missing, site }) {
+  const text = locale.strings;
+  const used = CATEGORY_ORDER.filter((id) => active.some((item) => item.category === id));
+  const toc = [
+    `- [${text.riskHeading}](#risk)`,
+    `- [${text.catalogHeading}](#catalog)`,
+    ...used.map((id) => `  - [${locale.categories[id].title}](#${id})`),
+    `- [${text.unavailableHeading}](#unavailable)`,
+    `- [${text.howHeading}](#how)`,
+    `- [${text.disclaimerHeading}](#disclaimer)`,
+  ].join('\n');
+  const sections = used.map((id) => {
+    const category = locale.categories[id];
+    const rows = active
+      .filter((item) => item.category === id)
+      .slice()
+      .sort((a, b) => (b.stars || 0) - (a.stars || 0) || String(a.name).localeCompare(String(b.name)))
+      .map((item) => bullet(item, locale));
+    return `${section(id, category.title, 3)}\n\n${category.desc}\n\n${rows.join('\n')}`;
+  }).join('\n\n');
+  const unavailable = missing.length
+    ? missing.map((item) => {
+      const reason = item.unavailableReason === 'github-404' ? text.unavailable404 : text.unavailableOther;
+      return `- [${item.name}](${item.repo}) — \`${item.id}\`. ${reason}`;
+    }).join('\n')
+    : text.missing;
+  const links = [
+    `[${text.dataLink}](./data/registry.json)`,
+    site.pagesUrl ? `[${text.siteLink}](${siteHome(site.pagesUrl, locale)})` : '',
+  ].filter(Boolean).join(' · ');
+  return `# ${text.title}
+
+${languageLine(locale)}
+
+${text.tagline}
+
+${fill(text.countLine, { active: String(active.length), missing: String(missing.length) })} ${links}
+
+${text.listingNote}
+
+${text.starNote}
+
+${section('contents', text.contents)}
+
+${toc}
+
+${section('risk', text.riskHeading)}
+
+${text.riskIntro}
+
+| ${locale.code === 'zh' ? '标签' : 'Label'} | ${locale.code === 'zh' ? '含义' : 'Meaning'} |
+| :--- | :--- |
+${Object.entries(locale.risk).map(([, value]) => `| ${value.short} | ${value.detail} |`).join('\n')}
+
+${section('catalog', text.catalogHeading)}
+
+${sections}
+
+${section('unavailable', text.unavailableHeading)}
+
+${text.unavailableIntro}
+
+${unavailable}
+
+${section('how', text.howHeading)}
+
+${text.howBody}
+
+${section('disclaimer', text.disclaimerHeading)}
+
+${text.disclaimer}
+`;
+}
+
 export function renderHubDocs(rootDir = ROOT) {
   const registry = JSON.parse(readFileSync(join(rootDir, 'data/registry.json'), 'utf8'));
   const site = readSite(rootDir);
   const items = registry.items || [];
   const active = items.filter((item) => !isUnavailable(item));
   const missing = items.filter((item) => isUnavailable(item));
-  const catDir = join(rootDir, 'categories');
-  mkdirSync(catDir, { recursive: true });
+  for (const locale of LOCALES) {
+    writeFileSync(join(rootDir, locale.readme), renderLocaleReadme(locale, { active, missing, site }), 'utf8');
+    for (const id of CATEGORY_ORDER) {
+      const matched = active.filter((item) => item.category === id);
+      if (!matched.length) continue;
+      const dir = locale.siteDir ? join(rootDir, 'categories', locale.siteDir) : join(rootDir, 'categories');
+      mkdirSync(dir, { recursive: true });
+      const page = `# ${locale.categories[id].title}
 
-  const sections = [];
-  const tocLines = [];
+${locale.categories[id].desc}
 
-  for (const cat of CATEGORIES) {
-    const matched = active.filter((item) => item.category === cat.id);
-    if (!matched.length) continue;
-    tocLines.push(`- [${cat.title}](./categories/${cat.file})（${matched.length} 个）— ${cat.desc}`);
-    const table = renderTable(matched);
-    sections.push(`## ${cat.title}\n\n${cat.desc}\n\n${table}`);
-    const catDoc = `# ${cat.title}\n\n${cat.desc}\n\n${table}\n\n[返回总览](../README.md)\n`;
-    writeFileSync(join(catDir, cat.file), catDoc, 'utf8');
-  }
+${matched
+  .slice()
+  .sort((a, b) => (b.stars || 0) - (a.stars || 0) || String(a.name).localeCompare(String(b.name)))
+  .map((item) => bullet(item, locale))
+  .join('\n')}
 
-  const readme = `# Antigravity 插件与扩展中文聚合中心（awesome-antigravity-hub）
-
-一个面向 **Google Antigravity** 生态的**全形态、自动化追踪、带静态安全风险评级**的中文插件聚合仓库，统一覆盖原生 \`plugin.json\` / Sidecar、Standalone IDE 扩展（Open VSX）、CLI 工具以及 \`SKILL.md\` 技能库。
-
-> 共收录 **${active.length}** 个仍可访问的项目${missing.length ? `，另有 **${missing.length}** 个仓库已失效` : ''} · 数据源：[data/registry.json](./data/registry.json)${site.pagesUrl ? ` · 公开站点：${site.pagesUrl}` : ''}
-
----
-
-## 安全评级图例
-
-- ${RISK_BADGE.safe}：无外部请求、不改 Antigravity 本体文件、不开启调试端口
-- ${RISK_BADGE['low-caution']}：包含常规外网 API 调用或执行受控本地 CLI 命令
-- ${RISK_BADGE['medium-caution']}：需要开启本地 CDP 调试端口，或会修补客户端本地文件
-- ${RISK_BADGE['high-caution']}：涉及非官方认证或协议代理，可能随更新失效或触及风控，仅供学习研究
-
----
-
-## 分类导航
-
-${tocLines.join('\n')}
-
----
-
-${sections.join('\n\n---\n\n')}
-
----
-
-${renderUnavailable(missing)}
-## 自动化收录与安全审计机制
-
-- **每日收集**：[scripts/daily.mjs](./scripts/daily.mjs) 同步 Star、Fork、最近推送、Release、近 30 天提交和 Open VSX 下载，把当天数字写入 [data/history/](./data/history)，并把 GitHub / Open VSX 新候选合并进 [data/inbox.json](./data/inbox.json)。候选不自动进入正式目录。接口失败时保留原数字，不把缺失写成 0。
-- **审核命令**：[scripts/review.mjs](./scripts/review.mjs) 的 \`list\` / \`reject\` / \`promote\`。\`promote\` 只做浅克隆和静态扫描，不执行候选仓库里的代码。
-- **静态安全扫描**：[scripts/audit.mjs](./scripts/audit.mjs) 在不执行第三方代码的前提下识别插件清单类型，并静态打标风险标签。
-- **人工收录**：\`promote\` 写入 [data/registry.json](./data/registry.json) 后渲染本页和静态站。社区投稿走 [插件投稿模板](./.github/ISSUE_TEMPLATE/submit-plugin.yml)。维护者可在 Issue 评论 \`/promote\` 或 \`/reject 原因\`。
-- **公开站点**：Actions 按正式目录生成总览、六张榜和详情页，发布到 GitHub Pages。未审核收件箱不进站点。周增量要有至少 7 天前的快照，否则页面写「窗口不足」。
+[${locale.strings.back}](${locale.siteDir ? `../../${locale.readme}` : `../${locale.readme}`})
 `;
-
-  writeFileSync(join(rootDir, 'README.md'), readme, 'utf8');
-  return { total: active.length, unavailable: missing.length, categories: tocLines.length };
+      writeFileSync(join(dir, `${id}.md`), page, 'utf8');
+    }
+  }
+  return { total: active.length, unavailable: missing.length, categories: CATEGORY_ORDER.filter((id) => active.some((item) => item.category === id)).length, locales: LOCALES.map((locale) => locale.code) };
 }
 
 const isCli = process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url;
 if (isCli) {
   const res = renderHubDocs(ROOT);
-  console.log(`已渲染 README.md 与 ${res.categories} 个分类文档（共 ${res.total} 个项目）`);
+  console.log(`已渲染 ${res.locales.join('、')} README 与 ${res.categories} 个分类（${res.total} 个可访问项目）`);
 }

@@ -74,12 +74,18 @@ test('站点在窗口不足时写明，并且不渲染收件箱', () => {
   writeSnapshot(join(root, 'data/history'), registry, '2026-11-29');
   renderSite(root);
   const rankings = readFileSync(join(root, 'docs/rankings/index.html'), 'utf8');
+  const rankingsZh = readFileSync(join(root, 'docs/zh/rankings/index.html'), 'utf8');
   const detail = readFileSync(join(root, 'docs/p/a/plugin/index.html'), 'utf8');
+  const detailZh = readFileSync(join(root, 'docs/zh/p/a/plugin/index.html'), 'utf8');
   const plugins = readFileSync(join(root, 'docs/plugins.json'), 'utf8');
-  assert.match(rankings, /窗口不足/);
-  assert.match(rankings, /安全关注榜/);
+  assert.match(rankings, /Not enough history/);
+  assert.match(rankings, /href="\.\.\/zh\/rankings\/index\.html"/);
+  assert.match(rankingsZh, /窗口不足/);
+  assert.match(rankingsZh, /风险/);
   assert.equal(rankings.includes('不该出现'), false);
-  assert.match(detail, /未执行该仓库代码/);
+  assert.equal(rankingsZh.includes('不该出现'), false);
+  assert.match(detail, /was not executed/);
+  assert.match(detailZh, /未执行该仓库代码/);
   assert.match(plugins, /a\/plugin/);
 });
 
