@@ -54,12 +54,14 @@ test('discover --dry-run 与 renderHubDocs 能校验 registry.json 并生成中�
   assert.ok(readme.includes('Awesome Antigravity Hub'));
   assert.ok(readme.includes('README.zh.md'));
   assert.ok(readme.includes('https://github.com/Lumidarin/agy-capsule'));
+  assert.match(readme, /img\.shields\.io\/github\/stars\/Lumidarin\/agy-capsule/);
   assert.ok(readmeZh.includes('[English](README.md)'));
   assert.ok(readmeZh.includes('https://github.com/Lumidarin/agy-capsule'));
+  assert.match(readmeZh, /img\.shields\.io\/badge\//);
   assert.ok(readmeZh.includes('失效条目'));
-  const missingSection = readmeZh.slice(readmeZh.indexOf('失效条目'));
+  const missingSection = readmeZh.slice(readmeZh.indexOf('## 失效条目'));
   assert.ok(missingSection.includes('coderabbitai/antigravity-plugin'));
-  assert.equal(missingSection.includes('★'), false);
+  assert.equal(missingSection.includes('img.shields.io/github/stars'), false);
   assert.ok(existsSync(join(HUB_ROOT, 'categories/zh/monitor-quota.md')));
 });
 

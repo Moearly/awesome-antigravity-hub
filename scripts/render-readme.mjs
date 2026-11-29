@@ -26,14 +26,75 @@ function targetsOf(item, locale) {
   return (item.targets || []).map((target) => locale.targets[target] || target).join(', ');
 }
 
+const RISK_COLOR = {
+  safe: '2da44e',
+  'low-caution': '0969da',
+  'medium-caution': 'd4a017',
+  'high-caution': 'cf222e',
+};
+
 function riskShort(item, locale) {
   return locale.risk[item.riskLevel]?.short || item.riskLevel || locale.strings.unrated;
 }
 
+function shieldPath(value) {
+  return encodeURIComponent(String(value).replaceAll('-', '--').replaceAll('_', '__').replaceAll(' ', '_'));
+}
+
+function staticBadge(label, message, color) {
+  const url = `https://img.shields.io/badge/${shieldPath(label)}-${shieldPath(message)}-${color}?style=flat-square`;
+  return `![${label}: ${message}](${url})`;
+}
+
+function githubParts(repo) {
+  const match = String(repo || '').match(/github\.com\/([^/\s]+)\/([^/\s#?]+)/i);
+  if (!match) return null;
+  return { owner: match[1], name: match[2].replace(/\.git$/, '') };
+}
+
+function statBadges(item) {
+  const gh = githubParts(item.repo);
+  if (!gh) return '';
+  const parts = [];
+  if (typeof item.stars === 'number') {
+    parts.push(`![stars](https://img.shields.io/github/stars/${gh.owner}/${gh.name}?style=flat-square)`);
+  }
+  if (typeof item.forks === 'number') {
+    parts.push(`![forks](https://img.shields.io/github/forks/${gh.owner}/${gh.name}?style=flat-square)`);
+  }
+  if (typeof item.openvsxDownloads === 'number') {
+    parts.push(staticBadge('Open VSX', String(item.openvsxDownloads), '0969da'));
+  }
+  parts.push(`![last commit](https://img.shields.io/github/last-commit/${gh.owner}/${gh.name}?style=flat-square)`);
+  return parts.join(' ');
+}
+
+function labelBadges(item, locale) {
+  const text = locale.strings;
+  const form = targetsOf(item, locale) || locale.missing;
+  const category = locale.categories[item.category]?.title || item.category || text.unrated;
+  return [
+    staticBadge(text.badgeRisk, riskShort(item, locale), RISK_COLOR[item.riskLevel] || '8b949e'),
+    staticBadge(text.badgeForm, form, '57606a'),
+    staticBadge(text.badgeCategory, category, '0f6b4c'),
+  ].join(' ');
+}
+
 function bullet(item, locale) {
   const summary = summaryFor(item, locale.code).replace(/\s+/g, ' ');
-  const meta = [riskShort(item, locale), targetsOf(item, locale)].filter(Boolean).join(' · ');
-  return `- [${item.name}](${item.repo}) — ${summary} \`${meta}\``;
+  return `- [${item.name}](${item.repo}) ${statBadges(item)}\n\n  ${labelBadges(item, locale)} ${summary}`;
+}
+
+function catalogBadges(locale, { activeCount, missingCount, updatedAt, site }) {
+  const text = locale.strings;
+  const home = siteHome(site.pagesUrl, locale) || '#catalog';
+  const date = String(updatedAt || '').slice(0, 10) || locale.missing;
+  const link = (label, message, color) => `[${staticBadge(label, message, color)}](${home})`;
+  return [
+    link(text.activeStat, String(activeCount), '0f6b4c'),
+    link(text.missingStat, String(missingCount), '8b949e'),
+    link(text.asOf, date, '0969da'),
+  ].join(' ');
 }
 
 function fill(template, values) {
@@ -50,7 +111,7 @@ function siteHome(pagesUrl, locale) {
   return locale.siteDir ? `${base}/${locale.siteDir}/` : `${base}/`;
 }
 
-export function renderLocaleReadme(locale, { active, missing, site }) {
+export function renderLocaleReadme(locale, { active, missing, site, updatedAt }) {
   const text = locale.strings;
   const used = CATEGORY_ORDER.filter((id) => active.some((item) => item.category === id));
   const toc = [
@@ -86,11 +147,11 @@ ${languageLine(locale)}
 
 ${text.tagline}
 
+${catalogBadges(locale, { activeCount: active.length, missingCount: missing.length, updatedAt, site })}
+
 ${fill(text.countLine, { active: String(active.length), missing: String(missing.length) })} ${links}
 
 ${text.listingNote}
-
-${text.starNote}
 
 ${section('contents', text.contents)}
 
@@ -131,7 +192,7 @@ export function renderHubDocs(rootDir = ROOT) {
   const active = items.filter((item) => !isUnavailable(item));
   const missing = items.filter((item) => isUnavailable(item));
   for (const locale of LOCALES) {
-    writeFileSync(join(rootDir, locale.readme), renderLocaleReadme(locale, { active, missing, site }), 'utf8');
+    writeFileSync(join(rootDir, locale.readme), renderLocaleReadme(locale, { active, missing, site, updatedAt: registry.updatedAt }), 'utf8');
     for (const id of CATEGORY_ORDER) {
       const matched = active.filter((item) => item.category === id);
       if (!matched.length) continue;
