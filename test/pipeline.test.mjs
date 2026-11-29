@@ -69,7 +69,7 @@ test('站点在窗口不足时写明，并且不渲染收件箱', () => {
     }],
   };
   writeFileSync(join(root, 'data/registry.json'), JSON.stringify(registry), 'utf8');
-  writeFileSync(join(root, 'data/site.json'), '{}', 'utf8');
+  writeFileSync(join(root, 'data/site.json'), JSON.stringify({ repository: 'https://github.com/Moearly/awesome-antigravity-hub' }), 'utf8');
   writeFileSync(join(root, 'data/inbox.json'), JSON.stringify({ candidates: [{ id: 'secret/inbox', description: '不该出现' }] }), 'utf8');
   writeSnapshot(join(root, 'data/history'), registry, '2026-11-29');
   renderSite(root);
@@ -82,7 +82,10 @@ test('站点在窗口不足时写明，并且不渲染收件箱', () => {
   const plugins = readFileSync(join(root, 'docs/plugins.json'), 'utf8');
   assert.match(home, /type="search"/);
   assert.match(home, /class="stat-grid"/);
+  assert.match(home, /<a class="stat"/);
+  assert.match(home, /https:\/\/github\.com\/Moearly\/awesome-antigravity-hub/);
   assert.match(home, /Static scan/);
+  assert.equal(home.includes('secret/inbox'), false);
   assert.match(homeZh, /已静态核验/);
   assert.equal(home.includes('不该出现'), false);
   assert.equal(homeZh.includes('不该出现'), false);

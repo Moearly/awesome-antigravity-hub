@@ -59,6 +59,15 @@ footer { margin-top: 28px; background: #e7f0ea; border-top: 1px solid var(--line
 .footer-inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 28px 0 40px; }
 .footer-inner h2 { margin-top: 0; font-size: 1rem; }
 .footer-inner a { display: block; margin: 4px 0; }
+.stat { color: inherit; text-decoration: none; display: block; }
+.stat:hover { border-color: var(--accent); }
+.chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.toolbar select, .board-tabs button, main button { font: inherit; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 8px 12px; }
+.board-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.board-tabs button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.actions, .card-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.card-actions { margin-top: 8px; }
 @media (max-width: 800px) {
   .stat-grid, .footer-inner { grid-template-columns: 1fr 1fr; }
 }
@@ -133,9 +142,18 @@ function languageNav(locale, pageRel) {
   }).join('');
 }
 
+function repoBase(repository) {
+  return String(repository || '').replace(/\/$/, '');
+}
+
+function repoFile(repository, path) {
+  const base = repoBase(repository);
+  return base ? `${base}/blob/main/${path}` : '';
+}
+
 function submitHref(repository) {
-  if (!repository) return '';
-  return `${String(repository).replace(/\/$/, '')}/issues/new?template=submit-plugin.yml`;
+  const base = repoBase(repository);
+  return base ? `${base}/issues/new?template=submit-plugin.yml` : '';
 }
 
 function navLink(pageRel, locale, rel, label) {
@@ -150,6 +168,12 @@ function page({ locale, pageRel, title, body, pagesUrl, repository }) {
   }).filter(Boolean).join('\n  ');
   const xDefault = absolutePage(pagesUrl, pageFile(LOCALES[0], pageRel.slice(sitePrefix(locale).length)));
   const submit = submitHref(repository);
+  const base = repoBase(repository);
+  const github = base ? `<a href="${escapeHtml(base)}">${escapeHtml(text.navGithub)}</a>` : '';
+  const readme = repoFile(repository, locale.readme);
+  const registryFile = repoFile(repository, 'data/registry.json');
+  const triageFile = repoFile(repository, 'data/inbox-triage.md');
+  const dailyWorkflow = base ? `${base}/actions/workflows/daily.yml` : '';
   return `<!DOCTYPE html>
 <html lang="${locale.htmlLang}">
 <head>
@@ -169,6 +193,7 @@ function page({ locale, pageRel, title, body, pagesUrl, repository }) {
     ${navLink(pageRel, locale, 'rankings/index.html', text.navRank)}
     ${navLink(pageRel, locale, 'categories/index.html', text.navCategories)}
     <a href="${relLink(pageRel, 'plugins.json')}">${escapeHtml(text.navData)}</a>
+    ${github}
     ${submit ? `<a class="submit" href="${escapeHtml(submit)}">${escapeHtml(text.navSubmit)}</a>` : ''}
   </nav>
   <div class="lang">${languageNav(locale, pageRel)}</div>
@@ -191,6 +216,11 @@ ${body}
   </div>
   <div>
     <h2>${escapeHtml(text.footerData)}</h2>
+    ${github}
+    ${readme ? `<a href="${escapeHtml(readme)}">${escapeHtml(text.readmeLink)}</a>` : ''}
+    ${registryFile ? `<a href="${escapeHtml(registryFile)}">${escapeHtml(text.dataLink)}</a>` : ''}
+    ${triageFile ? `<a href="${escapeHtml(triageFile)}">${escapeHtml(text.triageLink)}</a>` : ''}
+    ${dailyWorkflow ? `<a href="${escapeHtml(dailyWorkflow)}">${escapeHtml(text.dailyWorkflow)}</a>` : ''}
     <a href="${relLink(pageRel, 'plugins.json')}">${escapeHtml(text.navData)}</a>
     <p>${escapeHtml(text.footer)}</p>
   </div>
@@ -230,11 +260,13 @@ function pluginCard(item, pageRel, locale) {
   const category = locale.categories[item.category]?.title || item.category || text.unrated;
   const risk = locale.risk[item.riskLevel]?.short || text.unrated;
   const stars = typeof item.stars === 'number' ? `${formatCount(item.stars, locale)} Star` : locale.missing;
-  return `<article class="card" data-id="${escapeHtml(item.id)}" data-category="${escapeHtml(item.category || '')}">
+  const github = item.repo ? `<a href="${escapeHtml(item.repo)}">${escapeHtml(text.navGithub)}</a>` : '';
+  return `<article class="card" data-id="${escapeHtml(item.id)}" data-name="${escapeHtml(item.name || '')}" data-category="${escapeHtml(item.category || '')}" data-stars="${typeof item.stars === 'number' ? String(item.stars) : ''}" data-pushed="${escapeHtml(item.lastPushedAt || '')}" data-risk="${escapeHtml(item.riskLevel || '')}" data-verified="${item.verified === true ? '1' : '0'}">
   <div class="card-top"><span>${escapeHtml(item.id)}</span><strong>${escapeHtml(stars)}</strong></div>
   <h3>${itemLink(item, pageRel, locale)}</h3>
   <div class="tags"><span class="${riskClass(item.riskLevel)}">${escapeHtml(risk)}</span><span class="tag">${escapeHtml(category)}</span></div>
   <p>${summary(item, locale)}</p>
+  <p class="card-actions">${github}</p>
 </article>`;
 }
 
@@ -242,49 +274,164 @@ function cardGrid(items, pageRel, locale) {
   return `<div class="grid">${byStars(items).map((item) => pluginCard(item, pageRel, locale)).join('\n')}</div>`;
 }
 
-function chips(pageRel, locale, active) {
+function chips(locale, active) {
   const text = locale.strings;
-  const all = `<a class="chip" href="${relLink(pageRel, pageFile(locale, 'plugins/index.html'))}">${escapeHtml(text.navPlugins)}</a>`;
+  const all = `<a class="chip" data-chip="" href="?">${escapeHtml(text.navPlugins)}</a>`;
   const rest = CATEGORY_ORDER.filter((id) => active.some((item) => item.category === id)).map((id) => {
-    const href = `${relLink(pageRel, pageFile(locale, 'plugins/index.html'))}?category=${encodeURIComponent(id)}`;
-    return `<a class="chip" href="${href}">${escapeHtml(locale.categories[id].title)}</a>`;
+    return `<a class="chip" data-chip="${escapeHtml(id)}" href="?category=${encodeURIComponent(id)}">${escapeHtml(locale.categories[id].title)}</a>`;
   }).join('');
   return `<div class="chips">${all}${rest}</div>`;
 }
 
-function searchForm(pageRel, locale) {
+function searchForm(locale) {
   const text = locale.strings;
-  const action = relLink(pageRel, pageFile(locale, 'plugins/index.html'));
-  return `<form class="search" action="${action}" method="get">
+  return `<form class="search" method="get">
   <input id="search" type="search" name="q" placeholder="${escapeHtml(text.searchPlaceholder)}">
   <button type="submit">${escapeHtml(text.searchButton)}</button>
-</form>`;
+</form>
+<label class="toolbar">${escapeHtml(text.sortLabel)}
+  <select id="sort" name="sort">
+    <option value="stars">${escapeHtml(text.sortStars)}</option>
+    <option value="pushed">${escapeHtml(text.sortPushed)}</option>
+    <option value="risk">${escapeHtml(text.sortRisk)}</option>
+    <option value="name">${escapeHtml(text.sortName)}</option>
+  </select>
+</label>
+<p class="muted" data-count data-count-template="${escapeHtml(text.resultCount)}"></p>`;
 }
 
-function filterScript(pageRel) {
+function catalogScript(pageRel) {
   const json = relLink(pageRel, 'plugins.json');
   return `<script>
 const root = document.querySelector('[data-catalog]');
 const empty = document.querySelector('[data-empty]');
-const params = new URLSearchParams(location.search);
-const q = (params.get('q') || '').trim().toLowerCase();
-const category = params.get('category') || '';
-fetch(${JSON.stringify(json)}).then((res) => res.json()).then((data) => {
-  const allowed = new Set((data.plugins || []).filter((item) => {
-    const blob = [item.name, item.id, item.summaryEn, item.summaryZh, item.category].join(' ').toLowerCase();
-    if (category && item.category !== category) return false;
-    if (q && !blob.includes(q)) return false;
-    return true;
-  }).map((item) => String(item.id).toLowerCase()));
-  let shown = 0;
-  for (const card of root.querySelectorAll('[data-id]')) {
-    const ok = allowed.has(String(card.dataset.id || '').toLowerCase());
-    card.hidden = !ok;
-    if (ok) shown += 1;
+const countEl = document.querySelector('[data-count]');
+const input = document.querySelector('#search');
+const sortEl = document.querySelector('#sort');
+const grid = root && root.querySelector('.grid');
+const RISK_RANK = { 'high-caution': 0, 'medium-caution': 1, 'low-caution': 2, safe: 3 };
+function withinDays(date, today) {
+  const end = Date.parse(today + 'T00:00:00Z');
+  const start = Date.parse(String(date || '').slice(0, 10) + 'T00:00:00Z');
+  if (Number.isNaN(end) || Number.isNaN(start)) return false;
+  const diff = (end - start) / 86400000;
+  return diff >= 0 && diff <= 30;
+}
+function writeParams(params) {
+  const qs = params.toString();
+  history.replaceState(null, '', qs ? location.pathname + '?' + qs : location.pathname);
+}
+function cardRecord(card) {
+  const stars = card.dataset.stars;
+  return {
+    id: card.dataset.id || '',
+    name: card.dataset.name || '',
+    category: card.dataset.category || '',
+    summaryEn: '',
+    summaryZh: '',
+    stars: stars === '' ? null : Number(stars),
+    lastPushedAt: card.dataset.pushed || null,
+    riskLevel: card.dataset.risk || '',
+    verified: card.dataset.verified === '1',
+  };
+}
+function apply(records) {
+  if (!root || !grid) return;
+  const params = new URLSearchParams(location.search);
+  const q = (params.get('q') || '').trim().toLowerCase();
+  const category = params.get('category') || '';
+  const sort = params.get('sort') || 'stars';
+  const verifiedOnly = params.get('verified') === '1';
+  const cautionOnly = params.get('risk') === 'caution';
+  const recentOnly = params.get('recent') === '1';
+  const today = root.dataset.today || '';
+  if (input && document.activeElement !== input) input.value = params.get('q') || '';
+  if (sortEl) sortEl.value = ['stars', 'pushed', 'risk', 'name'].includes(sort) ? sort : 'stars';
+  for (const chip of document.querySelectorAll('[data-chip]')) {
+    chip.classList.toggle('on', (chip.dataset.chip || '') === category);
   }
-  if (empty) empty.hidden = shown > 0;
-}).catch(() => { if (empty) empty.hidden = true; });
+  const byId = records || new Map();
+  const shown = [];
+  for (const card of root.querySelectorAll('[data-id]')) {
+    const item = byId.get(String(card.dataset.id || '').toLowerCase()) || cardRecord(card);
+    const blob = [item.name, item.id, item.summaryEn, item.summaryZh, item.category, card.textContent].join(' ').toLowerCase();
+    let ok = true;
+    if (category && item.category !== category) ok = false;
+    if (q && !blob.includes(q)) ok = false;
+    if (verifiedOnly && item.verified !== true) ok = false;
+    if (cautionOnly && item.riskLevel !== 'medium-caution' && item.riskLevel !== 'high-caution') ok = false;
+    if (recentOnly && !withinDays(item.lastPushedAt, today)) ok = false;
+    card.hidden = !ok;
+    if (ok) shown.push({ card, item });
+  }
+  shown.sort((a, b) => {
+    if (sort === 'name') return String(a.item.name).localeCompare(String(b.item.name));
+    if (sort === 'risk') return (RISK_RANK[a.item.riskLevel] ?? 9) - (RISK_RANK[b.item.riskLevel] ?? 9);
+    if (sort === 'pushed') return String(b.item.lastPushedAt || '').localeCompare(String(a.item.lastPushedAt || ''));
+    return (b.item.stars || 0) - (a.item.stars || 0);
+  });
+  for (const row of shown) grid.appendChild(row.card);
+  if (countEl) countEl.textContent = String(countEl.dataset.countTemplate || '').replace('{n}', String(shown.length));
+  if (empty) empty.hidden = shown.length > 0;
+}
+function boot(records) {
+  apply(records);
+  document.querySelector('form.search')?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const params = new URLSearchParams(location.search);
+    const q = (input?.value || '').trim();
+    if (q) params.set('q', q); else params.delete('q');
+    writeParams(params);
+    apply(records);
+  });
+  input?.addEventListener('input', () => {
+    const params = new URLSearchParams(location.search);
+    const q = input.value.trim();
+    if (q) params.set('q', q); else params.delete('q');
+    writeParams(params);
+    apply(records);
+  });
+  sortEl?.addEventListener('change', () => {
+    const params = new URLSearchParams(location.search);
+    if (sortEl.value && sortEl.value !== 'stars') params.set('sort', sortEl.value); else params.delete('sort');
+    writeParams(params);
+    apply(records);
+  });
+  for (const chip of document.querySelectorAll('[data-chip]')) {
+    chip.addEventListener('click', (event) => {
+      event.preventDefault();
+      const params = new URLSearchParams(location.search);
+      const value = chip.dataset.chip || '';
+      if (value) params.set('category', value); else params.delete('category');
+      writeParams(params);
+      apply(records);
+    });
+  }
+}
+fetch(${JSON.stringify(json)}).then((res) => res.json()).then((data) => {
+  const records = new Map((data.plugins || []).map((item) => [String(item.id).toLowerCase(), item]));
+  boot(records);
+}).catch(() => boot(null));
 </script>`;
+}
+
+function statLink(pageRel, locale, query, label, value) {
+  const href = `${relLink(pageRel, pageFile(locale, 'plugins/index.html'))}${query ? `?${query}` : ''}`;
+  return `<a class="stat" href="${href}"><span>${escapeHtml(label)}</span><strong>${value}</strong></a>`;
+}
+
+function funnelLine(locale, status, repository) {
+  if (!status || typeof status.registryCount !== 'number' || typeof status.inboxCount !== 'number') return '';
+  const text = locale.strings.funnel
+    .replace('{listed}', String(status.registryCount))
+    .replace('{inbox}', String(status.inboxCount));
+  const triage = repoFile(repository, 'data/inbox-triage.md');
+  const daily = repoBase(repository) ? `${repoBase(repository)}/actions/workflows/daily.yml` : '';
+  const links = [
+    triage ? `<a href="${escapeHtml(triage)}">${escapeHtml(locale.strings.triageLink)}</a>` : '',
+    daily ? `<a href="${escapeHtml(daily)}">${escapeHtml(locale.strings.dailyWorkflow)}</a>` : '',
+  ].filter(Boolean).join(' · ');
+  return `<p class="funnel">${escapeHtml(text)}${links ? ` ${links}` : ''}</p>`;
 }
 
 function within30(date, today) {
@@ -343,7 +490,7 @@ function historyFor(snapshots, id) {
   });
 }
 
-function detailBody(item, snapshots, locale) {
+function detailBody(item, snapshots, locale, pageRel, active) {
   const text = locale.strings;
   const unavailable = item.unavailable === true;
   const targets = (item.targets || []).map((target) => locale.targets[target] || target);
@@ -355,9 +502,14 @@ function detailBody(item, snapshots, locale) {
   const risk = locale.risk[item.riskLevel]?.short || text.unrated;
   const category = locale.categories[item.category]?.title || item.category || text.unrated;
   const tags = [risk, category, ...targets, ...flags].map((tag, index) => `<span class="${index === 0 ? riskClass(item.riskLevel) : 'tag'}">${escapeHtml(tag)}</span>`).join('');
+  const buttons = [`<a class="submit" href="${escapeHtml(item.repo || '')}">${escapeHtml(text.openGithub)}</a>`];
+  if (openvsxPage) buttons.push(`<a class="submit" href="${escapeHtml(openvsxPage)}">${escapeHtml(text.openVsx)}</a>`);
+  const related = byStars((active || []).filter((other) => other.id !== item.id && other.category && other.category === item.category)).slice(0, 3);
+  const relatedHtml = related.length ? `<h2>${escapeHtml(text.related)}</h2>${cardGrid(related, pageRel, locale)}` : '';
   return `${unavailable ? `<p class="banner">${escapeHtml(text.unavailableIntro)}</p>` : ''}
 <h1>${escapeHtml(item.name)}</h1>
 <p>${summary(item, locale)}</p>
+<div class="actions">${buttons.join('')}</div>
 <div class="tags">${tags}</div>
 <p class="muted">${escapeHtml(text.added)} ${escapeHtml(item.addedAt || locale.missing)}</p>
 <section class="metric-grid">
@@ -372,9 +524,18 @@ function detailBody(item, snapshots, locale) {
 ${unavailable ? `<p class="muted">${escapeHtml(text.noSparkUnavailable)}</p>` : sparkline(history, locale)}
 <table><thead><tr><th>${escapeHtml(text.dateCol)}</th><th>${escapeHtml(text.starCol)}</th></tr></thead><tbody>${rows || `<tr><td colspan="2">${escapeHtml(text.noSnapshot)}</td></tr>`}</tbody></table>
 <h2>${escapeHtml(text.install)}</h2>
-<pre>${escapeHtml(item.installCmd || text.seeReadme)}</pre>
+<p><button type="button" data-copy>${escapeHtml(text.copyInstall)}</button></p>
+<pre id="install-cmd">${escapeHtml(item.installCmd || text.seeReadme)}</pre>
+<script>
+document.querySelector('[data-copy]')?.addEventListener('click', () => {
+  const cmd = document.querySelector('#install-cmd')?.textContent || '';
+  const button = document.querySelector('[data-copy]');
+  navigator.clipboard?.writeText(cmd).then(() => { if (button) button.textContent = ${JSON.stringify(text.copied)}; }).catch(() => {});
+});
+</script>
 <p>${escapeHtml(text.notExecuted)}${item.archived ? ` ${escapeHtml(text.archived)}` : ''}</p>
-<p><a href="${escapeHtml(item.repo)}">${escapeHtml(text.repoLink)}</a> · ${escapeHtml(text.openVsx)}: ${openvsx}${item.releaseTag ? ` · ${escapeHtml(text.latestRelease)} ${escapeHtml(item.releaseTag)}` : ''}</p>`;
+<p>${escapeHtml(text.openVsx)}: ${openvsx}${item.releaseTag ? ` · ${escapeHtml(text.latestRelease)} ${escapeHtml(item.releaseTag)}` : ''}</p>
+${relatedHtml}`;
 }
 
 function writePage(docsDir, rel, html) {
@@ -382,8 +543,30 @@ function writePage(docsDir, rel, html) {
   writeFileSync(join(docsDir, rel), html, 'utf8');
 }
 
+function catalogBlock(pageRel, locale, active, today) {
+  return `${searchForm(locale)}
+${chips(locale, active)}
+<div data-catalog data-today="${escapeHtml(today)}">
+${cardGrid(active, pageRel, locale)}
+</div>
+<p class="muted" data-empty hidden>${escapeHtml(locale.strings.filterEmpty)}</p>
+${catalogScript(pageRel)}`;
+}
+
+function boardScript() {
+  return `<script>
+const tabs = document.querySelectorAll('[data-board]');
+const panels = document.querySelectorAll('[data-board-panel]');
+function showBoard(id) {
+  for (const tab of tabs) tab.setAttribute('aria-pressed', tab.dataset.board === id ? 'true' : 'false');
+  for (const panel of panels) panel.hidden = panel.dataset.boardPanel !== id;
+}
+for (const tab of tabs) tab.addEventListener('click', () => showBoard(tab.dataset.board));
+</script>`;
+}
+
 function writeLocale(locale, ctx) {
-  const { docsDir, pagesUrl, repository, active, rankings, today, snapshots, items } = ctx;
+  const { docsDir, pagesUrl, repository, active, rankings, today, snapshots, items, status } = ctx;
   const text = locale.strings;
   const shell = (pageRel, title, body) => page({ locale, pageRel, title, body, pagesUrl, repository });
   const verified = active.filter((item) => item.verified === true).length;
@@ -393,28 +576,21 @@ function writeLocale(locale, ctx) {
   writePage(docsDir, homeRel, shell(homeRel, text.siteTitle, `<section class="hero">
 <h1>${escapeHtml(text.heroTitle)}</h1>
 <p>${escapeHtml(text.heroLead)}</p>
-${searchForm(homeRel, locale)}
-${chips(homeRel, locale, active)}
+${funnelLine(locale, status, repository)}
 </section>
 <section class="stat-grid">
-  <article class="stat"><span>${escapeHtml(text.activeStat)}</span><strong>${active.length}</strong></article>
-  <article class="stat"><span>${escapeHtml(text.verifiedStat)}</span><strong>${verified}</strong></article>
-  <article class="stat"><span>${escapeHtml(text.cautionStat)}</span><strong>${caution}</strong></article>
-  <article class="stat"><span>${escapeHtml(text.recentStat)}</span><strong>${recent}</strong></article>
+  ${statLink(homeRel, locale, '', text.activeStat, active.length)}
+  ${statLink(homeRel, locale, 'verified=1', text.verifiedStat, verified)}
+  ${statLink(homeRel, locale, 'risk=caution', text.cautionStat, caution)}
+  ${statLink(homeRel, locale, 'recent=1', text.recentStat, recent)}
 </section>
 <p class="muted">${escapeHtml(text.asOf)} ${escapeHtml(today)}</p>
 <h2>${escapeHtml(text.featuredHeading)}</h2>
-${cardGrid(active, homeRel, locale)}`));
+${catalogBlock(homeRel, locale, active, today)}`));
 
   const pluginsRel = pageFile(locale, 'plugins/index.html');
   writePage(docsDir, pluginsRel, shell(pluginsRel, `${text.navPlugins} · ${text.siteTitle}`, `<h1>${escapeHtml(text.navPlugins)}</h1>
-${searchForm(pluginsRel, locale)}
-${chips(pluginsRel, locale, active)}
-<div data-catalog>
-${cardGrid(active, pluginsRel, locale)}
-</div>
-<p class="muted" data-empty hidden>${escapeHtml(text.filterEmpty)}</p>
-${filterScript(pluginsRel)}`));
+${catalogBlock(pluginsRel, locale, active, today)}`));
 
   const categoriesRel = pageFile(locale, 'categories/index.html');
   const categoryList = CATEGORY_ORDER.filter((id) => active.some((item) => item.category === id)).map((id) => {
@@ -434,30 +610,25 @@ ${cardGrid(matched, rel, locale)}`));
   }
 
   const rankRel = pageFile(locale, 'rankings/index.html');
+  const boards = [
+    ['stars', text.starsBoard, rankList(rankings.stars, rankRel, locale, (item) => `${formatCount(item.stars, locale)} Star`)],
+    ['star-week', text.starWeek, `${windowNote(rankings, locale)}${rankings.windowOk ? deltaList(rankings.starWeek, rankRel, locale, 'Star') : ''}`],
+    ['openvsx', text.openvsxBoard, rankings.openvsx.length ? rankList(rankings.openvsx, rankRel, locale, (item) => `${formatCount(item.openvsxDownloads, locale)} ${text.downloads}`) : `<p class="muted">${escapeHtml(text.noOpenVsx)}</p>`],
+    ['openvsx-week', text.openvsxWeek, `${windowNote(rankings, locale)}${rankings.windowOk ? deltaList(rankings.openvsxWeek, rankRel, locale, text.downloads) : ''}`],
+    ['activity', text.activityBoard, rankList(rankings.activity, rankRel, locale, (item) => `${text.pushed} ${item.lastPushedAt || locale.missing} · ${text.commits} ${commitsValue(item, locale)}`)],
+    ['newest', text.newestBoard, rankList(rankings.newest, rankRel, locale, (item) => `${text.added} ${item.addedAt || locale.missing}`)],
+    ['risk', text.riskBoard, `<p class="muted">${escapeHtml(text.riskBoardNote)}</p>${rankList(rankings.risk, rankRel, locale, (item) => locale.risk[item.riskLevel]?.short || text.unrated)}`],
+  ];
   const rankingsBody = `<h1>${escapeHtml(text.rankTitle)}</h1>
 <p class="muted">${escapeHtml(text.asOf)} ${escapeHtml(today)}. ${escapeHtml(text.rankLead)}</p>
-<h2 id="stars">${escapeHtml(text.starsBoard)}</h2>
-${rankList(rankings.stars, rankRel, locale, (item) => `${formatCount(item.stars, locale)} Star`)}
-<h2 id="star-week">${escapeHtml(text.starWeek)}</h2>
-${windowNote(rankings, locale)}
-${rankings.windowOk ? deltaList(rankings.starWeek, rankRel, locale, 'Star') : ''}
-<h2 id="openvsx">${escapeHtml(text.openvsxBoard)}</h2>
-${rankings.openvsx.length ? rankList(rankings.openvsx, rankRel, locale, (item) => `${formatCount(item.openvsxDownloads, locale)} ${text.downloads}`) : `<p class="muted">${escapeHtml(text.noOpenVsx)}</p>`}
-<h2 id="openvsx-week">${escapeHtml(text.openvsxWeek)}</h2>
-${windowNote(rankings, locale)}
-${rankings.windowOk ? deltaList(rankings.openvsxWeek, rankRel, locale, text.downloads) : ''}
-<h2 id="activity">${escapeHtml(text.activityBoard)}</h2>
-${rankList(rankings.activity, rankRel, locale, (item) => `${text.pushed} ${item.lastPushedAt || locale.missing} · ${text.commits} ${commitsValue(item, locale)}`)}
-<h2 id="newest">${escapeHtml(text.newestBoard)}</h2>
-${rankList(rankings.newest, rankRel, locale, (item) => `${text.added} ${item.addedAt || locale.missing}`)}
-<h2 id="risk">${escapeHtml(text.riskBoard)}</h2>
-<p class="muted">${escapeHtml(text.riskBoardNote)}</p>
-${rankList(rankings.risk, rankRel, locale, (item) => locale.risk[item.riskLevel]?.short || text.unrated)}`;
+<div class="board-tabs">${boards.map(([id, label], index) => `<button type="button" data-board="${id}" aria-pressed="${index === 0 ? 'true' : 'false'}">${escapeHtml(label)}</button>`).join('')}</div>
+${boards.map(([id, label, body], index) => `<section id="${id}" data-board-panel="${id}"${index === 0 ? '' : ' hidden'}><h2>${escapeHtml(label)}</h2>${body}</section>`).join('\n')}
+${boardScript()}`;
   writePage(docsDir, rankRel, shell(rankRel, `${text.rankTitle} · ${text.siteTitle}`, rankingsBody));
 
   for (const item of items) {
     const rel = pageFile(locale, detailRelPath(item.id));
-    writePage(docsDir, rel, shell(rel, `${item.name} · ${text.siteTitle}`, detailBody(item, snapshots, locale)));
+    writePage(docsDir, rel, shell(rel, `${item.name} · ${text.siteTitle}`, detailBody(item, snapshots, locale, rel, active)));
   }
 }
 
@@ -484,6 +655,7 @@ export function renderSite(rootDir = ROOT) {
     today,
     snapshots,
     items,
+    status: readJson(join(rootDir, 'data/daily-status.json'), null),
   };
   for (const locale of LOCALES) writeLocale(locale, ctx);
 
@@ -510,6 +682,7 @@ export function renderSite(rootDir = ROOT) {
       openvsxDownloads: typeof item.openvsxDownloads === 'number' ? item.openvsxDownloads : null,
       riskLevel: item.riskLevel,
       riskFlags: item.riskFlags || [],
+      verified: item.verified === true,
       addedAt: item.addedAt || null,
       lastPushedAt: item.lastPushedAt || null,
     })),
