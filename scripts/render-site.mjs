@@ -15,7 +15,7 @@ body::before { content: ""; position: fixed; inset: -18vh 0 auto; height: 78vh; 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .topbar { position: sticky; top: 0; z-index: 2; background: rgba(255,255,255,.88); border-bottom: 1px solid var(--line); backdrop-filter: blur(10px); }
-.icon { width: 16px; height: 16px; flex: none; display: block; }
+svg.icon { width: 16px; height: 16px; min-width: 16px; min-height: 16px; max-width: 16px; max-height: 16px; flex: 0 0 16px; display: block; overflow: hidden; }
 .icon-fill { fill: currentColor; stroke: none; }
 .mark { width: 28px; height: 28px; flex: none; display: block; }
 .topbar-inner, main, .footer-inner { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
@@ -52,7 +52,7 @@ h2 { font-size: 1.25rem; margin: 28px 0 8px; }
 .stat, .card, .rank, .metric-grid { background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
 .stat { padding: 16px; transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease; }
 .stat span { color: var(--muted); }
-.stat-ico { width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; background: rgba(49,134,255,.12); color: var(--accent); margin-bottom: 8px; }
+.stat-ico { width: 28px; height: 28px; min-width: 28px; display: inline-flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 8px; background: rgba(49,134,255,.12); color: var(--accent); margin-bottom: 8px; }
 .stat strong { display: block; font-size: 1.7rem; margin-top: 4px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; align-items: stretch; }
 .card { display: flex; flex-direction: column; padding: 14px 14px 14px 16px; min-width: 0; position: relative; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
@@ -146,7 +146,7 @@ function icon(name) {
   const body = ICON_PATHS[name];
   if (!body) return '';
   const fill = FILL_ICONS.has(name);
-  return `<svg class="icon${fill ? ' icon-fill' : ''}" viewBox="0 0 24 24" aria-hidden="true"${fill ? ' fill="currentColor"' : ' fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"'}>${body}</svg>`;
+  return `<svg class="icon${fill ? ' icon-fill' : ''}" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"${fill ? ' fill="currentColor"' : ' fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"'}>${body}</svg>`;
 }
 
 export function escapeHtml(value) {
@@ -258,7 +258,7 @@ function page({ locale, pageRel, title, body, pagesUrl, repository }) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
   <link rel="icon" href="${mark}" type="image/svg+xml">
-  <link rel="stylesheet" href="${relLink(pageRel, 'style.css')}">
+  <link rel="stylesheet" href="${relLink(pageRel, 'style.css')}?v=3">
   ${alternates}
   ${xDefault ? `<link rel="alternate" hreflang="x-default" href="${escapeHtml(xDefault)}">` : ''}
 </head>
