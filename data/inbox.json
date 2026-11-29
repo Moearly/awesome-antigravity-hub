@@ -1,0 +1,852 @@
+{
+  "updatedAt": "2026-11-29T12:32:45.396Z",
+  "note": "待人工核对的新候选。确认后再写入 data/registry.json，不要直接把本文件渲染进正式目录。",
+  "candidates": [
+    {
+      "id": "haoan33/agy-dock",
+      "name": "AGY-Dock",
+      "repo": "https://github.com/haoan33/AGY-Dock",
+      "stars": 10,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Decoupled desktop plugin manager, CDP bridge, and installer for Google Antigravity IDE",
+      "source": "github"
+    },
+    {
+      "id": "cai-aa/engiaxis-antigravity",
+      "name": "engiaxis-antigravity",
+      "repo": "https://github.com/Cai-aa/engiaxis-antigravity",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Official Antigravity 2.0 plugin for EngiAxis Connector — connect 25 CAD, CAE & EDA engineering software tools with official Sidecar Web UI and zero-dependency installers",
+      "source": "github"
+    },
+    {
+      "id": "ps-honda/egoless-chamber",
+      "name": "egoless-chamber",
+      "repo": "https://github.com/PS-Honda/egoless-chamber",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Lean, harness-agnostic AI coding workflow framework inspired by Egoless Programming — 8 core skills (/ego:*), 4 zero-token deterministic Bun hooks, external context ledger, blind review, and 4-harness plugin bundle (Claude Code, Codex, Agy, Grok).",
+      "source": "github"
+    },
+    {
+      "id": "cxyy5688/agy-vcp-cards",
+      "name": "agy-vcp-cards",
+      "repo": "https://github.com/CXYY5688/agy-vcp-cards",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "NOASSERTION",
+      "description": "VCP Visual Synesthesia MCP App plugin for Antigravity — 7 physical card frames, 16 aesthetic styles, OKLCH color engine, offline KaTeX/Mermaid, interactive chat bridge & visual gallery (adapted from plolpl789/dsh-raw-html-v2).",
+      "source": "github"
+    },
+    {
+      "id": "yc0203/ant-colony",
+      "name": "ant-colony",
+      "repo": "https://github.com/yc0203/ant-colony",
+      "stars": 2,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Ant Colony — Biomimetic multi-model agent orchestrator plugin for Google Antigravity (Gemini 4 + Codex CLI + DeepSeek Flash)",
+      "source": "github"
+    },
+    {
+      "id": "mugonk/antigravity-wallpaper-engine",
+      "name": "antigravity-wallpaper-engine",
+      "repo": "https://github.com/mugonk/antigravity-wallpaper-engine",
+      "stars": 3,
+      "lastPushedAt": "2026-11-29",
+      "license": "NOASSERTION",
+      "description": "Wallpaper Engine (Scene/Web/Video/Image) & iOS Liquid Glass plugin for Google Antigravity 2.0, with Bento Token/USD monitor, mascots & built-in GitHub Release hot-updater. | Antigravity 2.0 动态壁纸、冰透液态玻璃与算力监控台插件",
+      "source": "github"
+    },
+    {
+      "id": "ink-q/agy-fast",
+      "name": "agy-fast",
+      "repo": "https://github.com/INK-Q/agy-fast",
+      "stars": 2516,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "source": "github"
+    },
+    {
+      "id": "19zbhy/antigravity-codex",
+      "name": "antigravity-codex",
+      "repo": "https://github.com/19zbhy/antigravity-codex",
+      "stars": 11,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "\"/codex\" is all you need. — Google Antigravity × OpenAI Codex on-demand dual-agent plugin",
+      "source": "github"
+    },
+    {
+      "id": "alperen-akin/agy-context-window",
+      "name": "agy-context-window",
+      "repo": "https://github.com/alperen-akin/agy-context-window",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Live Context Window sidecar plugin for Google Antigravity",
+      "source": "github"
+    },
+    {
+      "id": "bugb-technologies/bravos-plugins",
+      "name": "bravos-plugins",
+      "repo": "https://github.com/Bugb-Technologies/bravos-plugins",
+      "stars": 2,
+      "lastPushedAt": "2026-11-29",
+      "license": "NOASSERTION",
+      "description": "Bravos plugins for Claude Code, Codex, Copilot, VS Code, Cursor, Gemini CLI and Antigravity",
+      "source": "github"
+    },
+    {
+      "id": "djabbkk/liteo-plugin",
+      "name": "liteo-plugin",
+      "repo": "https://github.com/DjabBkk/liteo-plugin",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Liteo CRM for AI assistants: hosted MCP server + skill for Cursor, Gemini CLI, Antigravity, Kiro, Hermes, ChatGPT and skills.sh",
+      "source": "github"
+    },
+    {
+      "id": "jeffory/herdr-walkietalkie",
+      "name": "herdr-walkietalkie",
+      "repo": "https://github.com/jeffory/herdr-walkietalkie",
+      "stars": 5,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Herdr plugin: token-efficient cross-agent delegation (wt) — orchestrator agents spawn Claude/OpenCode/Antigravity workers in tabs or worktrees",
+      "source": "github"
+    },
+    {
+      "id": "leo19990721/dsh-plugin-subscriptions-enhanced",
+      "name": "dsh-plugin-subscriptions-enhanced",
+      "repo": "https://github.com/Leo19990721/dsh-plugin-subscriptions-enhanced",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Subscriptions Enhanced: focused Antigravity retry and Gemini compatibility patches for DeepSeek Harness.",
+      "source": "github"
+    },
+    {
+      "id": "uktobai/ai-teammates",
+      "name": "ai-teammates",
+      "repo": "https://github.com/UktobAI/ai-teammates",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "Apache-2.0",
+      "description": "AI Teammates for your business, inside your AI agent: Raya (customer support), Adam (B2B sales), Sara (recruiting), AI Engineer and AI Co-Founder. Official Teammates.ai MCP server and plugin for Claude, Cursor, Codex, Gemini CLI and Antigravity.",
+      "source": "github"
+    },
+    {
+      "id": "spyshow/antigravity-tools",
+      "name": "antigravity-tools",
+      "repo": "https://github.com/spyshow/antigravity-tools",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "NOASSERTION",
+      "description": "productivity plugin for Google Antigravity with Prompt Library, Roadmap Planner, Ideation & Security Auditor, and Agency Agents Integration",
+      "source": "github"
+    },
+    {
+      "id": "nopolezz/local-file-launcher",
+      "name": "local-file-launcher",
+      "repo": "https://github.com/nopolezz/local-file-launcher",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "An inline Antigravity MCP App plugin for one-click opening local office, PDF, and image files.",
+      "source": "github"
+    },
+    {
+      "id": "easonwong2026-del/agy-orchestrator",
+      "name": "agy-orchestrator",
+      "repo": "https://github.com/easonwong2026-del/agy-orchestrator",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Local Antigravity plugin for controlled engineering task delegation.",
+      "source": "github"
+    },
+    {
+      "id": "hope1026/weppy-roblox-mcp",
+      "name": "weppy-roblox-mcp",
+      "repo": "https://github.com/hope1026/weppy-roblox-mcp",
+      "stars": 86,
+      "lastPushedAt": "2026-11-29",
+      "license": "NOASSERTION",
+      "description": "Roblox Studio MCP server & plugin for Claude Code, Cursor, Codex, and Gemini. AI-powered scripts, terrain, assets, lighting, and bidirectional project sync.",
+      "source": "github"
+    },
+    {
+      "id": "onegayi/agy-title",
+      "name": "agy-title",
+      "repo": "https://github.com/ONEGAYI/agy-title",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Antigravity 会话自动命名插件：每轮对话后自动维护「类别 emoji + 对象｜目标」标题，内置 MCP App 设置面板",
+      "source": "github"
+    },
+    {
+      "id": "sudravirodhin/agy-project-organizer",
+      "name": "agy-project-organizer",
+      "repo": "https://github.com/sudravirodhin/agy-project-organizer",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Cross-platform Antigravity skill/plugin & Python toolkit to audit workspaces, design Anchor-first multi-repo projects within token budgets, safely backup/rollback project configs, and migrate CLI Project sessions.",
+      "source": "github"
+    },
+    {
+      "id": "amazingakai/copr",
+      "name": "copr",
+      "repo": "https://github.com/amazingakai/copr",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Personal Fedora COPR repository for custom, repackaged, and patched RPMs.",
+      "source": "github"
+    },
+    {
+      "id": "qyzom/antigravity-manager-rust",
+      "name": "Antigravity-Manager-Rust",
+      "repo": "https://github.com/Qyzom/Antigravity-Manager-Rust",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Ultra-lightweight, zero-telemetry Antigravity Manager & API gateway (OpenAI & Claude protocols). Connect AI coding tools like Roo Code, Claude Code, Cline, Codex & Cursor with quota tracking. Pure Rust + Slint.",
+      "source": "github"
+    },
+    {
+      "id": "liwithdream/agy-studio",
+      "name": "agy-studio",
+      "repo": "https://github.com/LiWithDream/agy-studio",
+      "stars": 6,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Multi-project & Git-worktree workspace for Google Antigravity Desktop 2.0 on macOS — per-project token analytics, live Git drawers, dual-pool quota & Opus Gate.",
+      "source": "github"
+    },
+    {
+      "id": "dravengarden/cowboy",
+      "name": "cowboy",
+      "repo": "https://github.com/dravengarden/cowboy",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Self-hosted remote Agent IDE: run Codex, Claude Code, Antigravity, Grok, and DeepSeek agents on your own machines and direct them from desktop or phone.",
+      "source": "github"
+    },
+    {
+      "id": "mozi1924/build-agy",
+      "name": "build-agy",
+      "repo": "https://github.com/mozi1924/build-agy",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Automated packaging pipeline and community repository (APT & RPM) for Google Antigravity components on Linux: Antigravity IDE, Antigravity 2.0 (Hub), and Antigravity CLI.",
+      "source": "github"
+    },
+    {
+      "id": "jakehesson/agent-studio",
+      "name": "agent-studio",
+      "repo": "https://github.com/jakehesson/agent-studio",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Agent Studio is an IDE-agnostic multi-agent orchestration framework, QA-gated Agile task board, and real-time visualization platform. It compiles team specs across Antigravity, Claude Code, and VS Code, offering live telemetry, scrubber timelines, dynamic topology, and strict test-gate lifecycle governance directly in your IDE or browser.",
+      "source": "github"
+    },
+    {
+      "id": "ardhad123/xelion-code",
+      "name": "Xelion-Code",
+      "repo": "https://github.com/Ardhad123/Xelion-Code",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Xelion Code - Native Android IDE with 1000+ features, Emmet, Antigravity Vibe Coding, and AdMob safety filter",
+      "source": "github"
+    },
+    {
+      "id": "novaandika07/portal-kampus-poliban",
+      "name": "Portal-Kampus-Poliban",
+      "repo": "https://github.com/novaandika07/Portal-Kampus-Poliban",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Website Portal Kampus \"Politeknik Negeri Banjarmasin\" berbasis PHP Native Modular dan Tailwind CSS. Dirancang menggunakan pendekatan User-Centered Design (UCD) di Google Stitch (Portal-kampus-C030325113) dan diimplementasikan melalui Stitch MCP pada Antigravity IDE",
+      "source": "github"
+    },
+    {
+      "id": "iamnottheone99/antigravity-observability",
+      "name": "antigravity-observability",
+      "repo": "https://github.com/iamnottheone99/antigravity-observability",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Real-time in-IDE observability dashboard, prompt cache analytics, and steering companion for Google Antigravity",
+      "source": "github"
+    },
+    {
+      "id": "redoy49/agent-skills",
+      "name": "agent-skills",
+      "repo": "https://github.com/redoy49/agent-skills",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Personal agent skills for Antigravity IDE + Hermes Agent — one folder per skill, with project rules and install script.",
+      "source": "github"
+    },
+    {
+      "id": "coronring/session-tags",
+      "name": "session-tags",
+      "repo": "https://github.com/CoronRing/session-tags",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Project tags and status labels ([Done] [Wait] [Todo]) in every AI coding session title. One plugin for Claude Code, Codex and Antigravity: CLI, IDE and desktop app.",
+      "source": "github"
+    },
+    {
+      "id": "shubashbiswas/multigravity-pro",
+      "name": "multigravity-pro",
+      "repo": "https://github.com/shubashbiswas/multigravity-pro",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Run multiple Antigravity IDE profiles simultaneously — each with its own accounts, settings, keystrokes, and extensions.",
+      "source": "github"
+    },
+    {
+      "id": "rishabhkumarmandal-ai/ai-video-editor-kit",
+      "name": "ai-video-editor-kit",
+      "repo": "https://github.com/rishabhkumarmandal-ai/ai-video-editor-kit",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Edit 1080p 60fps motion-graphics short-form videos for free using Antigravity IDE, HyperFrames, and Whisper.cpp",
+      "source": "github"
+    },
+    {
+      "id": "deepuyrf-blip/antigem",
+      "name": "Antigem",
+      "repo": "https://github.com/deepuyrf-blip/Antigem",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "GPL-3.0",
+      "description": "A mobile IDE wrapping antigravity cli, opencode, codex and claude cli - full Android coding environment (based on SantoshKurmi/antigem, GPL-3.0)",
+      "source": "github"
+    },
+    {
+      "id": "zou172866/antigravity-agy-cmd",
+      "name": "Antigravity-agy-cmd",
+      "repo": "https://github.com/zou172866/Antigravity-agy-cmd",
+      "stars": 74,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Boost for approved plans and hard debugging, read-only stuck recovery, anti-bypass plan guard, Stop-hook auto-retry, and right-hand panel | Google Antigravity 桌面端/IDE 插件：按任务自动路由内置指令与多智能体，对已批准计划与疑难排查自动派工 Boost 、卡壳时换视角只读排查，只读模式防绕过审批，Stop 钩子测试未过自动续跑，右侧控制面板",
+      "source": "github"
+    },
+    {
+      "id": "huo-zai-feng-lang-li/antigravity-ide-history",
+      "name": "Antigravity-ide-history",
+      "repo": "https://github.com/Huo-zai-feng-lang-li/Antigravity-ide-history",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "反重力历史版本，每小时自动扫描官网构建下载。项目架构轻巧，深度依赖 GitHub 生态能力，所用技术栈如下：  主要编程语言：Python 3 第三方及核心库： requests",
+      "source": "github"
+    },
+    {
+      "id": "tonylonggu/antigravity-showcase-site",
+      "name": "antigravity-showcase-site",
+      "repo": "https://github.com/TonyLongGu/antigravity-showcase-site",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Antigravity IDE 擴充套件展示與手冊網站",
+      "source": "github"
+    },
+    {
+      "id": "rubensanjuan/roblox-arcade-lab",
+      "name": "roblox-arcade-lab",
+      "repo": "https://github.com/RubenSanJuan/roblox-arcade-lab",
+      "stars": 70,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Roblox Luau Architecture, Security & Performance Mastery 2026",
+      "source": "github"
+    },
+    {
+      "id": "chiron-404/agy-prism-ui",
+      "name": "agy-prism-ui",
+      "repo": "https://github.com/Chiron-404/agy-prism-ui",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "GPL-3.0",
+      "description": "Antigravity 桌面端插件：Optical UI 光学质感、Insights 用量热力图、Overview 遥测、Prism Lens 底栏透镜与内置热更新 | Optical UI, Insights heatmap, Overview telemetry, Prism Lens & built-in updater for Antigravity Desktop (GPL-3.0 derivative of Lumidarin/agy-capsule)",
+      "source": "github"
+    },
+    {
+      "id": "joychan0808/agy-live-capsule",
+      "name": "agy-live-capsule",
+      "repo": "https://github.com/JoyChan0808/agy-live-capsule",
+      "stars": 0,
+      "lastPushedAt": "2026-11-27",
+      "license": "MIT",
+      "description": "Zero-dependency real-time telemetry capsule for Google Antigravity Desktop (Gemini 5h/weekly quota, cache hit rate, context %, daily heatmap & project cache)",
+      "source": "github"
+    },
+    {
+      "id": "echo6369/agy-toolkit",
+      "name": "agy-toolkit",
+      "repo": "https://github.com/echo6369/agy-toolkit",
+      "stars": 0,
+      "lastPushedAt": "2026-11-27",
+      "license": "MIT",
+      "description": "Local-first Windows companion for Antigravity (AGY) — Chinese UI localization, thinking translation, live TPS/cache capsule, file context menu, read-only usage analytics, DPAPI multi-account switcher & proxy launcher.",
+      "source": "github"
+    },
+    {
+      "id": "mingk-ong/agy-dart-ide-panel",
+      "name": "agy-dart-ide-panel",
+      "repo": "https://github.com/mingk-ong/agy-dart-ide-panel",
+      "stars": 1,
+      "lastPushedAt": "2026-11-27",
+      "license": "MIT",
+      "description": "Antigravity IDE 融合监控控制台扩展：集成 agy-capsule 实时 API 遥测、多模型配额与热力图，以及 agy-dart 上下文护栏与 KV-Cache 诊断",
+      "source": "github"
+    },
+    {
+      "id": "dlyang5519-afk/agy-capsule",
+      "name": "agy-capsule",
+      "repo": "https://github.com/dlyang5519-afk/agy-capsule",
+      "stars": 0,
+      "lastPushedAt": "2026-11-26",
+      "license": "NOASSERTION",
+      "description": "反重力缓存胶囊 / 反重力上下文胶囊 / 反重力悬浮胶囊 — 反重力桌面置顶上下文与4分钟缓存倒计时悬浮窗（免插件独立版）",
+      "source": "github"
+    },
+    {
+      "id": "alexzhong233/agy-aio",
+      "name": "agy-aio",
+      "repo": "https://github.com/alexzhong233/agy-aio",
+      "stars": 0,
+      "lastPushedAt": "2026-11-25",
+      "license": null,
+      "description": "All-in-one Antigravity toolkit: Chinese localization, no-TUN transparent proxy, agy-capsule with native CDP launcher, and local Web UI (macOS / Windows / Linux)",
+      "source": "github"
+    },
+    {
+      "id": "fanch-hui/agy-lab",
+      "name": "agy-lab",
+      "repo": "https://github.com/Fanch-hui/agy-lab",
+      "stars": 368,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Isolated local experiment harness for Antigravity on macOS Apple Silicon and Windows x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, and optional Chinese UI integration.",
+      "source": "github"
+    },
+    {
+      "id": "neonity2020/agy-kiri",
+      "name": "agy-kiri",
+      "repo": "https://github.com/Neonity2020/agy-kiri",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "在 Kiri 容器运行时里部署常驻 Google Antigravity CLI（agy）的可复用方案：一键 setup、代理可选、凭据持久化",
+      "source": "github"
+    },
+    {
+      "id": "risingsunabc-byte/ai-teams",
+      "name": "ai-teams",
+      "repo": "https://github.com/risingsunabc-byte/ai-teams",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "Apache-2.0",
+      "description": "Zero-dependency Python 3 MCP server for cross-vendor blind code review, quota failover & session handoff across Claude Code, Google Antigravity, Cursor, and Windsurf (macOS / Linux / WSL2 / Windows).",
+      "source": "github"
+    },
+    {
+      "id": "nothingser0/solo-project-lifecycle",
+      "name": "solo-project-lifecycle",
+      "repo": "https://github.com/nothingser0/solo-project-lifecycle",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Autonomous SDLC Operating System & Quality Gatekeeper for AI Coding Agents (Cursor, Claude Code, Antigravity) & Solo Developers. 14 gate-controlled modules, anti-yes-man guardrails, deterministic gate scripts, and 150+ production templates.",
+      "source": "github"
+    },
+    {
+      "id": "ai-tricky-monkey/peaceclaude",
+      "name": "PeaceClaude",
+      "repo": "https://github.com/ai-tricky-monkey/PeaceClaude",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "AGPL-3.0",
+      "description": "PeaceGate (formerly PeaceClaude) — One Fail-Closed static-IP gate & multi-profile isolation workbench for Claude, GPT·Codex, Antigravity, Gemini and Cursor on macOS.",
+      "source": "github"
+    },
+    {
+      "id": "mubashiroffical67/wattsleuth-pk",
+      "name": "WattSleuth-PK",
+      "repo": "https://github.com/mubashiroffical67/WattSleuth-PK",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Autonomous AI Detective Agent that audits Pakistani electricity bills (PDF/Image) for DISCO overbilling, ghost detection charges, and 2026 NEPRA solar net-billing violations—generating instant PKR recovery estimates and bilingual (Urdu/English) legal complaints. Built with Google Antigravity, Gemini Flash & Streamlit.",
+      "source": "github"
+    },
+    {
+      "id": "ensoulk/antigravity-quota",
+      "name": "antigravity-quota",
+      "repo": "https://github.com/EnsoulK/antigravity-quota",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "일일한도 46.3% ■■■■□□□□□□ ⏱ 4시간 1분",
+      "source": "github"
+    },
+    {
+      "id": "zhaoyang51/vpn-tizi-fanqiang",
+      "name": "vpn-tizi-fanqiang",
+      "repo": "https://github.com/zhaoyang51/vpn-tizi-fanqiang",
+      "stars": 183,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "2026 VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控节点（Gemini/Claude Code/Antigravity/Codex GPT） & 全网最便宜",
+      "source": "github"
+    },
+    {
+      "id": "floratina/antigravity-hud",
+      "name": "Antigravity-HUD",
+      "repo": "https://github.com/Floratina/Antigravity-HUD",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "",
+      "source": "github"
+    },
+    {
+      "id": "alicedonk81-cmyk/antigravity-splash-launcher",
+      "name": "antigravity-splash-launcher",
+      "repo": "https://github.com/alicedonk81-cmyk/antigravity-splash-launcher",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "60fps Live Transparent Cosmic Rift Splash Launcher for Google Antigravity (Windows, DPI-Aware, Adaptive Window, ESC Skip",
+      "source": "github"
+    },
+    {
+      "id": "xiu-cpu/antigravity-beautify-guide",
+      "name": "antigravity-beautify-guide",
+      "repo": "https://github.com/xiu-cpu/antigravity-beautify-guide",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Google Antigravity 轻量化汉化与美化方案（精简双环 ContextMeter + 裁剪版 3 效 Obsidian Prism + 模型菜单降延迟优化图文指南与完整代码）",
+      "source": "github"
+    },
+    {
+      "id": "nguyencanhtrung/llmtop",
+      "name": "llmtop",
+      "repo": "https://github.com/nguyencanhtrung/llmtop",
+      "stars": 2,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "LLM statistic tool supporting Claude, Codex and Antigravity",
+      "source": "github"
+    },
+    {
+      "id": "fanxinsun/ai-management",
+      "name": "AI-management",
+      "repo": "https://github.com/FanxinSun/AI-management",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "Multi-agent CLI coordination, cross-session terminal bridge, rules, hooks, and host fixes for Claude Code, Antigravity (agy), and Codex",
+      "source": "github"
+    },
+    {
+      "id": "w-tong2004/dsh-research-wiki",
+      "name": "dsh-research-wiki",
+      "repo": "https://github.com/w-tong2004/dsh-research-wiki",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": null,
+      "description": "本地研究经验库 · DeepSeek Harness、Codex 和 Antigravity 共用 SQLite，检索论文原文、核对证据、沉淀研究经验。",
+      "source": "github"
+    },
+    {
+      "id": "vaszuevvas-coder/antigravity-model-router",
+      "name": "antigravity-model-router",
+      "repo": "https://github.com/vaszuevvas-coder/antigravity-model-router",
+      "stars": 3,
+      "lastPushedAt": "2026-11-29",
+      "license": "NOASSERTION",
+      "description": "The Tunnel — 3D AI Autopilot, Interactive Project Map (WebGL2), Modular In-RAM MCP, CPU/Ollama GPU Coprocessor & 59 Guardrails for Google Antigravity",
+      "source": "github"
+    },
+    {
+      "id": "dc-d666/antigravity-cn-skill",
+      "name": "antigravity-cn-skill",
+      "repo": "https://github.com/Dc-D666/antigravity-cn-skill",
+      "stars": 0,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "",
+      "source": "github"
+    },
+    {
+      "id": "colbymchenry/codegraph",
+      "name": "codegraph",
+      "repo": "https://github.com/colbymchenry/codegraph",
+      "stars": 79102,
+      "lastPushedAt": "2026-11-29",
+      "license": "MIT",
+      "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+      "source": "github"
+    },
+    {
+      "id": "soulcraft-org/codysseus",
+      "name": "codysseus",
+      "repo": "https://github.com/SoulCraft-Org/codysseus",
+      "stars": 1,
+      "lastPushedAt": "2026-11-29",
+      "license": "Apache-2.0",
+      "description": "Codysseus: desktop-app-agnostic autonomous coding pack for GitHub, Cloudflare, Antigravity, OpenCode, and Claude. Open-source and open-weight friendly. Built on Git Crafter.",
+      "source": "github"
+    },
+    {
+      "id": "jlcodes.antigravity-cockpit",
+      "name": "Antigravity Cockpit",
+      "openvsx": "jlcodes.antigravity-cockpit",
+      "repo": "https://open-vsx.org/extension/jlcodes/antigravity-cockpit",
+      "version": "2.1.53",
+      "description": "A premium, dashboard-style quota monitor for Antigravity AI.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "n2ns.antigravity-panel",
+      "name": "Antigravity Panel",
+      "openvsx": "n2ns.antigravity-panel",
+      "repo": "https://open-vsx.org/extension/n2ns/antigravity-panel",
+      "version": "2.8.5",
+      "description": "Quota monitor & cache manager for Google Antigravity IDE. Real-time Gemini / Claude / GPT usage tracking, AI quota dashboard, usage analytics, conversation context window monitor, auto-accept agent mode, and AI commit message generator.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "iml1s.antigravity-plus",
+      "name": "Antigravity+",
+      "openvsx": "iml1s.antigravity-plus",
+      "repo": "https://open-vsx.org/extension/iml1s/antigravity-plus",
+      "version": "0.0.37",
+      "description": "Auto-approve AI Agent requests + Quota monitoring — The ultimate productivity tool for Google Antigravity",
+      "source": "open-vsx"
+    },
+    {
+      "id": "google.google-antigravity",
+      "name": "Google Antigravity",
+      "openvsx": "Google.google-antigravity",
+      "repo": "https://open-vsx.org/extension/Google/google-antigravity",
+      "version": "1.13.0",
+      "description": "Bring Google's agent-first development platform to Visual Studio Code.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "davissss2.antigravity-account",
+      "name": "Antigravity Account",
+      "openvsx": "Davissss2.antigravity-account",
+      "repo": "https://open-vsx.org/extension/Davissss2/antigravity-account",
+      "version": "0.3.78",
+      "description": "Manage multiple Antigravity accounts seamlessly - switch, monitor credits, and auto-rotate with one click.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "litwalle.antigravity",
+      "name": "Annotator for Antigravity",
+      "openvsx": "litwalle.antigravity",
+      "repo": "https://open-vsx.org/extension/litwalle/antigravity",
+      "version": "1.0.7",
+      "description": "Companion extension for Antigravity browser annotator. Enables seamless image and text injection from browser directly into Antigravity.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "kaushiksaravanan.auto-accept-antigravity",
+      "name": "Antigravity-AutoAccept",
+      "openvsx": "kaushiksaravanan.auto-accept-antigravity",
+      "repo": "https://open-vsx.org/extension/kaushiksaravanan/auto-accept-antigravity",
+      "version": "0.7.18",
+      "description": "Automatically accept AI agent actions (file edits, terminal commands) in VS Code, zero config, no launch flags needed",
+      "source": "open-vsx"
+    },
+    {
+      "id": "henrikdev.ag-quota",
+      "name": "Antigravity Quota (AGQ)",
+      "openvsx": "henrikdev.ag-quota",
+      "repo": "https://open-vsx.org/extension/henrikdev/ag-quota",
+      "version": "1.3.0",
+      "description": "VS Code extension for the Antigravity IDE to monitor the usage of the models",
+      "source": "open-vsx"
+    },
+    {
+      "id": "cafetechne.antigravity-link-extension",
+      "name": "Antigravity Link",
+      "openvsx": "cafetechne.antigravity-link-extension",
+      "repo": "https://open-vsx.org/extension/cafetechne/antigravity-link-extension",
+      "version": "1.0.21",
+      "description": "Mobile upload and voice-to-text bridge for Antigravity",
+      "source": "open-vsx"
+    },
+    {
+      "id": "devhakeem5.antigravity-hub",
+      "name": "Antigravity Hub",
+      "openvsx": "devhakeem5.antigravity-hub",
+      "repo": "https://open-vsx.org/extension/devhakeem5/antigravity-hub",
+      "version": "3.0.1",
+      "description": "Manage multiple Antigravity accounts seamlessly - switch, monitor credits, and auto-rotate with one click.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "antigravity-unity.antigravity-unity",
+      "name": "Antigravity Unity",
+      "openvsx": "antigravity-unity.antigravity-unity",
+      "repo": "https://open-vsx.org/extension/antigravity-unity/antigravity-unity",
+      "version": "1.2.52",
+      "description": "C# IntelliSense, debugging, and Unity integration without Microsoft's locked extensions. Powered by DotRush + Roslyn.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "antigravity-cockpit-nano.antigravity-cockpit-nano",
+      "name": "Antigravity Nano",
+      "openvsx": "antigravity-cockpit-nano.antigravity-cockpit-nano",
+      "repo": "https://open-vsx.org/extension/antigravity-cockpit-nano/antigravity-cockpit-nano",
+      "version": "1.4.1",
+      "description": "A lightweight, dashboard-style quota monitor for Antigravity AI.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "codavidgarcia.antigravity-pulse",
+      "name": "Antigravity Pulse",
+      "openvsx": "codavidgarcia.antigravity-pulse",
+      "repo": "https://open-vsx.org/extension/codavidgarcia/antigravity-pulse",
+      "version": "1.6.0",
+      "description": "100% local & super lightweight Antigravity quota monitor",
+      "source": "open-vsx"
+    },
+    {
+      "id": "monchilin.antigravity-agent",
+      "name": "Antigravity Agent",
+      "openvsx": "MonchiLin.antigravity-agent",
+      "repo": "https://open-vsx.org/extension/MonchiLin/antigravity-agent",
+      "version": "1.7.3-nightly.202602111813.0",
+      "description": "Manage your Antigravity accounts directly from VS Code",
+      "source": "open-vsx"
+    },
+    {
+      "id": "thotam.antigravity-sync",
+      "name": "Antigravity Sync",
+      "openvsx": "thotam.antigravity-sync",
+      "repo": "https://open-vsx.org/extension/thotam/antigravity-sync",
+      "version": "0.7.4",
+      "description": "Sync your Antigravity settings, extensions, keybindings, and snippets across devices using Google Drive",
+      "source": "open-vsx"
+    },
+    {
+      "id": "kanezal.better-antigravity",
+      "name": "Better Antigravity",
+      "openvsx": "kanezal.better-antigravity",
+      "repo": "https://open-vsx.org/extension/kanezal/better-antigravity",
+      "version": "0.8.0",
+      "description": "Community-driven fixes and improvements for Antigravity IDE — auto-run fix, chat rename, and more",
+      "source": "open-vsx"
+    },
+    {
+      "id": "df-guan.antigravity-cockpit",
+      "name": "Antigravity Private Cockpit – 100% Offline AI Quota Monitor",
+      "openvsx": "DF-Guan.antigravity-cockpit",
+      "repo": "https://open-vsx.org/extension/DF-Guan/antigravity-cockpit",
+      "version": "2.1.14",
+      "description": "🔒 100% Offline & Private AI Quota Monitor for Antigravity IDE. Zero telemetry, zero external network requests, zero token leaks. Real-time Gemini & Claude quota tracker with a gorgeous bilingual dashboard.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "dr-opensource.ag-remote",
+      "name": "Antigravity Remote",
+      "openvsx": "dr-opensource.ag-remote",
+      "repo": "https://open-vsx.org/extension/dr-opensource/ag-remote",
+      "version": "0.3.4",
+      "description": "Control your Antigravity agent from your phone: approve or deny commands, send prompts and screenshots, stop runs and get notified, on any network with end-to-end encryption.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "kerryang56.antigravity-skill-to-workflow",
+      "name": "Antigravity-S2W",
+      "openvsx": "kerryang56.antigravity-skill-to-workflow",
+      "repo": "https://open-vsx.org/extension/kerryang56/antigravity-skill-to-workflow",
+      "version": "0.5.0",
+      "description": "Transform installed AI skills into executable Antigravity Workflows",
+      "source": "open-vsx"
+    },
+    {
+      "id": "soulvon.antigravity-kite",
+      "name": "Antigravity Kite",
+      "openvsx": "soulvon.antigravity-kite",
+      "repo": "https://open-vsx.org/extension/soulvon/antigravity-kite",
+      "version": "1.5.8",
+      "description": "Seamless multi-account switching and account pool management for Antigravity IDE",
+      "source": "open-vsx"
+    },
+    {
+      "id": "pesosz.antigravity-auto-accept",
+      "name": "Antigravity Auto Accept",
+      "openvsx": "pesosz.antigravity-auto-accept",
+      "repo": "https://open-vsx.org/extension/pesosz/antigravity-auto-accept",
+      "version": "1.2.0",
+      "description": "Auto-accept Antigravity approval prompts, terminal run confirmations, and agent actions with a CDP control panel and launcher setup.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "phuctmplate.antigravity-swap",
+      "name": "Antigravity Swap",
+      "openvsx": "phuctmplate.antigravity-swap",
+      "repo": "https://open-vsx.org/extension/phuctmplate/antigravity-swap",
+      "version": "3.1.0",
+      "description": "Seamless multi-account switcher and real-time model quota tracker for Antigravity IDE without reload.",
+      "source": "open-vsx"
+    },
+    {
+      "id": "nextcortex.nextcortex-antigravity-monitor",
+      "name": "Antigravity Monitor",
+      "openvsx": "nextcortex.nextcortex-antigravity-monitor",
+      "repo": "https://open-vsx.org/extension/nextcortex/nextcortex-antigravity-monitor",
+      "version": "2.0.2",
+      "description": "100% local & secure Antigravity quota monitor with dashboard, cache management, and auto-accept",
+      "source": "open-vsx"
+    },
+    {
+      "id": "antigravity.antigravity-rpc",
+      "name": "Antigravity Discord RPC",
+      "openvsx": "antigravity.antigravity-rpc",
+      "repo": "https://open-vsx.org/extension/antigravity/antigravity-rpc",
+      "version": "0.0.14",
+      "description": "Discord Rich Presence integration for Antigravity - Display your AI agent's real-time activity and tasks",
+      "source": "open-vsx"
+    },
+    {
+      "id": "fullstackhub.antigravity-meter",
+      "name": "Antigravity Meter",
+      "openvsx": "fullstackhub.antigravity-meter",
+      "repo": "https://open-vsx.org/extension/fullstackhub/antigravity-meter",
+      "version": "1.0.3",
+      "description": "Lightweight quota monitor for Google Antigravity IDE — grouped by bucket, color-coded status bar, zero config.",
+      "source": "open-vsx"
+    }
+  ],
+  "discoverError": "GitHub 搜索失败 (403): antigravity-ide in:name,description,topics"
+}

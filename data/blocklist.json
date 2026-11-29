@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "excludedRepos": [
+    {
+      "id": "example/unrelated-physics-antigravity",
+      "reason": "非 Google Antigravity 开发工具，属物理学/游戏同名项目"
+    }
+  ]
+}

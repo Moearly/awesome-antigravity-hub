@@ -1,0 +1,17 @@
+{
+  "ranAt": "2026-11-29T12:32:45.396Z",
+  "registryCount": 21,
+  "synced": 20,
+  "syncFailed": 1,
+  "syncSkipped": 0,
+  "inboxCount": 87,
+  "inboxAdded": 0,
+  "discoverError": "GitHub 搜索失败 (403): antigravity-ide in:name,description,topics",
+  "historyDate": "2026-11-29",
+  "triage": {
+    "likely": 49,
+    "weak": 13,
+    "no-github": 25
+  },
+  "listedPolicy": "inbox-only"
+}

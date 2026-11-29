@@ -1,0 +1,4 @@
+{
+  "name": "mixed-plugin",
+  "engines": { "vscode": "^1.107.0" }
+}

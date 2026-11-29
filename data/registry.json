@@ -1,0 +1,970 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-11-29T12:32:41.896Z",
+  "note": "stars、forks、下载量和 data/history 由每日任务写入。失败时保留原数字，不把缺失写成 0。addedAt 缺省时记为目录建档日 2026-11-29。",
+  "items": [
+    {
+      "id": "lumidarin/agy-capsule",
+      "name": "agy-capsule",
+      "repo": "https://github.com/Lumidarin/agy-capsule",
+      "kind": [
+        "native-plugin",
+        "sidecar",
+        "ide-extension"
+      ],
+      "category": "monitor-quota",
+      "targets": [
+        "desktop-app",
+        "standalone-ide"
+      ],
+      "version": "1.5.2",
+      "stars": 416,
+      "lastPushedAt": "2026-11-27",
+      "license": "MIT",
+      "riskFlags": [
+        "uses-cdp",
+        "network-update-check",
+        "shell-exec"
+      ],
+      "riskLevel": "medium-caution",
+      "summaryZh": "在输入框底栏与侧栏实时展示上下文构成、多模型配额、生成速度（TPS）、思考强度滑条与 Token 用量热力图。",
+      "openvsx": "lumidarin.agy-capsule-ide",
+      "installCmd": "git clone https://github.com/Lumidarin/agy-capsule.git && .\\install.bat",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 12,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "context-window",
+        "developer-tools",
+        "llm",
+        "quota-monitor",
+        "token-usage"
+      ],
+      "homepage": null,
+      "createdAt": "2026-11-14",
+      "detailCheckedAt": "2026-11-29T12:32:10.739Z",
+      "releaseTag": "v1.5.4",
+      "releaseAt": "2026-11-27",
+      "commits30d": 100,
+      "commits30dCapped": true,
+      "addedAt": "2026-11-29",
+      "openvsxDownloads": 517,
+      "openvsxVersion": "0.2.5"
+    },
+    {
+      "id": "lumidarin/agy-capsule-cli",
+      "name": "agy-capsule-cli",
+      "repo": "https://github.com/Lumidarin/agy-capsule-cli",
+      "kind": [
+        "cli-tool"
+      ],
+      "category": "cli-statusline",
+      "targets": [
+        "cli"
+      ],
+      "version": null,
+      "stars": 3,
+      "lastPushedAt": "2026-11-21",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "面向 Antigravity CLI（agy）的可定制终端 statusline 工具，支持显示上下文占用、缓存状态与当前模型配额。",
+      "openvsx": null,
+      "installCmd": "参见仓库 README 安装配置",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 0,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": "https://lumidarin.github.io/agy-capsule-cli/",
+      "createdAt": "2026-11-20",
+      "detailCheckedAt": "2026-11-29T12:32:15.678Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "commits30d": 16,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "n2ns/antigravity-panel",
+      "name": "antigravity-panel",
+      "repo": "https://github.com/n2ns/antigravity-panel",
+      "kind": [
+        "ide-extension"
+      ],
+      "category": "monitor-quota",
+      "targets": [
+        "standalone-ide"
+      ],
+      "version": null,
+      "stars": 950,
+      "lastPushedAt": "2026-11-25",
+      "license": "Apache-2.0",
+      "riskFlags": [
+        "shell-exec"
+      ],
+      "riskLevel": "low-caution",
+      "summaryZh": "面向 Antigravity IDE 的配额监控与缓存清理面板，支持预测 Gemini/Claude/GPT 配额耗尽时间与 Brain 缓存清理。",
+      "openvsx": null,
+      "installCmd": "从 GitHub Releases 下载 .vsix 安装",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 48,
+      "openIssues": 10,
+      "archived": false,
+      "topics": [
+        "ai-coding-tools",
+        "antigravity",
+        "antigravity-ide",
+        "antigravity-quota",
+        "antigravity-tools",
+        "cache-manager",
+        "claude",
+        "commit-message-generator",
+        "gemini",
+        "monitoring",
+        "open-vsx",
+        "quota-monitor",
+        "vscode-extension"
+      ],
+      "homepage": "https://n2ns.com/projects/antigravity-panel",
+      "createdAt": "2025-12-09",
+      "detailCheckedAt": "2026-11-29T12:32:17.189Z",
+      "releaseTag": "v2.8.5",
+      "releaseAt": "2026-11-16",
+      "commits30d": 25,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "jlcodes99/vscode-antigravity-cockpit",
+      "name": "vscode-antigravity-cockpit",
+      "repo": "https://github.com/jlcodes99/vscode-antigravity-cockpit",
+      "kind": [
+        "ide-extension"
+      ],
+      "category": "monitor-quota",
+      "targets": [
+        "standalone-ide"
+      ],
+      "version": null,
+      "stars": 4867,
+      "lastPushedAt": "2026-11-12",
+      "license": "MIT",
+      "riskFlags": [
+        "network-external"
+      ],
+      "riskLevel": "low-caution",
+      "summaryZh": "Antigravity Cockpit 驾驶舱扩展，提供 Webview 配额看板、QuickPick 视图、配额分组与多账号管理功能。",
+      "openvsx": null,
+      "installCmd": "在 Open VSX 或 IDE 扩展面板搜索 Antigravity Cockpit",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 146,
+      "openIssues": 30,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-12-08",
+      "detailCheckedAt": "2026-11-29T12:32:18.421Z",
+      "releaseTag": "v2.1.53",
+      "releaseAt": "2026-11-12",
+      "commits30d": 18,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "pinkpixel-dev/quota",
+      "name": "Quota: AI Usage Tracker",
+      "repo": "https://github.com/pinkpixel-dev/quota",
+      "kind": [
+        "ide-extension"
+      ],
+      "category": "monitor-quota",
+      "targets": [
+        "standalone-ide"
+      ],
+      "version": null,
+      "stars": 39,
+      "lastPushedAt": "2026-11-29",
+      "license": "Apache-2.0",
+      "riskFlags": [
+        "network-external"
+      ],
+      "riskLevel": "low-caution",
+      "summaryZh": "多平台 AI 用量追踪侧边栏扩展，统一展示 Antigravity、Claude Code、Codex、Copilot 的配额百分比与重置倒计时。",
+      "openvsx": "pinkpixel-dev.quota",
+      "installCmd": "在 Open VSX 搜索 Quota: AI Usage Tracker",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 6,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [
+        "ai-tools",
+        "antigravity",
+        "claude",
+        "codex",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "github-copilot",
+        "grok",
+        "herdr-plugin",
+        "kiro",
+        "local-first",
+        "opencode-go",
+        "quota-tracker",
+        "react",
+        "rust",
+        "tauri",
+        "typescript",
+        "usage-tracker",
+        "vscode-extension"
+      ],
+      "homepage": "https://quota-ai.my",
+      "createdAt": "2026-06-26",
+      "detailCheckedAt": "2026-11-29T12:32:19.665Z",
+      "releaseTag": "v1.7.1",
+      "releaseAt": "2026-10-29",
+      "commits30d": 13,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "yuhuan-dev/antigravity-usage-monitor",
+      "name": "antigravity-usage-monitor",
+      "repo": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
+      "kind": [
+        "native-plugin"
+      ],
+      "category": "monitor-quota",
+      "targets": [
+        "desktop-app",
+        "standalone-ide"
+      ],
+      "version": null,
+      "stars": 720,
+      "lastPushedAt": "2026-11-29",
+      "license": "GPL-3.0",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "实时监控 Antigravity Token 消耗、上下文窗口健康度、生成速度（TPS）及子 Agent 统计数据的监控插件。",
+      "openvsx": null,
+      "installCmd": "agy plugin install https://github.com/yuhuan-dev/antigravity-usage-monitor",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 64,
+      "openIssues": 16,
+      "archived": false,
+      "topics": [
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-extension",
+        "antigravity-i18n",
+        "antigravity-ide",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "context-window",
+        "context-windows",
+        "gemini",
+        "google-antigravity",
+        "llm-monitoring",
+        "quota-monitor",
+        "quota-monitoring",
+        "token-usage",
+        "token-usage-analytics",
+        "token-usage-monitor"
+      ],
+      "homepage": null,
+      "createdAt": "2026-10-13",
+      "detailCheckedAt": "2026-11-29T12:32:22.210Z",
+      "releaseTag": "v1.5.7",
+      "releaseAt": "2026-11-28",
+      "commits30d": 100,
+      "commits30dCapped": true,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "wycocoyu/agy-context-dashboard",
+      "name": "agy-context-dashboard",
+      "repo": "https://github.com/wycocoyu/agy-context-dashboard",
+      "kind": [
+        "native-plugin"
+      ],
+      "category": "monitor-quota",
+      "targets": [
+        "desktop-app"
+      ],
+      "version": null,
+      "stars": 279,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "Antigravity 上下文与每日/每周 Token 活动热力图及按模型统计用量仪表盘。",
+      "openvsx": null,
+      "installCmd": "参见仓库 README 安装",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 18,
+      "openIssues": 15,
+      "archived": false,
+      "topics": [
+        "agy",
+        "antigrative-dashboard",
+        "antigravity",
+        "antigravity-pulse",
+        "context-window",
+        "deepseek-harness",
+        "quota-monitor",
+        "token-usage"
+      ],
+      "homepage": null,
+      "createdAt": "2026-11-14",
+      "detailCheckedAt": "2026-11-29T12:32:23.713Z",
+      "releaseTag": "v1.0.10",
+      "releaseAt": "2026-11-28",
+      "commits30d": 100,
+      "commits30dCapped": true,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "llysh-hannari/antigravity-codex-claude-effort-slider",
+      "name": "antigravity-Codex-Claude-effort-slider",
+      "repo": "https://github.com/LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider",
+      "kind": [
+        "ui-enhance"
+      ],
+      "category": "workflow-ui-enhance",
+      "targets": [
+        "desktop-app"
+      ],
+      "version": null,
+      "stars": 15,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "uses-cdp"
+      ],
+      "riskLevel": "medium-caution",
+      "summaryZh": "为 Antigravity 模型切换器增加高颜值思考强度（Effort）滑条与星尘/点阵/液态流体动效。",
+      "openvsx": null,
+      "installCmd": "参见仓库 README 安装",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 1,
+      "openIssues": 2,
+      "archived": false,
+      "topics": [
+        "ai",
+        "antigravity",
+        "antigravity-ide",
+        "antigravity-plugin",
+        "antigravity-tools",
+        "effort-slider",
+        "gemnini",
+        "llm"
+      ],
+      "homepage": null,
+      "createdAt": "2026-11-07",
+      "detailCheckedAt": "2026-11-29T12:32:25.143Z",
+      "releaseTag": "v1.5.1",
+      "releaseAt": "2026-11-26",
+      "commits30d": 34,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "antigravity-cn-community/antigravity-chinese-localization",
+      "name": "Antigravity-Chinese-Localization",
+      "repo": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
+      "kind": [
+        "localization-patch"
+      ],
+      "category": "workflow-ui-enhance",
+      "targets": [
+        "desktop-app"
+      ],
+      "version": "2.34.0",
+      "stars": 3817,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "ide-patch"
+      ],
+      "riskLevel": "medium-caution",
+      "summaryZh": "Antigravity 客户端中文本地化汉化补丁，翻译桌面端主界面与菜单文案（客户端更新后需随版本同步）。",
+      "openvsx": null,
+      "installCmd": "参见 Releases 说明应用对应版本补丁",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 92,
+      "openIssues": 1,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-05-25",
+      "detailCheckedAt": "2026-11-29T12:32:26.519Z",
+      "releaseTag": "v2.36.0",
+      "releaseAt": "2026-11-28",
+      "commits30d": 100,
+      "commits30dCapped": true,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "qqxpee/antigravity2-cn",
+      "name": "antigravity2-cn",
+      "repo": "https://github.com/qqxpee/antigravity2-cn",
+      "kind": [
+        "localization-patch"
+      ],
+      "category": "workflow-ui-enhance",
+      "targets": [
+        "desktop-app"
+      ],
+      "version": null,
+      "stars": 3032,
+      "lastPushedAt": "2026-11-27",
+      "license": "MIT",
+      "riskFlags": [
+        "ide-patch"
+      ],
+      "riskLevel": "medium-caution",
+      "summaryZh": "面向 Antigravity 2.x 的社区中文汉化补丁方案，与 agy-capsule 实测兼容。",
+      "openvsx": null,
+      "installCmd": "参见仓库 README 应用补丁",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 136,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-05-29",
+      "detailCheckedAt": "2026-11-29T12:32:27.925Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "commits30d": 70,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "obra/superpowers",
+      "name": "superpowers",
+      "repo": "https://github.com/obra/superpowers",
+      "kind": [
+        "skills-pack"
+      ],
+      "category": "skills-rules-hooks",
+      "targets": [
+        "desktop-app",
+        "standalone-ide",
+        "cli"
+      ],
+      "version": null,
+      "stars": 329468,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "高星可组合 Agent Skills 工作流框架，规范 AI 编码、调试、计划与验证前的技能检索与执行流程，原生兼容 Antigravity。",
+      "openvsx": null,
+      "installCmd": "按官方指南导入 .agents/skills/ 目录",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 29338,
+      "openIssues": 377,
+      "archived": false,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "homepage": null,
+      "createdAt": "2025-10-09",
+      "detailCheckedAt": "2026-11-29T12:32:29.479Z",
+      "releaseTag": "v7.0.2",
+      "releaseAt": "2026-11-03",
+      "commits30d": 1,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "repo": "https://github.com/sickn33/agentic-awesome-skills",
+      "kind": [
+        "skills-pack"
+      ],
+      "category": "skills-rules-hooks",
+      "targets": [
+        "desktop-app",
+        "standalone-ide",
+        "cli"
+      ],
+      "version": null,
+      "stars": 50535,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "大规模可复用 Agent Skills 与 MCP 清单仓库（原 antigravity-awesome-skills），兼容 Antigravity / Claude Code / Cursor。",
+      "openvsx": null,
+      "installCmd": "复制所需 SKILL.md 文件夹至 ~/.gemini/config/skills/",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 7327,
+      "openIssues": 14,
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "homepage": "https://aaskills.tech/",
+      "createdAt": "2026-01-14",
+      "detailCheckedAt": "2026-11-29T12:32:30.757Z",
+      "releaseTag": "v21.5.0",
+      "releaseAt": "2026-11-28",
+      "commits30d": 100,
+      "commits30dCapped": true,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "ar27111994/antigravity-awesome-skills",
+      "name": "antigravity-awesome-skills",
+      "repo": "https://github.com/ar27111994/antigravity-awesome-skills",
+      "kind": [
+        "skills-pack"
+      ],
+      "category": "skills-rules-hooks",
+      "targets": [
+        "desktop-app",
+        "standalone-ide",
+        "cli"
+      ],
+      "version": null,
+      "stars": 16,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "面向 Antigravity 的精选 SKILL.md 剧本合集，覆盖测试、调试与工程规范约束，支持快速安装。",
+      "openvsx": null,
+      "installCmd": "参见仓库 npm / 目录安装指南",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 2,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": "https://github.com/sickn33/antigravity-awesome-skills",
+      "createdAt": "2026-01-23",
+      "detailCheckedAt": "2026-11-29T12:32:32.177Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "commits30d": 33,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "smartworldarafath/google_antigravity_plugins",
+      "name": "Google_Antigravity_Plugins",
+      "repo": "https://github.com/smartworldarafath/Google_Antigravity_Plugins",
+      "kind": [
+        "native-plugin"
+      ],
+      "category": "aggregator-directory",
+      "targets": [
+        "desktop-app",
+        "cli"
+      ],
+      "version": null,
+      "stars": 12,
+      "lastPushedAt": "2026-11-28",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "收录 50+ 原生规范化 Antigravity 插件的精选目录仓库，涵盖子 Agent、Skills、Hooks 与 MCP 集成。",
+      "openvsx": null,
+      "installCmd": "使用仓库内 scripts/install.py 选择安装",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 1,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "antigravity-plugins",
+        "code-review",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "mcp",
+        "mcp-servers",
+        "plugins",
+        "reverse-engineering",
+        "skills"
+      ],
+      "homepage": "https://github.com/smartworldarafath/Google_Antigravity_Plugins",
+      "createdAt": "2026-10-16",
+      "detailCheckedAt": "2026-11-29T12:32:33.433Z",
+      "releaseTag": "v1.1.0",
+      "releaseAt": "2026-11-21",
+      "commits30d": 4,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "rmyndharis/antigravity-skills",
+      "name": "antigravity-skills",
+      "repo": "https://github.com/rmyndharis/antigravity-skills",
+      "kind": [
+        "skills-pack"
+      ],
+      "category": "skills-rules-hooks",
+      "targets": [
+        "desktop-app",
+        "standalone-ide",
+        "cli"
+      ],
+      "version": null,
+      "stars": 2141,
+      "lastPushedAt": "2026-11-07",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "Antigravity Skill Vault：将多套成熟 Agent 架构与工作流迁移适配为原生 Antigravity 技能集合。",
+      "openvsx": null,
+      "installCmd": "克隆后按需放入 .agents/skills/",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 305,
+      "openIssues": 1,
+      "archived": false,
+      "topics": [
+        "antigravity",
+        "antigravity-skills"
+      ],
+      "homepage": "https://github.com/rmyndharis/antigravity-skills",
+      "createdAt": "2026-01-17",
+      "detailCheckedAt": "2026-11-29T12:32:34.659Z",
+      "releaseTag": "v2.0.0",
+      "releaseAt": "2026-11-07",
+      "commits30d": 24,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "coderabbitai/antigravity-plugin",
+      "name": "CodeRabbit Antigravity Plugin",
+      "repo": "https://github.com/coderabbitai/antigravity-plugin",
+      "kind": [
+        "native-plugin"
+      ],
+      "category": "dev-tools-mcp",
+      "targets": [
+        "desktop-app",
+        "cli"
+      ],
+      "version": null,
+      "stars": null,
+      "lastPushedAt": null,
+      "license": null,
+      "unavailable": true,
+      "unavailableReason": "github-404",
+      "riskFlags": [
+        "network-external",
+        "shell-exec"
+      ],
+      "riskLevel": "low-caution",
+      "summaryZh": "CodeRabbit 官方 Antigravity 插件，在会话中集成自动化代码评审与受控 PR 修复工作流。",
+      "openvsx": null,
+      "installCmd": "agy plugin install https://github.com/coderabbitai/antigravity-plugin",
+      "verified": true,
+      "forks": null,
+      "openIssues": null,
+      "commits30d": null,
+      "commits30dCapped": false,
+      "releaseTag": null,
+      "releaseAt": null,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "apify/apify-antigravity-plugin",
+      "name": "Apify Antigravity Plugin",
+      "repo": "https://github.com/apify/apify-antigravity-plugin",
+      "kind": [
+        "native-plugin"
+      ],
+      "category": "dev-tools-mcp",
+      "targets": [
+        "desktop-app",
+        "cli"
+      ],
+      "version": null,
+      "stars": 0,
+      "lastPushedAt": "2026-11-26",
+      "license": "Apache-2.0",
+      "riskFlags": [
+        "network-external"
+      ],
+      "riskLevel": "low-caution",
+      "summaryZh": "通过远程 MCP 将 Antigravity 连接到 Apify Store，在 Agent 对话中直接调用网页抓取与数据提取 Actor。",
+      "openvsx": null,
+      "installCmd": "agy plugin install https://github.com/apify/apify-antigravity-plugin",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 0,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-10-27",
+      "detailCheckedAt": "2026-11-29T12:32:36.366Z",
+      "releaseTag": "v1.0.1",
+      "releaseAt": "2026-11-26",
+      "commits30d": 12,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "jkfujinami/antigravity-client",
+      "name": "antigravity-client",
+      "repo": "https://github.com/jkfujinami/antigravity-client",
+      "kind": [
+        "sdk"
+      ],
+      "category": "sdk-proxy-experimental",
+      "targets": [
+        "cli"
+      ],
+      "version": null,
+      "stars": 22,
+      "lastPushedAt": "2026-10-04",
+      "license": "MIT",
+      "riskFlags": [
+        "unofficial-auth-proxy"
+      ],
+      "riskLevel": "high-caution",
+      "summaryZh": "非官方 TypeScript ConnectRPC SDK，演示不打开 IDE 时直接与本地 Language Server 通信（仅建议研究学习）。",
+      "openvsx": null,
+      "installCmd": "参见仓库源码示例",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 7,
+      "openIssues": 0,
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-02-13",
+      "detailCheckedAt": "2026-11-29T12:32:37.675Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "commits30d": 0,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "lbjlaq/antigravity-tools-ls",
+      "name": "Antigravity-Tools-LS",
+      "repo": "https://github.com/lbjlaq/Antigravity-Tools-LS",
+      "kind": [
+        "proxy"
+      ],
+      "category": "sdk-proxy-experimental",
+      "targets": [
+        "cli"
+      ],
+      "version": null,
+      "stars": 451,
+      "lastPushedAt": "2026-03-27",
+      "license": null,
+      "riskFlags": [
+        "unofficial-auth-proxy",
+        "network-external"
+      ],
+      "riskLevel": "high-caution",
+      "summaryZh": "围绕本地 Language Server 的非官方协议转码/本地代理桥接工具（存在随更新失效与账号风控风险，谨慎使用）。",
+      "openvsx": null,
+      "installCmd": "参见仓库 README",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 66,
+      "openIssues": 32,
+      "archived": false,
+      "topics": [
+        "antigravity",
+        "antigravity-tools",
+        "antigravity2api"
+      ],
+      "homepage": null,
+      "createdAt": "2026-03-23",
+      "detailCheckedAt": "2026-11-29T12:32:38.872Z",
+      "releaseTag": "v0.0.3",
+      "releaseAt": "2026-03-27",
+      "commits30d": 0,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "michaelzelbel/awesome-antigravity",
+      "name": "awesome-antigravity",
+      "repo": "https://github.com/MichaelZelbel/awesome-antigravity",
+      "kind": [
+        "curated-list"
+      ],
+      "category": "aggregator-directory",
+      "targets": [
+        "desktop-app",
+        "standalone-ide"
+      ],
+      "version": null,
+      "stars": 44,
+      "lastPushedAt": "2026-11-25",
+      "license": "MIT",
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "社区整理的新兴 Antigravity 精选列表，涵盖 IDE 扩展、自定义工作流与效率技巧。",
+      "openvsx": null,
+      "installCmd": "在线浏览 GitHub 仓库",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 51,
+      "openIssues": 13,
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "antigravity-ide",
+        "antigravity-skills",
+        "awesome",
+        "awesome-list",
+        "google-antigravity",
+        "mcp"
+      ],
+      "homepage": "https://discord.gg/X3um7vxX8J",
+      "createdAt": "2025-11-24",
+      "detailCheckedAt": "2026-11-29T12:32:40.105Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "commits30d": 56,
+      "commits30dCapped": false,
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "zhangyu-zjut/awesome-antigravity",
+      "name": "awesome-Antigravity",
+      "repo": "https://github.com/ZhangYu-zjut/awesome-Antigravity",
+      "kind": [
+        "curated-list"
+      ],
+      "category": "aggregator-directory",
+      "targets": [
+        "desktop-app",
+        "standalone-ide",
+        "cli"
+      ],
+      "version": null,
+      "stars": 161,
+      "lastPushedAt": "2026-01-14",
+      "license": null,
+      "riskFlags": [
+        "pure-local"
+      ],
+      "riskLevel": "safe",
+      "summaryZh": "偏中文社区实践的 Antigravity 指南合集，整理配置优化、限流管理与工作流提效技巧。",
+      "openvsx": null,
+      "installCmd": "在线浏览 GitHub 仓库",
+      "verified": true,
+      "unavailable": false,
+      "unavailableReason": null,
+      "forks": 24,
+      "openIssues": 13,
+      "archived": false,
+      "topics": [
+        "agentic-workflow",
+        "ai-coding",
+        "antigravity",
+        "awesome-list",
+        "cursor-alternative",
+        "gemini-3",
+        "google-antigravity",
+        "ide"
+      ],
+      "homepage": "https://www.awesome-antigravity.com/",
+      "createdAt": "2025-11-20",
+      "detailCheckedAt": "2026-11-29T12:32:41.426Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "addedAt": "2026-11-29"
+    }
+  ]
+}

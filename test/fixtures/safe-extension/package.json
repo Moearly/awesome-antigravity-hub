@@ -1,0 +1,5 @@
+{
+  "name": "safe-extension",
+  "engines": { "vscode": "^1.107.0" },
+  "contributes": {}
+}

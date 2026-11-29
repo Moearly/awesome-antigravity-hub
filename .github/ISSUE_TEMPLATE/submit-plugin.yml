@@ -1,0 +1,33 @@
+name: 提交 Antigravity 插件或扩展
+description: 向聚合中心推荐新的 Antigravity 原生插件、IDE 扩展、CLI 工具或 Skill 仓库
+title: "[投稿] "
+labels: ["submission"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 仓库地址
+      description: 请填写完整 HTTPS 仓库链接
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议分类
+      options:
+        - 上下文与配额监控面板 (monitor-quota)
+        - CLI 终端状态栏 (cli-statusline)
+        - 界面增强与汉化 (workflow-ui-enhance)
+        - Agent Skills / 规则与钩子库 (skills-rules-hooks)
+        - 开发工具与 MCP 集成 (dev-tools-mcp)
+        - 底层 SDK 与实验性代理 (sdk-proxy-experimental)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 中文简介与使用说明
+      description: 简述插件功能、适配端（桌面 App / Standalone IDE / CLI）及是否需要开启 CDP
+    validations:
+      required: true
