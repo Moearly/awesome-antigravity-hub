@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:42:26.781Z",
+  "updatedAt": "2026-11-29T12:43:27.736Z",
   "note": "待人工核对的新候选。确认后再写入 data/registry.json，不要直接把本文件渲染进正式目录。",
   "candidates": [
     {
@@ -2011,16 +2011,6 @@
       "version": "1.2.2",
       "description": "Live context window usage, prompt cache hit rate, and token intelligence for Antigravity",
       "source": "open-vsx"
-    },
-    {
-      "id": "octocat/hello-world",
-      "name": "Hello-World",
-      "repo": "https://github.com/octocat/Hello-World",
-      "description": "这是投稿工作流验证，不是 Antigravity 插件。",
-      "source": "submission",
-      "stars": null,
-      "lastPushedAt": null,
-      "license": null
     }
   ],
   "discoverError": null

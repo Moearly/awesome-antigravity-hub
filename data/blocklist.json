@@ -4,6 +4,10 @@
     {
       "id": "example/unrelated-physics-antigravity",
       "reason": "非 Google Antigravity 开发工具，属物理学/游戏同名项目"
+    },
+    {
+      "id": "octocat/hello-world",
+      "reason": "非 Antigravity 插件，投稿流程验证"
     }
   ]
 }
