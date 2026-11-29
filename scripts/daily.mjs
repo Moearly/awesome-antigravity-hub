@@ -67,6 +67,7 @@ if (isCli) {
     try {
       const result = await runDiscovery({ registryPath });
       discovered = result.candidates || [];
+      discoverError = result.discoverError || null;
     } catch (error) {
       discoverError = error.message;
     }
@@ -77,9 +78,7 @@ if (isCli) {
   const blocklist = loadJson(blocklistPath, { excludedRepos: [] });
   const blockedIds = idSet(blocklist.excludedRepos, 'id');
   const previous = loadJson(inboxPath, { candidates: [] });
-  const merged = discoverError
-    ? mergeInbox(previous, [], { knownIds, blockedIds, knownRepos })
-    : mergeInbox(previous, discovered, { knownIds, blockedIds, knownRepos });
+  const merged = mergeInbox(previous, discovered, { knownIds, blockedIds, knownRepos });
   const updatedAt = new Date().toISOString();
   const inbox = {
     updatedAt,

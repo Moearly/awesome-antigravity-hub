@@ -4,6 +4,7 @@ import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildRankings, findBaseline, mergeInbox, shiftDate, triageCandidate, writeSnapshot } from '../scripts/collect.mjs';
+import { GITHUB_QUERIES, mentionsAntigravity } from '../scripts/discover.mjs';
 import { scanDecay } from '../scripts/decay.mjs';
 import { isMaintainer, parseMaintainerCommand, parseSubmission, shouldApplyCommand } from '../scripts/issue-ops.mjs';
 import { renderSite } from '../scripts/render-site.mjs';
@@ -23,6 +24,26 @@ test('收件箱合并保留未再出现的候选，并去掉已收录和黑名�
   });
   assert.deepEqual(merged.candidates.map((item) => item.id), ['keep/old', 'new/plugin']);
   assert.equal(merged.added.length, 1);
+});
+
+test('搜索查询限定在 Antigravity，同一仓库的不同写法合并成一条', () => {
+  assert.equal(GITHUB_QUERIES.some((item) => /\bOR\b/.test(item.q)), false);
+  assert.equal(GITHUB_QUERIES.every((item) => /antigravity|\bagy\b|topic:antigravity/.test(item.q)), true);
+  assert.equal(mentionsAntigravity({ description: 'skills for cooking' }), false);
+  assert.equal(mentionsAntigravity({ name: 'agy-capsule', description: '' }), true);
+  const merged = mergeInbox(
+    { candidates: [{ id: 'lumidarin.agy-capsule', repo: 'https://github.com/Lumidarin/agy-capsule.git', description: 'openvsx' }] },
+    [{ id: 'lumidarin/agy-capsule', repo: 'https://github.com/lumidarin/agy-capsule', description: 'github', stars: 10 }],
+    { knownIds: new Set(), blockedIds: new Set(), knownRepos: new Set() },
+  );
+  assert.deepEqual(merged.candidates.map((item) => item.id), ['lumidarin/agy-capsule']);
+  assert.equal(merged.candidates[0].stars, 10);
+  const listed = mergeInbox(
+    { candidates: [] },
+    [{ id: 'ns.ext', repo: 'https://github.com/Known/Item/', description: 'antigravity plugin' }],
+    { knownIds: new Set(), blockedIds: new Set(), knownRepos: new Set(['https://github.com/known/item']) },
+  );
+  assert.equal(listed.candidates.length, 0);
 });
 
 test('分拣区分像插件、弱相关和没有 GitHub 地址', () => {

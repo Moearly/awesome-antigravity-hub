@@ -35,26 +35,63 @@ export const TRIAGE_LABEL = {
   'no-github': '没有 GitHub 地址',
 };
 
+export function githubSlug(url) {
+  const match = String(url || '').match(/github\.com\/([^/\s]+)\/([^/\s#?]+)/i);
+  if (!match) return '';
+  return `${match[1]}/${match[2].replace(/\.git$/i, '')}`.toLowerCase();
+}
+
+export function canonicalRepo(url) {
+  const slug = githubSlug(url);
+  return slug ? `https://github.com/${slug}` : String(url || '').trim().replace(/\/+$/, '').toLowerCase();
+}
+
+function inboxKey(item) {
+  return githubSlug(item?.repo) || String(item?.id || '').toLowerCase();
+}
+
+function sameRepo(left, right) {
+  const a = canonicalRepo(left);
+  const b = canonicalRepo(right);
+  return Boolean(a) && a === b && a.startsWith('https://github.com/');
+}
+
 function isListed(item, knownIds, blockedIds, knownRepos) {
   const id = String(item?.id || '').toLowerCase();
-  const repo = String(item?.repo || '').toLowerCase();
-  if (!id) return true;
-  return knownIds.has(id) || blockedIds.has(id) || (repo && knownRepos.has(repo));
+  const slug = githubSlug(item?.repo);
+  if (!id && !slug) return true;
+  if ((id && (knownIds.has(id) || blockedIds.has(id))) || (slug && (knownIds.has(slug) || blockedIds.has(slug)))) {
+    return true;
+  }
+  for (const known of knownRepos) {
+    if (sameRepo(known, item?.repo)) return true;
+  }
+  return false;
+}
+
+function preferId(previous, next) {
+  const left = String(previous?.id || '');
+  const right = String(next?.id || '');
+  if (left.includes('/') && !right.includes('/')) return left;
+  if (right.includes('/') && !left.includes('/')) return right;
+  return left || right;
 }
 
 export function mergeInbox(previous, discovered, { knownIds, blockedIds, knownRepos = new Set() }) {
   const map = new Map();
   for (const item of previous?.candidates || []) {
     if (isListed(item, knownIds, blockedIds, knownRepos)) continue;
-    map.set(String(item.id).toLowerCase(), item);
+    const key = inboxKey(item);
+    if (key) map.set(key, item);
   }
   const added = [];
   for (const item of discovered || []) {
     if (isListed(item, knownIds, blockedIds, knownRepos)) continue;
-    const id = String(item.id).toLowerCase();
-    if (!map.has(id)) added.push(item);
-    const prev = map.get(id);
-    map.set(id, prev ? { ...prev, ...item, id: prev.id || item.id } : item);
+    const key = inboxKey(item);
+    if (!key) continue;
+    if (!map.has(key)) added.push(item);
+    const prev = map.get(key);
+    map.set(key, prev ? { ...prev, ...item, id: preferId(prev, item) } : item);
   }
   return { candidates: [...map.values()], added };
 }

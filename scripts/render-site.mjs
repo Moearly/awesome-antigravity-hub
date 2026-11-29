@@ -11,21 +11,23 @@ const CSS = `
 :root { color-scheme: light; --ink: #17211c; --muted: #5c675f; --line: #d7e2db; --paper: #f3f7f4; --card: #ffffff; --accent: #0f6b4c; }
 * { box-sizing: border-box; }
 body { margin: 0; font: 16px/1.55 "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: var(--ink); background-color: var(--paper); background-image: linear-gradient(rgba(15,107,76,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(15,107,76,.05) 1px, transparent 1px); background-size: 28px 28px; }
-a { color: var(--accent); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
 .topbar { position: sticky; top: 0; z-index: 2; background: rgba(243,247,244,.94); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
 .topbar-inner, main, .footer-inner { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
-.topbar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 12px 0; }
+.topbar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 12px 0; }
 .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
-nav, .lang { display: flex; flex-wrap: wrap; gap: 14px; }
-nav a, .lang a { color: var(--ink); text-decoration: none; }
+nav, .lang, .bar-end { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.bar-end { margin-left: auto; gap: 12px; }
+nav a, .lang a, .bar-end > a:not(.submit) { color: var(--ink); text-decoration: none; }
 nav a:hover, .lang a:hover { color: var(--accent); }
 main { padding: 28px 0 8px; }
 h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 8px; }
 h2 { font-size: 1.25rem; margin: 28px 0 8px; }
 .muted { color: var(--muted); }
 .hero { max-width: 760px; }
-.search { display: flex; gap: 8px; margin: 16px 0; }
-.search input { flex: 1; border: 1px solid var(--line); border-radius: 999px; padding: 12px 16px; font: inherit; background: var(--card); }
+.search { display: flex; align-items: center; gap: 8px; margin: 12px 0; padding: 4px 4px 4px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; }
+.search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 10px 0; font: inherit; outline: none; }
 .search button, .submit { background: var(--accent); color: white; border: 0; border-radius: 999px; padding: 10px 16px; font: inherit; text-decoration: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
 .chip { display: inline-block; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; border-radius: 999px; padding: 4px 12px; }
@@ -34,10 +36,14 @@ h2 { font-size: 1.25rem; margin: 28px 0 8px; }
 .stat { padding: 16px; }
 .stat span { color: var(--muted); }
 .stat strong { display: block; font-size: 1.7rem; margin-top: 4px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
-.card { padding: 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; align-items: stretch; }
+.card { display: flex; flex-direction: column; padding: 14px; min-width: 0; }
 .card h3, .card p { margin: 0; }
-.card-top { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); font-size: .9rem; }
+.card h3 { overflow-wrap: anywhere; }
+.card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; color: var(--muted); font-size: .85rem; }
+.repo-id { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stars { flex: none; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--ink); }
+.summary { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .tag { font-size: .78rem; border-radius: 999px; padding: 2px 8px; background: #e7f3ec; color: var(--accent); }
 .tag.risk-high { background: #fde8e4; color: #9f2a1f; }
@@ -46,6 +52,7 @@ h2 { font-size: 1.25rem; margin: 28px 0 8px; }
 .tag.risk-safe { background: #e7f3ec; color: var(--accent); }
 .rank { display: grid; grid-template-columns: 3rem 1fr; gap: 4px 12px; padding: 12px 14px; margin: 8px 0; }
 .rank .n { font-variant-numeric: tabular-nums; color: var(--muted); }
+.rank .metric { margin-left: .45rem; white-space: nowrap; }
 .rank p { margin: 4px 0 0; }
 .metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; padding: 12px; margin: 12px 0; }
 .metric-grid div { display: flex; flex-direction: column; }
@@ -59,7 +66,10 @@ footer { margin-top: 28px; background: #e7f0ea; border-top: 1px solid var(--line
 .footer-inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 28px 0 40px; }
 .footer-inner h2 { margin-top: 0; font-size: 1rem; }
 .footer-inner a { display: block; margin: 4px 0; }
-.stat { color: inherit; text-decoration: none; display: block; }
+.stat, .stat strong { color: inherit; text-decoration: none; }
+.stat { display: block; }
+.stat:hover { text-decoration: none; }
+.stat strong { color: var(--accent); }
 .stat:hover { border-color: var(--accent); }
 .chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
@@ -67,8 +77,9 @@ footer { margin-top: 28px; background: #e7f0ea; border-top: 1px solid var(--line
 .board-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
 .board-tabs button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
 .actions, .card-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.card-actions { margin-top: 8px; }
+.card p.card-actions { margin-top: auto; padding-top: 8px; }
 @media (max-width: 800px) {
+  .bar-end { margin-left: 0; }
   .stat-grid, .footer-inner { grid-template-columns: 1fr 1fr; }
 }
 `;
@@ -193,10 +204,12 @@ function page({ locale, pageRel, title, body, pagesUrl, repository }) {
     ${navLink(pageRel, locale, 'rankings/index.html', text.navRank)}
     ${navLink(pageRel, locale, 'categories/index.html', text.navCategories)}
     <a href="${relLink(pageRel, 'plugins.json')}">${escapeHtml(text.navData)}</a>
+  </nav>
+  <div class="bar-end">
     ${github}
     ${submit ? `<a class="submit" href="${escapeHtml(submit)}">${escapeHtml(text.navSubmit)}</a>` : ''}
-  </nav>
-  <div class="lang">${languageNav(locale, pageRel)}</div>
+    <div class="lang">${languageNav(locale, pageRel)}</div>
+  </div>
 </div></div>
 <main>
 ${body}
@@ -262,10 +275,10 @@ function pluginCard(item, pageRel, locale) {
   const stars = typeof item.stars === 'number' ? `${formatCount(item.stars, locale)} Star` : locale.missing;
   const github = item.repo ? `<a href="${escapeHtml(item.repo)}">${escapeHtml(text.navGithub)}</a>` : '';
   return `<article class="card" data-id="${escapeHtml(item.id)}" data-name="${escapeHtml(item.name || '')}" data-category="${escapeHtml(item.category || '')}" data-stars="${typeof item.stars === 'number' ? String(item.stars) : ''}" data-pushed="${escapeHtml(item.lastPushedAt || '')}" data-risk="${escapeHtml(item.riskLevel || '')}" data-verified="${item.verified === true ? '1' : '0'}">
-  <div class="card-top"><span>${escapeHtml(item.id)}</span><strong>${escapeHtml(stars)}</strong></div>
+  <div class="card-top"><span class="repo-id">${escapeHtml(item.id)}</span><strong class="stars">${escapeHtml(stars)}</strong></div>
   <h3>${itemLink(item, pageRel, locale)}</h3>
   <div class="tags"><span class="${riskClass(item.riskLevel)}">${escapeHtml(risk)}</span><span class="tag">${escapeHtml(category)}</span></div>
-  <p>${summary(item, locale)}</p>
+  <p class="summary">${summary(item, locale)}</p>
   <p class="card-actions">${github}</p>
 </article>`;
 }
@@ -444,7 +457,7 @@ function within30(date, today) {
 
 function rankList(rows, pageRel, locale, metric) {
   if (!rows.length) return `<p class="muted">${escapeHtml(locale.strings.emptyBoard)}</p>`;
-  return rows.map((item, index) => `<article class="rank"><span class="n">${String(index + 1).padStart(2, '0')}</span><div>${itemLink(item, pageRel, locale)} <span class="muted">${metric(item)}</span><p>${summary(item, locale)}</p></div></article>`).join('\n');
+  return rows.map((item, index) => `<article class="rank"><span class="n">${String(index + 1).padStart(2, '0')}</span><div>${itemLink(item, pageRel, locale)}<span class="muted metric">${metric(item)}</span><p>${summary(item, locale)}</p></div></article>`).join('\n');
 }
 
 function deltaList(rows, pageRel, locale, noun) {
