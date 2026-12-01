@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { canonicalRepo, githubSlug } from './collect.mjs';
+import { canonicalRepo, githubSlug, selfRepoSlugs } from './collect.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PAGE_SIZE = 100;
@@ -107,7 +107,10 @@ export async function runDiscovery({ registryPath = join(ROOT, 'data/registry.js
   const blocklist = JSON.parse(readFileSync(blocklistPath, 'utf8'));
   const knownIds = new Set((registry.items || []).map((item) => String(item.id).toLowerCase()));
   const knownRepos = new Set((registry.items || []).map((item) => canonicalRepo(item.repo)));
-  const blockedIds = new Set((blocklist.excludedRepos || []).map((item) => String(item.id).toLowerCase()));
+  const blockedIds = new Set([
+    ...(blocklist.excludedRepos || []).map((item) => String(item.id).toLowerCase()),
+    ...selfRepoSlugs(resolve(dirname(registryPath), '..')),
+  ]);
 
   if (dryRun) {
     return { dryRun: true, knownCount: knownIds.size, blockedCount: blockedIds.size, candidates: [], discoverError: null };

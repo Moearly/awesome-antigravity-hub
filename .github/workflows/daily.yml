@@ -2,7 +2,8 @@ name: 每日收集并发布站点
 
 on:
   schedule:
-    - cron: "15 2 * * *"
+    - cron: "37 2 * * *"
+    - cron: "23 14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,8 +37,14 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: node scripts/daily.mjs
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            node scripts/daily.mjs --if-missing-today
+          else
+            node scripts/daily.mjs
+          fi
       - name: 提交收集结果
+        if: steps.collect.outputs.skipped != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,10 +57,12 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
       - uses: actions/upload-pages-artifact@v3
+        if: steps.collect.outputs.skipped != 'true'
         with:
           path: docs
       - id: deployment
+        if: steps.collect.outputs.skipped != 'true'
         uses: actions/deploy-pages@v4
       - name: 收集失败时标红
-        if: steps.collect.outcome == 'failure'
+        if: steps.collect.outputs.skipped != 'true' && steps.collect.outcome == 'failure'
         run: exit 1

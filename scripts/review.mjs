@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { auditLocalDirectory } from './audit.mjs';
+import { renderTriageMarkdown, sortCandidates } from './collect.mjs';
 import { renderHubDocs } from './render-readme.mjs';
 import { renderSite } from './render-site.mjs';
 import { buildCandidateEntry } from './summarize.mjs';
@@ -85,6 +86,7 @@ export function rejectById(root, id, reason) {
   inbox.updatedAt = new Date().toISOString();
   saveJson(inboxPath, inbox);
   saveJson(blocklistPath, blocklist);
+  writeFileSync(resolve(root, 'data/inbox-triage.md'), renderTriageMarkdown(inbox.candidates, inbox.updatedAt), 'utf8');
   return { ok: true, removed: result.removed };
 }
 
@@ -113,6 +115,7 @@ export function promoteById(root, id) {
   inbox.updatedAt = new Date().toISOString();
   saveJson(registryPath, registry);
   saveJson(inboxPath, inbox);
+  writeFileSync(resolve(root, 'data/inbox-triage.md'), renderTriageMarkdown(inbox.candidates, inbox.updatedAt), 'utf8');
   renderHubDocs(root);
   renderSite(root);
   return { ok: true, entry };
@@ -124,7 +127,7 @@ if (isCli) {
   const inbox = loadJson(resolve(ROOT, 'data/inbox.json'));
 
   if (command === 'list') {
-    const lines = (inbox.candidates || []).map(formatInboxLine);
+    const lines = sortCandidates(inbox.candidates || []).map(formatInboxLine);
     console.log(lines.join('\n'));
     console.error(`共 ${lines.length} 条待审核`);
     process.exit(0);

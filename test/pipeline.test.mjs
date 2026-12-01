@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { buildRankings, findBaseline, mergeInbox, shiftDate, triageCandidate, writeSnapshot } from '../scripts/collect.mjs';
+import { buildRankings, findBaseline, mergeInbox, renderTriageMarkdown, selfRepoSlugs, shiftDate, sortCandidates, triageCandidate, writeSnapshot } from '../scripts/collect.mjs';
+import { hasTodaySnapshot } from '../scripts/daily.mjs';
 import { GITHUB_QUERIES, mentionsAntigravity } from '../scripts/discover.mjs';
 import { scanDecay } from '../scripts/decay.mjs';
 import { isMaintainer, parseMaintainerCommand, parseSubmission, shouldApplyCommand } from '../scripts/issue-ops.mjs';
@@ -166,4 +167,33 @@ test('旁人的审核口令不会进入维护者路径', () => {
   const submission = parseSubmission('### GitHub 仓库地址\n\nhttps://github.com/Octo/Widget.git\n\n### 中文简介与使用说明\n\n一个插件\n');
   assert.equal(submission.id, 'octo/widget');
   assert.equal(submission.description, '一个插件');
+});
+
+test('收件箱分拣与列表按 Star 降序排列，无 Star 排在最后', () => {
+  const sorted = sortCandidates([
+    { id: 'a/zero', repo: 'https://github.com/a/zero', stars: 0, description: 'antigravity plugin' },
+    { id: 'a/none', repo: 'https://github.com/a/none', description: 'antigravity plugin' },
+    { id: 'a/high', repo: 'https://github.com/a/high', stars: 200, description: 'antigravity plugin' },
+    { id: 'a/mid', repo: 'https://github.com/a/mid', stars: 15, lastPushedAt: '2026-11-30', description: 'antigravity plugin' },
+  ]);
+  assert.deepEqual(sorted.map((item) => item.id), ['a/high', 'a/mid', 'a/zero', 'a/none']);
+  const md = renderTriageMarkdown(sorted, '2026-12-01T00:00:00.000Z');
+  assert.ok(md.indexOf('a/high') < md.indexOf('a/mid'));
+  assert.ok(md.indexOf('a/mid') < md.indexOf('a/zero'));
+  assert.ok(md.indexOf('a/zero') < md.indexOf('a/none'));
+});
+
+test('selfRepoSlugs 可提取 site.json 与环境变量中的自身仓库', () => {
+  const root = mkdtempSync(join(tmpdir(), 'agy-self-'));
+  mkdirSync(join(root, 'data'), { recursive: true });
+  writeFileSync(join(root, 'data/site.json'), JSON.stringify({ repository: 'https://github.com/Moearly/awesome-antigravity-hub' }), 'utf8');
+  assert.deepEqual(selfRepoSlugs(root, ''), ['moearly/awesome-antigravity-hub']);
+  assert.deepEqual(selfRepoSlugs(root, 'Other/Repo'), ['other/repo', 'moearly/awesome-antigravity-hub']);
+});
+
+test('hasTodaySnapshot 能正确判断当天快照是否存在', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'agy-snap-'));
+  assert.equal(hasTodaySnapshot(dir, '2026-12-01'), false);
+  writeSnapshot(dir, { items: [] }, '2026-12-01');
+  assert.equal(hasTodaySnapshot(dir, '2026-12-01'), true);
 });

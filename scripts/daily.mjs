@@ -1,9 +1,9 @@
 // 每日收集：同步详情指标，合并收件箱，写当天快照，渲染目录和站点。
 // 候选不会自动进入 registry.json。
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { ensureAddedAt, mergeInbox, pruneHistory, renderTriageMarkdown, triageCandidate, writeSnapshot } from './collect.mjs';
+import { ensureAddedAt, mergeInbox, pruneHistory, renderTriageMarkdown, selfRepoSlugs, triageCandidate, writeSnapshot } from './collect.mjs';
 import { runDiscovery } from './discover.mjs';
 import { upsertIssueByTitle } from './github-issue.mjs';
 import { DIGEST_ISSUE_TITLE } from './labels.mjs';
@@ -12,6 +12,15 @@ import { renderSite } from './render-site.mjs';
 import { syncRegistryMetadata } from './sync-metadata.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+
+export function hasTodaySnapshot(historyDir, date) {
+  return existsSync(join(historyDir, `${date}.json`));
+}
+
+function setOutput(key, value) {
+  if (!process.env.GITHUB_OUTPUT) return;
+  appendFileSync(process.env.GITHUB_OUTPUT, `${key}=${value}\n`);
+}
 
 export function buildDailyStatus({ ranAt, registryCount, sync, inboxCount, inboxAdded = 0, discoverError, historyDate = null, triage = null }) {
   return {
@@ -48,6 +57,13 @@ function idSet(items, key) {
 
 const isCli = process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url;
 if (isCli) {
+  const historyDate = new Date().toISOString().slice(0, 10);
+  const historyDir = resolve(ROOT, 'data/history');
+  if (process.argv.includes('--if-missing-today') && hasTodaySnapshot(historyDir, historyDate)) {
+    setOutput('skipped', 'true');
+    console.log(JSON.stringify({ skipped: true, reason: 'today-snapshot-exists', historyDate }));
+    process.exit(0);
+  }
   const registryPath = resolve(ROOT, 'data/registry.json');
   const inboxPath = resolve(ROOT, 'data/inbox.json');
   const blocklistPath = resolve(ROOT, 'data/blocklist.json');
@@ -76,7 +92,7 @@ if (isCli) {
   const knownIds = idSet(registry.items, 'id');
   const knownRepos = idSet(registry.items, 'repo');
   const blocklist = loadJson(blocklistPath, { excludedRepos: [] });
-  const blockedIds = idSet(blocklist.excludedRepos, 'id');
+  const blockedIds = new Set([...idSet(blocklist.excludedRepos, 'id'), ...selfRepoSlugs(ROOT)]);
   const previous = loadJson(inboxPath, { candidates: [] });
   const merged = mergeInbox(previous, discovered, { knownIds, blockedIds, knownRepos });
   const updatedAt = new Date().toISOString();
@@ -92,8 +108,6 @@ if (isCli) {
   const triage = { likely: 0, weak: 0, 'no-github': 0 };
   for (const candidate of merged.candidates) triage[triageCandidate(candidate)] += 1;
 
-  const historyDate = new Date().toISOString().slice(0, 10);
-  const historyDir = resolve(ROOT, 'data/history');
   writeSnapshot(historyDir, registry, historyDate);
   pruneHistory(historyDir, historyDate);
 
@@ -125,6 +139,7 @@ if (isCli) {
     }
   }
 
+  setOutput('skipped', 'false');
   console.log(JSON.stringify({ ...status, renderedCategories: rendered.categories, siteToday: site.today, windowOk: site.windowOk }, null, 2));
   if (discoverError) process.exitCode = 1;
 }

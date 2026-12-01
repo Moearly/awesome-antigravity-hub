@@ -96,6 +96,32 @@ export function mergeInbox(previous, discovered, { knownIds, blockedIds, knownRe
   return { candidates: [...map.values()], added };
 }
 
+export function sortCandidates(candidates) {
+  return (candidates || []).slice().sort((a, b) => {
+    const aHas = typeof a?.stars === 'number';
+    const bHas = typeof b?.stars === 'number';
+    if (aHas !== bHas) return aHas ? -1 : 1;
+    if (aHas && bHas && b.stars !== a.stars) return b.stars - a.stars;
+    const pushed = String(b?.lastPushedAt || '').localeCompare(String(a?.lastPushedAt || ''));
+    if (pushed !== 0) return pushed;
+    return String(a?.id || '').localeCompare(String(b?.id || ''));
+  });
+}
+
+export function selfRepoSlugs(rootDir, envRepo = process.env.GITHUB_REPOSITORY || '') {
+  const slugs = new Set();
+  const envClean = String(envRepo || '').trim().toLowerCase();
+  if (/^[^/\s]+\/[^/\s]+$/.test(envClean)) slugs.add(envClean);
+  try {
+    const site = JSON.parse(readFileSync(join(rootDir, 'data/site.json'), 'utf8'));
+    const slug = githubSlug(site?.repository);
+    if (slug) slugs.add(slug);
+  } catch {
+    // 忽略缺少或不可读的 site.json
+  }
+  return [...slugs];
+}
+
 export function renderTriageMarkdown(candidates, updatedAt) {
   const groups = { likely: [], weak: [], 'no-github': [] };
   for (const candidate of candidates || []) {
@@ -107,7 +133,7 @@ export function renderTriageMarkdown(candidates, updatedAt) {
     const desc = String(candidate.description || '').replace(/\s+/g, ' ').slice(0, 90);
     return `- \`${candidate.id}\` ${stars} — ${desc || '无简介'}`;
   };
-  const section = (kind) => `## ${TRIAGE_LABEL[kind]}\n\n${groups[kind].length ? groups[kind].map(line).join('\n') : '（无）'}`;
+  const section = (kind) => `## ${TRIAGE_LABEL[kind]}\n\n${groups[kind].length ? sortCandidates(groups[kind]).map(line).join('\n') : '（无）'}`;
   return [
     '# 收件箱分拣',
     '',

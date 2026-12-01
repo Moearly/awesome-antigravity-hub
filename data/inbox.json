@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:40:19.378Z",
+  "updatedAt": "2026-12-01T14:11:04.465Z",
   "note": "待人工核对的新候选。确认后再写入 data/registry.json，不要直接把本文件渲染进正式目录。",
   "candidates": [
     {
@@ -1823,16 +1823,6 @@
       "lastPushedAt": "2026-11-29",
       "license": null,
       "description": "",
-      "source": "github"
-    },
-    {
-      "id": "moearly/awesome-antigravity-hub",
-      "name": "awesome-antigravity-hub",
-      "repo": "https://github.com/Moearly/awesome-antigravity-hub",
-      "stars": 0,
-      "lastPushedAt": "2026-11-29",
-      "license": null,
-      "description": "Antigravity 插件与扩展中文聚合目录，带静态安全评级和每日榜单",
       "source": "github"
     },
     {
