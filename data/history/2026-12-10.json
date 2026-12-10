@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "lumidarin/agy-capsule",
+      "stars": 500,
+      "forks": 22,
+      "openvsxDownloads": 680,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "lumidarin/agy-capsule-cli",
+      "stars": 3,
+      "forks": 0,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "n2ns/antigravity-panel",
+      "stars": 976,
+      "forks": 47,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "jlcodes99/vscode-antigravity-cockpit",
+      "stars": 4883,
+      "forks": 148,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-11-12"
+    },
+    {
+      "id": "pinkpixel-dev/quota",
+      "stars": 39,
+      "forks": 7,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-01"
+    },
+    {
+      "id": "yuhuan-dev/antigravity-usage-monitor",
+      "stars": 1173,
+      "forks": 99,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-10"
+    },
+    {
+      "id": "wycocoyu/agy-context-dashboard",
+      "stars": 474,
+      "forks": 26,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-10"
+    },
+    {
+      "id": "llysh-hannari/antigravity-codex-claude-effort-slider",
+      "stars": 22,
+      "forks": 1,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-04"
+    },
+    {
+      "id": "antigravity-cn-community/antigravity-chinese-localization",
+      "stars": 5958,
+      "forks": 141,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-10"
+    },
+    {
+      "id": "qqxpee/antigravity2-cn",
+      "stars": 3676,
+      "forks": 170,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-10"
+    },
+    {
+      "id": "obra/superpowers",
+      "stars": 335592,
+      "forks": 29959,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "stars": 51257,
+      "forks": 7448,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "ar27111994/antigravity-awesome-skills",
+      "stars": 16,
+      "forks": 2,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "smartworldarafath/google_antigravity_plugins",
+      "stars": 17,
+      "forks": 2,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "rmyndharis/antigravity-skills",
+      "stars": 2265,
+      "forks": 313,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-02"
+    },
+    {
+      "id": "coderabbitai/antigravity-plugin",
+      "stars": null,
+      "forks": null,
+      "openvsxDownloads": null,
+      "lastPushedAt": null
+    },
+    {
+      "id": "apify/apify-antigravity-plugin",
+      "stars": 0,
+      "forks": 1,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "jkfujinami/antigravity-client",
+      "stars": 22,
+      "forks": 7,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-10-04"
+    },
+    {
+      "id": "lbjlaq/antigravity-tools-ls",
+      "stars": 454,
+      "forks": 66,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-03-27"
+    },
+    {
+      "id": "michaelzelbel/awesome-antigravity",
+      "stars": 49,
+      "forks": 69,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "zhangyu-zjut/awesome-antigravity",
+      "stars": 162,
+      "forks": 29,
+      "openvsxDownloads": null,
+      "lastPushedAt": "2026-01-14"
+    }
+  ]
+}
