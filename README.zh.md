@@ -4,7 +4,7 @@
 
 Google Antigravity 的插件、IDE 扩展、CLI 工具和技能包清单。每一行都有静态风险标签，标签来自源码扫描，扫描不运行插件。
 
-[![可访问: 20](https://img.shields.io/badge/%E5%8F%AF%E8%AE%BF%E9%97%AE-20-0f6b4c?style=flat-square)](https://moearly.github.io/awesome-antigravity-hub/zh/) [![失效: 1](https://img.shields.io/badge/%E5%A4%B1%E6%95%88-1-8b949e?style=flat-square)](https://moearly.github.io/awesome-antigravity-hub/zh/) [![数据日期: 2026-12-10](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%97%A5%E6%9C%9F-2026--12--10-0969da?style=flat-square)](https://moearly.github.io/awesome-antigravity-hub/zh/)
+[![可访问: 20](https://img.shields.io/badge/%E5%8F%AF%E8%AE%BF%E9%97%AE-20-0f6b4c?style=flat-square)](https://moearly.github.io/awesome-antigravity-hub/zh/) [![失效: 1](https://img.shields.io/badge/%E5%A4%B1%E6%95%88-1-8b949e?style=flat-square)](https://moearly.github.io/awesome-antigravity-hub/zh/) [![数据日期: 2026-12-11](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%97%A5%E6%9C%9F-2026--12--11-0969da?style=flat-square)](https://moearly.github.io/awesome-antigravity-hub/zh/)
 
 仍可访问 **20** 个仓库，失效 **1** 个。 [注册表](./data/registry.json) · [网站](https://moearly.github.io/awesome-antigravity-hub/zh/)
 
@@ -59,7 +59,7 @@ Google Antigravity 的插件、IDE 扩展、CLI 工具和技能包清单。每�
 - [antigravity-panel](https://github.com/n2ns/antigravity-panel) ![stars](https://img.shields.io/github/stars/n2ns/antigravity-panel?style=flat-square) ![forks](https://img.shields.io/github/forks/n2ns/antigravity-panel?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/n2ns/antigravity-panel?style=flat-square)
 
   ![风险: 低](https://img.shields.io/badge/%E9%A3%8E%E9%99%A9-%E4%BD%8E-0969da?style=flat-square) ![形态: IDE](https://img.shields.io/badge/%E5%BD%A2%E6%80%81-IDE-57606a?style=flat-square) ![分类: 上下文与配额](https://img.shields.io/badge/%E5%88%86%E7%B1%BB-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E9%85%8D%E9%A2%9D-0f6b4c?style=flat-square) 面向 Antigravity IDE 的配额监控与缓存清理面板，支持预测 Gemini/Claude/GPT 配额耗尽时间与 Brain 缓存清理。
-- [agy-capsule](https://github.com/Lumidarin/agy-capsule) ![stars](https://img.shields.io/github/stars/Lumidarin/agy-capsule?style=flat-square) ![forks](https://img.shields.io/github/forks/Lumidarin/agy-capsule?style=flat-square) ![Open VSX: 680](https://img.shields.io/badge/Open_VSX-680-0969da?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Lumidarin/agy-capsule?style=flat-square)
+- [agy-capsule](https://github.com/Lumidarin/agy-capsule) ![stars](https://img.shields.io/github/stars/Lumidarin/agy-capsule?style=flat-square) ![forks](https://img.shields.io/github/forks/Lumidarin/agy-capsule?style=flat-square) ![Open VSX: 687](https://img.shields.io/badge/Open_VSX-687-0969da?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Lumidarin/agy-capsule?style=flat-square)
 
   ![风险: 中](https://img.shields.io/badge/%E9%A3%8E%E9%99%A9-%E4%B8%AD-d4a017?style=flat-square) ![形态: 桌面, IDE](https://img.shields.io/badge/%E5%BD%A2%E6%80%81-%E6%A1%8C%E9%9D%A2%2C_IDE-57606a?style=flat-square) ![分类: 上下文与配额](https://img.shields.io/badge/%E5%88%86%E7%B1%BB-%E4%B8%8A%E4%B8%8B%E6%96%87%E4%B8%8E%E9%85%8D%E9%A2%9D-0f6b4c?style=flat-square) 在输入框底栏与侧栏实时展示上下文构成、多模型配额、生成速度（TPS）、思考强度滑条与 Token 用量热力图。
 - [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) ![stars](https://img.shields.io/github/stars/wycocoyu/agy-context-dashboard?style=flat-square) ![forks](https://img.shields.io/github/forks/wycocoyu/agy-context-dashboard?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/wycocoyu/agy-context-dashboard?style=flat-square)
