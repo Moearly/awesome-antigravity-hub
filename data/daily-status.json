@@ -1,16 +1,16 @@
 {
-  "ranAt": "2026-12-14T05:10:16.012Z",
+  "ranAt": "2026-12-15T11:32:56.210Z",
   "registryCount": 21,
   "synced": 20,
   "syncFailed": 1,
   "syncSkipped": 0,
-  "inboxCount": 5242,
-  "inboxAdded": 290,
+  "inboxCount": 5533,
+  "inboxAdded": 291,
   "discoverError": null,
-  "historyDate": "2026-12-14",
+  "historyDate": "2026-12-15",
   "triage": {
-    "likely": 3040,
-    "weak": 1985,
+    "likely": 3216,
+    "weak": 2100,
     "no-github": 217
   },
   "listedPolicy": "inbox-only",
