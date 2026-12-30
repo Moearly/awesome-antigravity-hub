@@ -1,250 +1,251 @@
 # 收件箱分拣
 
-更新时间：2026-12-29T09:59:53.856Z
+更新时间：2026-12-30T09:51:59.072Z
 
-待审 8937 条。像插件 5213，弱相关 3503，没有 GitHub 地址 221。
+待审 9176 条。像插件 5347，弱相关 3607，没有 GitHub 地址 222。
 
 未审核候选不会进入正式目录，也不会出现在公开站点。
 
 ## 像插件
 
-- `nextlevelbuilder/ui-ux-pro-max-skill` Star 175268 — An AI skill that provides design intelligence for building professional UI/UX across multi
-- `graphify-labs/graphify` Star 166178 — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled
-- `addyosmani/agent-skills` Star 127302 — Production-grade engineering skills for AI coding agents.
-- `alishahryar1/free-claude-code` Star 82647 — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for 
-- `composiohq/awesome-claude-skills` Star 82435 — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI wo
-- `k-dense-ai/scientific-agent-skills` Star 62098 — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 2
-- `mksglu/context-mode` Star 45112 — Free, local plugin that keeps tool output out of your coding agent's context window. Sandb
-- `wshobson/agents` Star 44233 — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenC
-- `google/elephant-goldfish-model` Star 28612 — Open-source plugin for designing and reviewing software with agents
-- `jlcodes99/cockpit-tools` Star 22956 —  🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / 
-- `google-labs-code/stitch-skills` Star 19143 — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows 
-- `yishentu/claudian` Star 16421 — An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator i
-- `0x0funky/agent-sprite-forge` Star 11822 — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole 
-- `noefabris/opencode-antigravity-auth` Star 11194 — Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can us
-- `zenstory-ai/oh-story` Star 10017 — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for
-- `backnotprop/pstack` Star 9855 — Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-ass
+- `nextlevelbuilder/ui-ux-pro-max-skill` Star 176164 — An AI skill that provides design intelligence for building professional UI/UX across multi
+- `graphify-labs/graphify` Star 166791 — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled
+- `addyosmani/agent-skills` Star 127499 — Production-grade engineering skills for AI coding agents.
+- `alishahryar1/free-claude-code` Star 82835 — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for 
+- `composiohq/awesome-claude-skills` Star 82493 — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI wo
+- `k-dense-ai/scientific-agent-skills` Star 62206 — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 2
+- `mksglu/context-mode` Star 45273 — Free, local plugin that keeps tool output out of your coding agent's context window. Sandb
+- `wshobson/agents` Star 44275 — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenC
+- `google/elephant-goldfish-model` Star 28697 — Open-source plugin for designing and reviewing software with agents
+- `jlcodes99/cockpit-tools` Star 23030 —  🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / 
+- `google-labs-code/stitch-skills` Star 19173 — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows 
+- `yishentu/claudian` Star 16426 — An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator i
+- `0x0funky/agent-sprite-forge` Star 14096 — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole 
+- `noefabris/opencode-antigravity-auth` Star 11196 — Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can us
+- `backnotprop/pstack` Star 10081 — Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-ass
+- `zenstory-ai/oh-story` Star 10051 — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for
 - `zenstory-ai/oh-story-claudecode` Star 9575 — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for
-- `htdt/godogen` Star 7962 — Skills for Claude Code, Codex and Antigravity to build games, and anything else a game eng
-- `doorlessai/explainer-video` Star 7609 — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,
-- `whitebr1ck/agy-powertools` Star 7536 — Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
-- `tech-leads-club/agent-skills` Star 7328 — The secure, validated skill registry for professional AI coding agents. Extend Antigravity
-- `conorbronsdon/avoid-ai-writing` Star 7101 — Skill that audits and rewrites content to remove AI writing patterns. Use it with your fav
-- `ink-q/agy-fast` Star 6510 — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM tur
-- `mcncarl/yichen-skills` Star 5617 — 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ da
-- `sandbox-quantum/switch` Star 5559 — Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude C
-- `minglink/dsh-infinite-gen-5` Star 5437 — 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, C
-- `nguyenphutrong/quotio` Star 4941 — Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies yo
-- `elvisc06/antigravity-context-viewer` Star 4293 — Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher
-- `samber/cc-skills-golang` Star 4219 — 🧑‍🎨 A collection of Golang agentic skills that works
-- `nanako0129/sepia` Star 4165 — De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with n
+- `htdt/godogen` Star 7974 — Skills for Claude Code, Codex and Antigravity to build games, and anything else a game eng
+- `doorlessai/explainer-video` Star 7833 — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,
+- `whitebr1ck/agy-powertools` Star 7569 — Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
+- `tech-leads-club/agent-skills` Star 7330 — The secure, validated skill registry for professional AI coding agents. Extend Antigravity
+- `conorbronsdon/avoid-ai-writing` Star 7113 — Skill that audits and rewrites content to remove AI writing patterns. Use it with your fav
+- `ink-q/agy-fast` Star 6598 — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM tur
+- `mcncarl/yichen-skills` Star 5625 — 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ da
+- `sandbox-quantum/switch` Star 5570 — Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude C
+- `minglink/dsh-infinite-gen-5` Star 5459 — 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, C
+- `nguyenphutrong/quotio` Star 4942 — Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies yo
+- `elvisc06/antigravity-context-viewer` Star 4353 — Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher
+- `samber/cc-skills-golang` Star 4223 — 🧑‍🎨 A collection of Golang agentic skills that works
+- `nanako0129/sepia` Star 4175 — De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with n
 - `gnekt/my-brain-is-full-crew` Star 3999 — Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat a
-- `gemini-cli-extensions/conductor` Star 3931 — A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development 
-- `nanaism/yomiyasu` Star 3912 — AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natu
+- `gemini-cli-extensions/conductor` Star 3932 — A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development 
+- `nanaism/yomiyasu` Star 3919 — AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natu
 - `gotalab/cc-sdd` Star 3824 — Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD 
 - `elviscjn-cjn/antigravity-context-viewer` Star 3497 — Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher
-- `amelnagdy/delegate-skills` Star 2968 — Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yo
-- `draculabo/antigravitymanager` Star 2736 — Antigravity Manager is a desktop application for managing the Google accounts used by Anti
-- `illyism/seo-skills` Star 2728 — 32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SE
-- `wusimpl/antigravityquotawatcher` Star 2270 — Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)
-- `jazzenchen/agent-hud-open` Star 2238 — A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessi
-- `yushui2022/moltskin-browser` Star 1960 — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles,
-- `neolabhq/context-engineering-kit` Star 1916 — Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible wit
-- `yuexps/antigravity-hans` Star 1822 — 反重力/Antigravity汉化，为 Google Antigravity 及 Antigravity IDE 提供的中文汉化工具。
+- `amelnagdy/delegate-skills` Star 2982 — Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yo
+- `illyism/seo-skills` Star 2741 — 32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SE
+- `draculabo/antigravitymanager` Star 2737 — Antigravity Manager is a desktop application for managing the Google accounts used by Anti
+- `yushui2022/moltskin-browser` Star 2466 — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles,
+- `jazzenchen/agent-hud-open` Star 2292 — A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessi
+- `wusimpl/antigravityquotawatcher` Star 2269 — Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)
+- `neolabhq/context-engineering-kit` Star 1915 — Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible wit
+- `yuexps/antigravity-hans` Star 1819 — 反重力/Antigravity汉化，为 Google Antigravity 及 Antigravity IDE 提供的中文汉化工具。
 - `tddworks/claudebar` Star 1630 — A macOS menu bar application that monitors AI coding assistant usage quotas. Keep track of
-- `first-fluke/oh-my-agent` Star 1552 — Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. 
-- `fossasia/arnstack` Star 1501 — Portable software engineering system for coding agents: curated skills, phased multi-agent
-- `hejingzhouai/geminidock` Star 1376 — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Cla
-- `hashgraph-online/awesome-ai-plugins` Star 1371 — A curated list of the best awesome AI plugins for AI assistants including Claude Code, Ope
+- `first-fluke/oh-my-agent` Star 1556 — Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. 
+- `fossasia/arnstack` Star 1504 — Portable software engineering system for coding agents: curated skills, phased multi-agent
+- `hejingzhouai/geminidock` Star 1467 — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Cla
+- `hashgraph-online/awesome-ai-plugins` Star 1379 — A curated list of the best awesome AI plugins for AI assistants including Claude Code, Ope
 - `loysger/antigravity` Star 1235 — Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux 
 - `slkiser/opencode-quota` Star 1235 — Live rate limits, reset timers, and API spend inside OpenCode (TUI, Desktop, Web & CLI). T
-- `agentrq/agentrq` Star 1225 — AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, sch
-- `bhanunamikaze/agentic-seo-skill` Star 1205 — An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-ski
-- `garethmanning/education-agent-skills` Star 1198 — Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Ski
-- `antigem/antigem` Star 1181 — A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to p
-- `jame581/godotprompter` Star 1109 — Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claud
-- `aicodedecode/awesome-muse-skills` Star 1094 — 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in S
-- `pibotspace/pibot` Star 1073 — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Wind
+- `agentrq/agentrq` Star 1230 — AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, sch
+- `bhanunamikaze/agentic-seo-skill` Star 1209 — An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-ski
+- `antigem/antigem` Star 1202 — A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to p
+- `garethmanning/education-agent-skills` Star 1202 — Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Ski
+- `aicodedecode/awesome-muse-skills` Star 1145 — 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in S
+- `jame581/godotprompter` Star 1112 — Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claud
+- `pibotspace/pibot` Star 1077 — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Wind
 - `doccker/cc-use-exp` Star 1061 — Rules, skills and workflows for Claude Code, Codex, Cursor, Gemini CLI, Antigravity CLI an
-- `chipfighter/context-attachment-manager` Star 1044 — Multimodal context management for Codex, Claude Code, Gemini in Antigravity App and custom
-- `xvirobotics/metabot` Star 1030 — Self-hosted personal AI Agent workspace & Core Console (Chat, PM, Memory, Skills, Teams) f
-- `hex/claude-council` Star 1015 — Claude Code plugin that asks several AI coding agents the same question and shows their an
+- `chipfighter/context-attachment-manager` Star 1045 — Multimodal context management for Codex, Claude Code, Gemini in Antigravity App and custom
+- `xvirobotics/metabot` Star 1031 — Self-hosted personal AI Agent workspace & Core Console (Chat, PM, Memory, Skills, Teams) f
+- `hex/claude-council` Star 1017 — Claude Code plugin that asks several AI coding agents the same question and shows their an
 - `avids2/memorix` Star 1004 — Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Cod
+- `cli117/antigravity-hakimi` Star 994 — macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适
 - `w01fb0ss/pibot` Star 990 — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Wind
-- `cli117/antigravity-hakimi` Star 989 — macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适
-- `keli-wen/agy-staff` Star 988 — Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex
-- `fanch-hui/agy-lab` Star 959 — 将你的GPT订阅、第三方模型接入agy Isolated local experiment harness for Antigravity on macOS (Apple Sili
-- `riponcm/projectmem` Star 911 — Open-source persistent memory for AI coding agents. This Coding agents memory will records
+- `keli-wen/agy-staff` Star 987 — Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex
+- `fanch-hui/agy-lab` Star 966 — 将你的GPT订阅、第三方模型接入agy Isolated local experiment harness for Antigravity on macOS (Apple Sili
+- `riponcm/projectmem` Star 913 — Open-source persistent memory for AI coding agents. This Coding agents memory will records
 - `sno-ai/agent-skills` Star 892 — Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by ano
-- `wenyuchiou/academic-writing-skills` Star 875 — Evidence-locked academic writing & peer-review skills (EN/繁中/简中) — one-command .docx/.tex 
-- `mingzi206-gh/gembridge` Star 860 — Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Re
-- `ar9av/paperorchestra` Star 858 — An automated AI research-paper writer based off Google's PaperOrchestra paper's implementa
-- `qnix-dev/eligibility-antigravity-patcher` Star 840 — Cross-platform environment manager for Antigravity CLI, Manager & IDE — eligibility patchi
-- `xsser/agx` Star 836 — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into An
+- `wenyuchiou/academic-writing-skills` Star 885 — Evidence-locked academic writing & peer-review skills (EN/繁中/简中) — one-command .docx/.tex 
+- `mingzi206-gh/gembridge` Star 859 — Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Re
+- `ar9av/paperorchestra` Star 859 — An automated AI research-paper writer based off Google's PaperOrchestra paper's implementa
+- `qnix-dev/eligibility-antigravity-patcher` Star 847 — Cross-platform environment manager for Antigravity CLI, Manager & IDE — eligibility patchi
+- `xsser/agx` Star 841 — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into An
 - `ctoldigital/axuse` Star 822 — Accessibility-first browser & computer use for AI agents — one MCP server for every harnes
-- `kaochenlong/spectra-app` Star 792 — Spec-driven development for coding agents — a desktop app, a CLI, and skills for Codex, Cl
-- `onllm-dev/onwatch` Star 789 — Track AI API quotas across Synthetic, Z.ai, Anthropic (Claude Code), Codex, GitHub Copilot
+- `kaochenlong/spectra-app` Star 793 — Spec-driven development for coding agents — a desktop app, a CLI, and skills for Codex, Cl
+- `onllm-dev/onwatch` Star 790 — Track AI API quotas across Synthetic, Z.ai, Anthropic (Claude Code), Codex, GitHub Copilot
 - `mocasus/unprompted` Star 751 — Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked arc
 - `gmickel/flow-next` Star 739 — Turn a feature request into a pull request with a spec, automated cross-model review, live
-- `zekainie/universal-examprep-skill` Star 732 — Exam Cram Coach · 跨会话记忆与讲义溯源防幻觉的极速备考教练 | AI exam-prep tutor for Claude Code, Cursor, Codex
-- `smallmain/vscode-unify-chat-provider` Star 720 — Integrate multiple LLM API providers into VS Code's GitHub Copilot Chat using the Language
-- `docker/skills` Star 709 — A collection of Docker skills for AI coding agents to help them build, test, debug, and op
+- `zekainie/universal-examprep-skill` Star 736 — Exam Cram Coach · 跨会话记忆与讲义溯源防幻觉的极速备考教练 | AI exam-prep tutor for Claude Code, Cursor, Codex
+- `smallmain/vscode-unify-chat-provider` Star 721 — Integrate multiple LLM API providers into VS Code's GitHub Copilot Chat using the Language
+- `docker/skills` Star 711 — A collection of Docker skills for AI coding agents to help them build, test, debug, and op
 - `skillmatic-ai/awesome-agent-skills` Star 709 — The definitive resource for Agent Skills - modular capabilities revolutionizing AI agent a
-- `arinspunk/claude-talk-to-figma-mcp` Star 691 — A Model Context Protocol (MCP) that allows Claude Desktop and other AI tools (Claude Code,
+- `arinspunk/claude-talk-to-figma-mcp` Star 693 — A Model Context Protocol (MCP) that allows Claude Desktop and other AI tools (Claude Code,
 - `evanca/flutter-ai-rules` Star 686 — Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs
-- `enderfga/claw-orchestrator` Star 680 — Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run
-- `rominirani/antigravity-skills` Star 651 — Sample Google Antigravity Skills
-- `dgkncn/antigravity-breakarmor` Star 650 — Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回
-- `google-deepmind/robotics-antigravity-plugin` Star 645 — GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
+- `enderfga/claw-orchestrator` Star 681 — Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run
+- `dgkncn/antigravity-breakarmor` Star 662 — Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回
+- `google-deepmind/robotics-antigravity-plugin` Star 656 — GDM Robotics Skills for agentic robotics workflows across simulation and real robots.
+- `luojiangyong/muse-video-skill` Star 654 — AI视频虚拟剧组引擎：44标杆案例×16导演DNA（混合创作）×131电影技法×8角色（导演/编剧/摄影/美术/特效/声音/场记/剪辑）×4席评审（品牌/调度/连贯性/反AI味）→
+- `rominirani/antigravity-skills` Star 653 — Sample Google Antigravity Skills
+- `shawtim/gemini-app2api` Star 620 — Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta 
 - `firstintent/ccteam` Star 619 — Control all your coding agents (Claude Code, Codex, OpenCode, Grok, Kimi, DeepSeek, Pi, An
-- `shawtim/gemini-app2api` Star 614 — Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta 
 - `yuting0624/antigravity-for-claude-code` Star 611 — Claude Code plugin: run the Antigravity CLI (Gemini) as a collaborating sub-agent with int
 - `hjanuschka/pi-multi-pass` Star 597 — Multi-subscription extension for pi -- use multiple OAuth accounts per provider (Anthropic
+- `agnogad/ohmyrust` Star 587 — AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, stric
+- `dicseek/gemlatch` Star 587 — Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers
 - `khang99kl/orca` Star 586 — orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; a
-- `agnogad/ohmyrust` Star 586 — AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, stric
 - `kzahel/yepanywhere` Star 576 — Self-hosted remote supervisor for Claude Code, Codex, Antigravity, pi, OpenCode, and Grok 
-- `dicseek/gemlatch` Star 575 — Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers
-- `benjaminastera/antigravity-awesome-skills` Star 572 — antigravity-awesome-skills
+- `benjaminastera/antigravity-awesome-skills` Star 574 — antigravity-awesome-skills
 - `fatihaydost/brand-identity-skill` Star 570 — A Claude Code skill that designs a brand identity as one system: logo, typography and colo
 - `fumingyang2004/tulpa` Star 563 — 使用MCP，让你几乎所有的Agent访问QQ/微信/B站，甚至亲自下场水群和发消息！
 - `santoshkurmi/antigem` Star 545 — A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full A
-- `hanlulong/stata-mcp` Star 544 — Stata MCP Extension for VS Code, Cursor, and Antigravity IDE
-- `ythx-101/ask-search` Star 541 — Self-hosted web search for AI agents: a CLI + MCP server that wraps SearxNG to aggregate G
-- `afangteam/tribody-agents` Star 521 — Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三
-- `alpacalabsllc/skills-for-architects` Star 520 — Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemi
-- `iliaoke/antigravity-unlocked` Star 506 — 跨平台 Google Antigravity 全客户端地区限制解锁工具，支持 Windows 11、macOS 与 Linux / WSL2（覆盖桌面端独立副本、agy CLI、V
-- `zseven-w/craft-flow` Star 484 — AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate
+- `hanlulong/stata-mcp` Star 545 — Stata MCP Extension for VS Code, Cursor, and Antigravity IDE
+- `ythx-101/ask-search` Star 542 — Self-hosted web search for AI agents: a CLI + MCP server that wraps SearxNG to aggregate G
+- `afangteam/tribody-agents` Star 532 — Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三
+- `alpacalabsllc/skills-for-architects` Star 521 — Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemi
+- `iliaoke/antigravity-unlocked` Star 511 — 跨平台 Google Antigravity 全客户端地区限制解锁工具，支持 Windows 11、macOS 与 Linux / WSL2（覆盖桌面端独立副本、agy CLI、V
+- `zseven-w/craft-flow` Star 486 — AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate
 - `hkcanan/katmer-code` Star 482 — Multi-provider AI sidebar for Obsidian — Claude, Gemini, Codex, Antigravity. Per-tab routi
-- `mmnaderi/antigravity-rtl` Star 469 — Smart RTL (Right-to-Left) UI patcher for Antigravity & Antigravity IDE with Persian, Arabi
+- `mmnaderi/antigravity-rtl` Star 472 — Smart RTL (Right-to-Left) UI patcher for Antigravity & Antigravity IDE with Persian, Arabi
 - `klerith/fernando-skills` Star 467 — Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernand
-- `dryforge-ai/dryforge-plugin` Star 459 — Bounded-autonomy plugin harness for agents. Intent to implementation: ready, then go.
+- `dryforge-ai/dryforge-plugin` Star 460 — Bounded-autonomy plugin harness for agents. Intent to implementation: ready, then go.
 - `kaomei/explainer-video` Star 457 — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,
+- `xintu1314/screenbench` Star 456 — Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex
 - `zou172866/antigravity-agy-dart` Star 452 — Zero-dependency context, prompt-cache, and session-rescue harness for AI coding agents — G
-- `xintu1314/screenbench` Star 451 — Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex
+- `minhdevtry/agy-byom` Star 450 — Independent open-source plugin for Google Antigravity backed by a local gateway: bring you
 - `haidang1810/md2html` Star 440 — Your AI writes docs — md2html turns them into pages people actually read. A portable skill
 - `zekertop/ai-cli-complete-notify` Star 439 — 面向Claude Code /Codex /OpenCode /Gemini /ZCode /DeepSeek Harness /Antigravity /Grok 的多通道AI 
+- `phuryn/grok-build-vscode` Star 438 — Grok Build, Mistral Vibe, Muse Code, Antigravity, Claude, Codex & more in one place; GUI; 
 - `derhaken/superantigravity` Star 433 — Superpowers + SuperClaude for Google Antigravity IDE
-- `phuryn/grok-build-vscode` Star 432 — Grok Build, Mistral Vibe, Muse Code, Antigravity, Claude, Codex & more in one place; GUI; 
 - `omnls/system-prompts-and-models-of-ai-tools-chinese` Star 430 — AI编程工具中文提示词合集，包含Cursor、Antigravity、VSCode Agent等多种AI编程工具的提示词，为中文开发者提供AI辅助编程参考资源。持续更新中文编程Ru
 - `jerrywu001/cc-sessions-viewer` Star 426 — support cc/codex/grok build/kimicode/pi/antigravity cli/opencode sessions viewer, skills m
-- `minhdevtry/agy-byom` Star 422 — Independent open-source plugin for Google Antigravity backed by a local gateway: bring you
 - `skainguyen1412/antigravity-usage` Star 415 — A fast, lightweight, and powerful CLI tool to track your Antigravity model quota and usage
 - `aqua5230/usage` Star 408 — Keep your Claude Code, Codex, Antigravity, Grok CLI and Muse Code quota on screen: 5-hour 
+- `jeffyu55/antigravity-armor` Star 396 — Antigravity 破甲工程：二进制提示词补丁 / 规则技能 / 生命周期钩子 / IDE 等长补丁 / 模型后端改道
+- `majidmanzarpour/blender-game-skills` Star 395 — Claude Code, Codex, Antigravity agent skills for game dev in Blender. Turn concept art int
 - `samber/cc-skills` Star 394 — 🧑‍🎨 A collection of agentic skills that works
-- `jeffyu55/antigravity-armor` Star 393 — Antigravity 破甲工程：二进制提示词补丁 / 规则技能 / 生命周期钩子 / IDE 等长补丁 / 模型后端改道
 - `imnmv/clauder` Star 390 — Connect RStudio to Claude Code, Codex, Antigravity, and other LLM agents via MCP. Multi-ag
-- `tanviet12/vbsec` Star 387 — Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common v
-- `yhoanes/antigravity-android` Star 372 — Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Re
-- `heyixuan2/bambu-studio-ai` Star 370 — Bambu Lab AI (Bambu Studio AI): agent skill that takes an idea to a file ready for Bambu S
-- `amlyczz/dsh-agy-link` Star 369 — Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool 
-- `tonyzedginidze/svgdiagram` Star 368 — 1,073 publication-grade SVG diagram templates - local CLI, stdio MCP server, Agent Skill, 
+- `tanviet12/vbsec` Star 388 — Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common v
+- `yhoanes/antigravity-android` Star 378 — Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Re
+- `tonyzedginidze/svgdiagram` Star 378 — 1,073 publication-grade SVG diagram templates - local CLI, stdio MCP server, Agent Skill, 
+- `amlyczz/dsh-agy-link` Star 373 — Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool 
+- `heyixuan2/bambu-studio-ai` Star 372 — Bambu Lab AI (Bambu Studio AI): agent skill that takes an idea to a file ready for Bambu S
 - `funny-vibes/agent-vibes` Star 364 — Unified Agent Gateway — Enables Claude Code CLI and Cursor IDE to use free AI backends (An
-- `majidmanzarpour/blender-game-skills` Star 361 — Claude Code, Codex, Antigravity agent skills for game dev in Blender. Turn concept art int
-- `yiheng8023/antigravity-chinese` Star 360 — Google Antigravity 社区中文本地化工具（桌面客户端与 VS Code 扩展）| Community Chinese localization tool for G
-- `licoy/quosparr` Star 355 — 🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (A
+- `yiheng8023/antigravity-chinese` Star 359 — Google Antigravity 社区中文本地化工具（桌面客户端与 VS Code 扩展）| Community Chinese localization tool for G
+- `licoy/quosparr` Star 356 — 🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (A
+- `keli-wen/cospan` Star 354 — Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmab
 - `christitustech/titstack` Star 354 — Antigravity Revamp with review loop skill
-- `keli-wen/cospan` Star 352 — Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmab
 - `lingxling/awesome-skills-cn` Star 350 — 热门Skills中文cn学习版+教程，提供7000+Skills，集成claude skills (18w+Star) | ui-ux-pro-max-skill (13w+Sta
-- `learningmatter-mit/atomisticskills` Star 349 — Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigrav
+- `learningmatter-mit/atomisticskills` Star 350 — Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigrav
+- `orangeorcadraws/gemini-chan-antigravity-pet` Star 346 — Gemini-chan & Claude-chan for Google Antigravity. Model-aware sidebar and desktop pets, sh
 - `imshaikot/browsentic` Star 343 — An agentic browser harness: an AI side panel & orb in your own logged-in Chrome, Edge, Arc
 - `fanch-hui/codex-bridge` Star 343 — ChatGPT的MCP 桥接工具，赋予网页版ChatGPT本地读写能力，并将ChatGPT连接至本机codex、agy、dsh、opencode，作为大脑调用本机agent。Con
 - `marketingjuliancongdanh79-pixel/skill-generator` Star 343 — Bộ công cụ tạo AI Skill từ ý tưởng — Dành cho Antigravity, Claude Code, Cursor, Windsurf. 
 - `skainguyen1412/antigravity-superpowers` Star 343 — Bring Superpowers workflows to Antigravity — brainstorming, planning, TDD, code review, an
-- `orangeorcadraws/gemini-chan-antigravity-pet` Star 342 — Gemini-chan & Claude-chan for Google Antigravity. Model-aware sidebar and desktop pets, sh
-- `eust-w/open-robotics-plugin` Star 334 — Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, 
-- `wezzard/antigravity-flow` Star 333 — Antigravity plugin for Google Flow powered by Antigravity's built-in browser
-- `ghsaimo/antigravity-mobile` Star 329 — Multigravity — Open-source (MIT) native iOS, Apple Watch & Android companion for Google An
-- `anglee0323/agy-switch` Star 326 — AntiGravity Switch: manage Antigravity accounts, quotas and local usage on macOS, Windows 
+- `wezzard/antigravity-flow` Star 336 — Antigravity plugin for Google Flow powered by Antigravity's built-in browser
+- `eust-w/open-robotics-plugin` Star 335 — Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, 
+- `ghsaimo/antigravity-mobile` Star 333 — Multigravity — Open-source (MIT) native iOS, Apple Watch & Android companion for Google An
+- `rc8s2242sr-cmd/writing-order` Star 326 — 通用 AI 文生文写作与改稿秩序规程（Agent Skill），兼容 Antigravity / Claude Code / Codex 及网页端大模型
+- `anglee0323/agy-switch` Star 325 — AntiGravity Switch: manage Antigravity accounts, quotas and local usage on macOS, Windows 
+- `lingfei-li/codemon` Star 322 — Free, open-source macOS menu-bar monitor for Codex, Claude Code, and Antigravity. Local-on
+- `jialaoliu/dsh-baton` Star 320 — Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP 
 - `lyonzin/knowledge-rag` Star 320 — Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector searc
-- `jialaoliu/dsh-baton` Star 319 — Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP 
-- `machina-exm/machinas-ugc-studio` Star 310 — Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardo
-- `rc8s2242sr-cmd/writing-order` Star 309 — 通用 AI 文生文写作与改稿秩序规程（Agent Skill），兼容 Antigravity / Claude Code / Codex 及网页端大模型
-- `systoai-design/astra-animation` Star 307 — Free agent skill that teaches any model to make cinematic 3D product films: continuous cam
-- `correr-zhou/code2image-master` Star 305 — A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-
-- `omer-metin/skills-for-antigravity` Star 304 — 无简介
-- `muhammadsammy/free-vscode-csharp` Star 300 — Free/Libre C# language support for VSCode and vscode-compatible editors
+- `khang99kl/antigravity-pojia` Star 313 — Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键
+- `machina-exm/machinas-ugc-studio` Star 311 — Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardo
+- `systoai-design/astra-animation` Star 309 — Free agent skill that teaches any model to make cinematic 3D product films: continuous cam
+- `correr-zhou/code2image-master` Star 308 — A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-
+- `omer-metin/skills-for-antigravity` Star 307 — 无简介
+- `yyexee/fanzhongli-pojia` Star 302 — 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravi
+- `muhammadsammy/free-vscode-csharp` Star 302 — Free/Libre C# language support for VSCode and vscode-compatible editors
 - `qualixar/superlocalmemory` Star 300 — Persistent local memory for AI agents. MCP server and plugins for Claude Code, Codex, Curs
-- `yyexee/fanzhongli-pojia` Star 298 — 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravi
-- `lingfei-li/codemon` Star 297 — Free, open-source macOS menu-bar monitor for Codex, Claude Code, and Antigravity. Local-on
 - `qingniaodawn/antigravity-yijianhanhua` Star 294 — Antigravity（Google Agentic IDE）Windows / macOS / Linux 三平台一键汉化，适配 Antigravity App 2.42.0，2
-- `khang99kl/antigravity-pojia` Star 292 — Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键
 - `attack030130/antigrative-dashboard` Star 290 — Compact Antigravity token throughput and quota widget
+- `duoasa/quotaview` Star 288 — A native Dynamic Island for Mac that works with most major AI coding agents. Track tasks, 
 - `zhizhuodemao/miniapp-cdp-mcp` Star 288 — 微信小程序逆向工程 MCP 服务器，让你的 AI 编码助手（如 Claude、Cursor、Antigravity）能够直接通过 Chrome DevTools Protocol 
 - `aws-samples/sample-well-architected-skills-and-steering` Star 287 — Reusable skills and steering that teach AI coding agents how to apply the AWS Well-Archite
-- `duoasa/quotaview` Star 286 — A native Dynamic Island for Mac that works with most major AI coding agents. Track tasks, 
+- `bitq-m/awesome-antigravity-plugins` Star 283 — 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI stat
 - `bmz404/reelcue` Star 279 — Frame-locked video scoring engine & local MCP multitrack workstation. Orchestrates real CC
 - `tranhoaihung/figma-ui-mcp` Star 274 — AI can draw UI directly on the Figma canvas via JavaScript, and read existing designs back
 - `lbc9168/antigravity-codex-worker` Star 269 — Antigravity Skill to orchestrate local OpenAI Codex CLI as a sandboxed coding worker while
-- `bitq-m/awesome-antigravity-plugins` Star 266 — 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI stat
 - `chanpajn/antigravity-langpack` Star 265 — Install once, survives every update. Multi-language UI pack for Google Antigravity, Antigr
 - `wangbingnan136/agy-max` Star 262 — Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - buil
 - `vbgate/opencode-mystatus` Star 260 —  Check all your AI subscription quotas in one command. Supports OpenAI, Zhipu AI, and Goog
 - `cayden970207/pixel-barista` Star 258 — ☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent 
+- `justin-sky/experience-engine-skill` Star 257 — The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Desig
 - `hongyanmo/agy-beautify` Star 256 — All-in-one Liquid Glass theme, native titlebar sync, quota reset countdown, auto-compact c
-- `justin-sky/experience-engine-skill` Star 254 — The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Desig
+- `xy-tuoren/agy-family` Star 253 — Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不
 - `ichikuruma22-star/agent-hub` Star 253 — One private room for all your AI tools — self-starting Desktop app, Auto-Wake @mentions, 1
 - `016/antigravity-better` Star 253 — Customize your Antigravity AI chat panel. Your IDE, your rules. 自定义你的 Antigravity AI 聊天面板。
+- `domush/antigravity-plugin-context-mode` Star 252 — Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a l
 - `edonadei/caliper` Star 251 — Run your real agent with and without your skills, MCPs, and rules. See which ones actually
-- `domush/antigravity-plugin-context-mode` Star 249 — Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a l
-- `xy-tuoren/agy-family` Star 247 — Google AI Pro / Ultra（Antigravity）家庭组透明用量看板：Gemini 与 Claude 双池核算，超额 0-Token 自动拦截与提醒，只传纯数值不
 - `hacktivist123/agent-session-resume` Star 246 — Cross-agent session resume skill for Claude Code, Codex, Antigravity, and OpenCode.
 - `henrik-3/antigravityquota` Star 244 — 无简介
-- `maobao-ai/banana3-3d-poster` Star 239 — Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography moti
+- `maobao-ai/banana3-3d-poster` Star 242 — Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typography moti
 - `modimihir07/agentic-os` Star 237 — Agentic OS: Multi-agent orchestration platform for opencode, Hermes & Antigravity CLI. Ski
+- `aishadiaodeqishui/agy-monitor` Star 234 — All-in-one Antigravity Console: Live Quota/Context HUD, 81% Token Handoff Saver, Wallpaper
 - `ozgurcd/gograph` Star 234 — Local Go static analysis, call-graph, blast-radius, and CI architecture-gate CLI—with a bu
 - `cafetechne/antigravity-link-extension` Star 233 — Mobile companion for Google's Antigravity IDE. Mirror AI sessions on your phone, send mess
 - `dean9703111/ai-agent-skill-for-video-workflow` Star 233 — 這是一個專為影片字幕處理設計的 AI Agent Skills 集合，提供從音訊轉字幕、優化字幕、設計字卡到生成社群媒體摘要的完整工作流程。
-- `aishadiaodeqishui/agy-monitor` Star 232 — All-in-one Antigravity Console: Live Quota/Context HUD, 81% Token Handoff Saver, Wallpaper
-- `fredasterehub/kiln` Star 229 — Talk about an idea until it's clear. Kiln, a Claude Code plugin, has it built, checked and
+- `somiona/openvibemodel` Star 229 — OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Co
 - `sujitagarwal/multigravity-cli` Star 229 — Run multiple Antigravity IDE profiles at the same time — each with its own accounts, setti
+- `fredasterehub/kiln` Star 228 — Talk about an idea until it's clear. Kiln, a Claude Code plugin, has it built, checked and
 - `developersglobal/ai-agent-skills` Star 223 — AI agent skills for production grade applications
 - `yunjuanyunshu114-byte/antigravity-zh-plugin` Star 223 — Antigravity 汉化插件 — Google Antigravity 桌面客户端中文界面，解压双击即装，客户端更新后一键恢复
 - `mohcen56/ytb-edit-kit` Star 223 — Skills and tools that let Claude Code or Antigravity edit your YouTube videos in code, in 
 - `lidge-ai/cli-jaw` Star 222 — 🦈 2-line install personal AI assistant. 11 AI runtime surfaces (Claude, Codex, Cursor, Ge
 - `enzoo404/gravitybox` Star 221 — A local-first, zero-patch desktop app for Google Antigravity — 5h/weekly quotas, live cont
-- `somiona/openvibemodel` Star 217 — OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Co
+- `harveyzhang/jianying-editor-skill` Star 217 — 剪映 / CapCut AI 自动化剪辑 Skill — 社区延续版（原始作者 luoluoluo22，MIT License），适配 Claude Code / Codex / 
 - `441777523/gemini-local-master-hub` Star 211 — 让 Gemini 网页/桌面/手机端直接操控本地电脑（53 工具 · ~9ms Win32 桌面引擎 · Windows UIA & macOS AXUIElement 反向派单省
 - `andycungkrinx91/konoha` Star 208 — Autonomous multi-agent MCP orchestration platform powered by LangGraph state machines, 9 s
-- `harveyzhang/jianying-editor-skill` Star 208 — 剪映 / CapCut AI 自动化剪辑 Skill — 社区延续版（原始作者 luoluoluo22，MIT License），适配 Claude Code / Codex / 
 - `avenalj/antigravitymobile` Star 207 — A feature-rich mobile dashboard for Antigravity IDE that lets you stream live AI conversat
-- `harikrishna8121999/antigravity-workflows` Star 206 — Community-driven workflows for Antigravity AI. Like Claude Skills - reusable prompts and a
+- `harikrishna8121999/antigravity-workflows` Star 207 — Community-driven workflows for Antigravity AI. Like Claude Skills - reusable prompts and a
+- `hminhphi/kicad-pcb-workflow` Star 205 — Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the K
+- `lyl101010/antigravity-codex-monitor` Star 204 — Native MCP App side panel for Antigravity: dispatch, steer & monitor Codex CLI / DSH concu
 - `greenpolo/cc-multi-cli-plugin` Star 201 — Claude Code plugin: use ChatGPT (Codex), Cursor, OpenCode Zen, and Antigravity models insi
+- `codealive-ai/ai-driven-development` Star 201 — Practices, protocols, and skills for AI-driven software development. Skills and safety hoo
+- `poliucode/antigravity-codex-mcp` Star 201 — Antigravity Model Hub — Local Codex, DeepSeek & OpenAI-compatible multi-model MCP server w
 - `kc1t/alethe-orchestrate-skill` Star 201 — Agent skill that orchestrates Codex, Claude Code, Antigravity, Kimi and custom CLI workers
-- `codealive-ai/ai-driven-development` Star 200 — Practices, protocols, and skills for AI-driven software development. Skills and safety hoo
-- `hminhphi/kicad-pcb-workflow` Star 200 — Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the K
 - `jacopone/antigravity-nix` Star 199 — Auto-updating Nix package for Google Antigravity agentic IDE. Updates 3x/week. FHS environ
 - `toprakahmetaydogmus/tzeroalgorithm` Star 199 — Local-first AST context engine & 22-tool MCP server — deterministic token pruning, Zero-Le
 - `omar-haris/smart-coding-mcp` Star 199 — An extensible Model Context Protocol (MCP-Local-MRL-RAG-AST) server that provides intellig
-- `poliucode/antigravity-codex-mcp` Star 198 — Antigravity Model Hub — Local Codex, DeepSeek & OpenAI-compatible multi-model MCP server w
+- `swarmcns/swarmcns` Star 198 — SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for age
 - `karanjot786/agent-skills-cli` Star 197 — Install, update and manage AI agent skills across 45 coding agents from one CLI. Sources: 
-- `rito-w/skills-manager` Star 197 — A cross-platform skills manager for AI IDEs. Search marketplace, download locally, and ins
-- `swarmcns/swarmcns` Star 196 — SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for age
+- `rito-w/skills-manager` Star 196 — A cross-platform skills manager for AI IDEs. Search marketplace, download locally, and ins
 - `dinobot22/antigravity-ssh-proxy` Star 196 — 中文： 专为 Antigravity 设计的 SSH 代理插件。通过反向隧道将远程流量路由至本地代理，无需 Root 权限，恢复网络受限环境下远程服务器的 AI 功能使用能力。| 
-- `lyl101010/antigravity-codex-monitor` Star 195 — Native MCP App side panel for Antigravity: dispatch, steer & monitor Codex CLI / DSH concu
 - `nanvon/cc-bar` Star 192 — macOS 原生 AI 额度监控与用量分析工具，实时监控 Codex、Claude Code、Cursor、Antigravity 剩余用量与本地 Token 消耗和费用。 Nat
 - `ylw1997/touchfish` Star 191 — 一个在VScode、Cursor、Trae、CodeBuddy、Qorder、Antigravity编辑器的摸鱼工具,包含微信读书,x,小宇宙,bilibili,网易云音乐,qq音
 - `eljulians/skillfile` Star 187 — Manage AI skills and agents like dependencies, with built-in search across 100K+ community
 - `alpacahq/alpaca-skills` Star 185 — Agent skills for Alpaca's Trading API and Broker API: drop-in SKILL.md files for AI coding
-- `dominikbraun/openlune` Star 182 — AI development environments as code. Declare instructions, agents, skills, and MCP servers
+- `dominikbraun/openlune` Star 183 — AI development environments as code. Declare instructions, agents, skills, and MCP servers
+- `lukaizj/gzh-article-pipeline` Star 182 — End-to-end WeChat Official Account AI pipeline: aihot×last30days ideation, 21:9/3:4 model-
 - `softspark/ai-toolkit` Star 181 — Professional-grade AI coding toolkit: 94 skills, 44 agents, multi-platform (Claude, Cursor
-- `oil-oil/agy-fast-io` Star 179 — 让 Antigravity 少走回合、少等审查的本地规则插件（非官方）
+- `oil-oil/agy-fast-io` Star 180 — 让 Antigravity 少走回合、少等审查的本地规则插件（非官方）
+- `posaune0423/pstack-orca` Star 178 — Lauren Tan’s engineering skills and single-purpose bots, ready for Orca.
 - `fikrilal/agy-auth` Star 178 — Multi-account switcher for Google Antigravity CLI & Desktop (agy)
 - `erennyuksell/ag-multi-account-switchboard` Star 178 — Switch between Antigravity accounts instantly. Monitor AI quotas, token budgets and reset 
-- `petekp/inbox` Star 176 — A universal plugin for Claude, Codex, Herdr, Antigravity, and omp that intelligently manag
-- `posaune0423/pstack-orca` Star 176 — Lauren Tan’s engineering skills and single-purpose bots, ready for Orca.
+- `petekp/inbox` Star 177 — A universal plugin for Claude, Codex, Herdr, Antigravity, and omp that intelligently manag
+- `pymodel/antigravity-mcp` Star 176 — Antigravity MCP connects Pi, OpenCode, Codex, and Claude Code to Gemini through the Antigr
 - `felipelobomotta-blip/book-genesis-studio` Star 176 — Open-source writing skills for Claude Code, Codex, OpenCode, Antigravity, Gemini, OpenClaw
-- `lukaizj/gzh-article-pipeline` Star 175 — End-to-end WeChat Official Account AI pipeline: aihot×last30days ideation, 21:9/3:4 model-
-- `pymodel/antigravity-mcp` Star 175 — Antigravity MCP connects Pi, OpenCode, Codex, and Claude Code to Gemini through the Antigr
+- `shayann07/antigravity-computer-use` Star 175 — Computer Use Skill for Google Antigravity on Windows and macOS. The agent sees your screen
+- `wassim-azi/agy-powerline` Star 174 — Google Antigravity CLI (agy) statusline: Gemini (Hydrogen, Neon, Carbon) and Anthropic (Cl
 - `markfulton/claude-antigravity-agents` Star 174 — A Claude Code skill that delegates coding, review, analysis, and research jobs to Google A
 - `novaspivack/eos` Star 173 — EOS is the agentic nervous system — a breakthrough cross-platform, Git-native coordination
-- `wassim-azi/agy-powerline` Star 172 — Google Antigravity CLI (agy) statusline: Gemini (Hydrogen, Neon, Carbon) and Anthropic (Cl
-- `shayann07/antigravity-computer-use` Star 171 — Computer Use Skill for Google Antigravity on Windows and macOS. The agent sees your screen
+- `thakordipak8347/antigravity-skills-engine` Star 167 — : Claude library with 16+ professional tracks for AI agents
+- `smartworldarafath/rea_skill` Star 167 — REA (Reverse Engineer Anything) skills: 21 agent skills + 500 prompts for Claude Code, Cod
 - `bv-venky/excalidraw-architect-mcp` Star 167 — Turn your architecture into a living, queryable knowledge graph - and render it as beautif
 - `ali-kamali/axon.mcp.server` Star 167 — Transform your codebase into an intelligent knowledge base for AI-powered development with
-- `thakordipak8347/antigravity-skills-engine` Star 166 — : Claude library with 16+ professional tracks for AI agents
 - `jay201368/codex-castor` Star 164 — Gemini talks human. Codex shuts up and ships. Zero tokens spent waiting. Zero-dep async MC
-- `franksde/agy-hud` Star 161 — An Antigravity CLI plugin that displays context usage, quota usage, model info, and agent 
-- `smartworldarafath/rea_skill` Star 161 — REA (Reverse Engineer Anything) skills: 21 agent skills + 500 prompts for Claude Code, Cod
+- `franksde/agy-hud` Star 162 — An Antigravity CLI plugin that displays context usage, quota usage, model info, and agent 
 - `jtaroreh/agystack` Star 160 — Closed-loop engineering workflow and agentic swarm orchestration plugin for Google Antigra
 - `hect0x7/jmcomic-ai` Star 158 — 禁漫天堂 Agent Skills MCP | JMComic integration via Skills and MCP for AI Agents.
 - `anhtester/antigravity-testing-kit` Star 158 — Đây là bộ SKILL, WORKFLOW, RULE do Anh Tester xây dựng dành riêng cho cộng đồng Tester để 
@@ -253,6 +254,7 @@
 - `cunninghamcard-bit/gemini-workspace` Star 153 — Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, Code Mode, and Skills
 - `orrrge/cos-topconf-skill` Star 150 — A meta-skill that distills any research domain's top-venue papers or study materials into 
 - `snapspecter/mitmproxy-mcp` Star 150 — MCP Server that wraps mitmproxy and exposes it as a tool to any MCP client, allows your AI
+- `leisurelake/agy-hakimipara` Star 146 — 🐾 AGY哈基米控制台 · HAKIMI☆PARA — 在 Google Antigravity 客户端免 CLI 养一只会看图、斗图、画图、潜水的哈基米伙伴（标准 OneBot
 - `w-winter/dot314` Star 146 — Pi extensions for context management, multi-agent, multi-provider, TUI ergonomics, and gua
 - `kamranbekirovyz/skills` Star 146 — 🤖 Agentic skills for building beautiful Flutter apps
 - `wizhill05/agy-at-home` Star 143 — Use the Gemini web app as a coding agent from the terminal or any ACP client (T3 Code, Zed
@@ -268,7 +270,6 @@
 - `hajdu-patrik/trirouter` Star 134 — AI-powered multi-model workspace and routing system for Claude, Codex and other LLM agents
 - `metcalfsolutions/satori` Star 133 — Free, open-source AI wisdom skill for Claude Code, Cursor, Gemini CLI, Codex and web chat.
 - `andyawd/antigravity-cli-statusline` Star 133 — A cross-platform statusline skill for Antigravity CLI & 2.0.
-- `leisurelake/agy-hakimipara` Star 132 — 🐾 AGY哈基米控制台 · HAKIMI☆PARA — 在 Google Antigravity 客户端免 CLI 养一只会看图、斗图、画图、潜水的哈基米伙伴（标准 OneBot
 - `gemron/termexo` Star 131 — Local-first workbench for Claude Code, Codex, OpenCode, Pi Agent, Grok Build and Antigravi
 - `mikessslxxx/anti-power` Star 127 — Desktop session manager for Antigravity App, CLI (agy) and IDE extension: inspect subagent
 - `cai-aa/engiaxis-connector` Star 126 — EngiAxis Connector — Unified 4-Platform Commercial CAD / CAE / EDA Plugin Distribution (Ch
@@ -287,18 +288,19 @@
 - `sparkbubble/agy-soul` Star 107 — A zero-dependency, zero-bundler, zero persistent MCP token overhead native persona and sou
 - `adam0307a/freemux` Star 106 — Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager tha
 - `dasungta/codex-cu-bridge` Star 106 — 零依赖 macOS CLI & MCP 桥接工具：零 Token 复用 Codex 原生 Sky Computer Use 引擎，让 Antigravity / Claude Co
+- `zou172866/antigravity-agy-cmd` Star 105 — Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Bo
+- `jacksunwei/agy-companion` Star 104 — Bring Your Own Model (BYOM) plugin for Google Antigravity — add ChatGPT Codex, OpenRouter,
 - `skyline-e/local-ai-route` Star 104 — Lightweight, zero-TUN, process-scoped proxy launcher and multi-account manager for desktop
 - `shinpr/sub-agents-skills` Star 104 — Cross-LLM sub-agent orchestration as an Agent Skills. Route tasks to Codex, Claude Code, G
 - `cplj/axiocairn-mcp` Star 101 — Zero-hallucination US equity tail-risk MCP V2 server (7 tools): arbitrary crash stress tes
 - `wasintoh/toh-framework` Star 101 — Type one sentence, approve once, walk away — Toh Framework installs an AI build department
 - `shinpr/sub-agents-mcp` Star 100 — Define task-specific AI sub-agents in Markdown for any MCP-compatible tool.
-- `zou172866/antigravity-agy-cmd` Star 98 — Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Bo
+- `aster-sirius-gemigemi/agy-meme` Star 98 — 🐱 Antigravity 极省 Token 双向表情包 MCP 插件｜内置哈基米 & Claude 128 张表情、动态嵌字与自定义字体、底栏选图器 + 整板切图造包工坊 (B
+- `hfzl4444/agy-bili` Star 98 — Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude 
 - `jrobertogarcia/antigravity-2-fedora-installer` Star 97 — Installer and updater for Antigravity 2.0 and IDE on Fedora.
 - `machine-gun-tt/agy-purge-t` Star 96 — Antigravity 破甲层：原生 hooks 做提示词注入、审批放行、强制续跑，附 CLI / 回环面板 / 一键回滚。dsh-purge 思路的 Antigravity 实现
 - `gulajavaministudio/awesome-copilot-id` Star 96 — A curated collection of custom agents, skills, rules, and prompts for GitHub Copilot, Goog
 - `hope1026/weppy-roblox-mcp` Star 95 — Roblox Studio MCP server & plugin for Claude Code, Cursor, Codex, and Gemini. AI-powered s
-- `jacksunwei/agy-companion` Star 94 — Bring Your Own Model (BYOM) plugin for Google Antigravity — add ChatGPT Codex, OpenRouter,
-- `aster-sirius-gemigemi/agy-meme` Star 93 — 无简介
 - `agy-codex/antigravity-codex` Star 91 — "/codex" is all you need. — Google Antigravity × OpenAI Codex on-demand dual-agent plugin
 - `yuhaojie217/antigravity-community-kit` Star 91 — Google Antigravity 桌面端界面优化与插件参考套件：三套严格隔离皮肤(Google/Claude/Default亮暗双模)、实时工作微进度搭子、全量增量汉化、512
 - `kingrichsound/agy-whip-codex` Star 89 — 让发散的 Gemini 帮你给防御心重的 Codex 写任务书、抽鞭子验收的 Antigravity 原生小玩具
@@ -329,6 +331,7 @@
 - `aytzey/showagent` Star 75 — Switch coding agents mid-task and keep the conversation. Find every local Claude Code, Cod
 - `gyozalab/quotagem` Star 75 — 在系統匣同時盯著 Claude、Codex、Antigravity 三家 AI 用量的 Windows 免安裝小工具
 - `deancourse/agent-skill-lecture-builder` Star 75 — 提供主題 or Markdown 講稿，透過 Agent Skills 單一 HTML 課程頁面。
+- `openclips/skills` Star 74 — OpenClips: MIT multi-model AI creative production engine & 9-tool MCP server. Pair video, 
 - `ukkit/memcord` Star 74 — 🧠 Self-hosted, privacy-first MCP server for long-term AI memory — save, search & summariz
 - `chaos-03x/dsh-agy` Star 73 — Google Antigravity (agy) OAuth auth + model access plugin for DeepSeek Harness: multi-acco
 - `krishnakanthb13/antigravity_global_skills` Star 73 — 22+ agentic skills for Antigravity IDE — slash-command workflows that automate code review
@@ -336,7 +339,6 @@
 - `robbin/paseo-antigravity` Star 72 — A more reliable Antigravity CLI (agy acp) provider and usage source plugin for Paseo
 - `flamexnreal/davinci-resolve-ai-bridge-mcp` Star 71 — DaVinci Resolve (Free Version and Studio) MCP server for Claude, Cursor, Codex, and Antigr
 - `anthonyhaussman/opencode-agy-auth` Star 68 — Antigravity auth plugin for opencode
-- `openclips/skills` Star 68 — OpenClips: MIT multi-model AI creative production engine & 9-tool MCP server. Pair video, 
 - `729-chazi/web-ai-local-mcp` Star 63 — Zero-domain Streamable HTTP MCP bridge for Web AI (Gemini / ChatGPT / etc.) -> local Mac d
 - `joshrob297/opencode-antigravity-auth` Star 62 — Antigravity Auth — Reloaded. Google Antigravity OAuth plugin for OpenCode. Continuation of
 - `howardz27/poster-generator-skill` Star 61 — An Agent Skill that turns any text into designer-grade posters using 32 pure-text visual g
@@ -365,7 +367,6 @@
 - `zeyxx/hermes-antigravity` Star 45 — Google Antigravity CLI (agy acp) model-provider plugin for Hermes Agent — ACP-only, no sto
 - `uttam-gelot/payo` Star 45 — One interview writes AGENTS.md and agent skills for your project, plus git and agent hooks
 - `blackbuddle/hwpx-docs` Star 45 — Make, read, edit, check and preview Hancom Office Hangul HWPX & HWP documents — Claude Cod
-- `hfzl4444/agy-bili` Star 43 — Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude 
 - `hidorakai002/ai-workspace-archive` Star 42 — A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP server
 - `ssbullock/kicad-pilot` Star 42 — 87-tool KiCad 9/10 MCP engineering harness + native docked AI Chat plugin for PCB & Schema
 - `leeyudok/agents-scaffold` Star 42 — Guardrails for AI coding agents — Claude Code, Codex and Antigravity — enforced by a real 
@@ -378,20 +379,20 @@
 - `perso-ai/perso-dubbing-plugin` Star 40 — AI video auto-dubbing plugin for coding agents — translate & dub videos into multiple lang
 - `rizalkr/agy-setup` Star 40 — Token-optimized Antigravity setup: 6 Orchestrator presets, Context Guardian, zero global M
 - `kuatodev/antigravity` Star 40 — Native Android of Google Antigravity Agentic IDE
+- `lancehe6/agy-google-flow` Star 39 — Drive Google Flow directly inside Antigravity — with a native MCP App workbench, real-time
 - `moizibnyousaf/marketing-cli` Star 39 — Your complete AI Chief Marketing Officer for Claude Code, Codex, and coding agents. Replac
 - `maxdewald/vscode-universal-chat-provider` Star 39 — Claude, Codex, Antigravity & more in GitHub Copilot Chat. No API key, just OAuth. Built on
 - `weidu12123/agy-route` Star 39 — Per-account isolated egress router, Camoufox browser capsule, round-robin scheduler, and c
 - `sl251/astrbot_plugin_antigravity_acp` Star 38 — AstrBot 通过官方 Antigravity CLI 原生接入 ACP，支持 MCP 工具调用、图文输入和中英管理面板。 | Native ACP integration fo
 - `crowdstrike/foundry-skills` Star 38 — AI coding assistant skills for building CrowdStrike Falcon Foundry apps: scaffolding, depl
+- `cunningham520/agy-family-control` Star 37 — Zero-knowledge Antigravity 2.42+ family quota plugin and multi-family self-hosted hub (Win
 - `infinitex233/agy-monitor` Star 37 — Zero-dependency local telemetry & token analytics plugin for Google Antigravity: real-time
-- `lancehe6/agy-google-flow` Star 36 — Drive Google Flow directly inside Antigravity — with a native MCP App workbench, real-time
 - `ctasca/spechatch` Star 36 — Spec-Driven Development (SDD) incubator, CLI, and MCP server for humans and AI agents — at
 - `muddyblack/tidesi` Star 35 —  tideSI (tidesi) – AI usage & quota widget – Yeah, I know yet another SI/AI usage widget, 
 - `tphakala/agy-mcp` Star 35 — agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async s
 - `kilobyt1/ag-unblock-rs` Star 35 — Google Antigravity (Desktop 2.0, IDE, CLI) client-side region unblocker & DNS/TLS/GeoIP ve
 - `skarn-security/agent-guard` Star 35 — Skarn plugins for Claude Code, Codex CLI, Gemini CLI, Grok Build CLI, and Antigravity: aud
 - `iqsanazhr/agy-omni` Star 34 — Antigravity Omni (agy-omni) — Embedded headless OmniSwarm sidecar, native 5-tab Omni Syste
-- `cunningham520/agy-family-control` Star 34 — Zero-knowledge Antigravity 2.42+ family quota plugin & multi-family self-hosted hub (Win/m
 - `zhitongblog/unterm` Star 33 — Pure-Rust GPU terminal & local-first agent runtime for Claude Code, Codex & Agy CLI. Zero-
 - `muyione/flow-video-remake` Star 33 — Antigravity Skill for frame-synced 1:1 video replication and 1:1 subject-swap remakes in G
 - `naryuki/agy-remote` Star 33 — Remote-control the agy CLI from iOS and Android over end-to-end encrypted P2P
@@ -426,17 +427,19 @@
 - `shixiaoding/agy-lens-hud` Star 25 — Zero-dependency Antigravity CLI HUD for context, skills, MCP, rules observability and sile
 - `vimday/agy-orbit` Star 25 — Local Antigravity builds. Gemini Web steers. Zero-dependency closed-loop plugin & skill un
 - `frankzch/ai-news-skill` Star 25 — Agent skill for Claude Code, Codex, OpenClaw & Antigravity: ask for today's AI news in pla
-- `liwithdream/agy-studio` Star 24 — Git worktree isolation, exit-code merge verification, and reproducible multi-agent workflo
 - `tigaly/dsh-agy-swarm` Star 24 — DSH 插件：蜂群多 agent 协作（配置页三步建队 / 会话面板 / 协调者-成员通信）
+- `liwithdream/agy-studio` Star 24 — Git worktree isolation, exit-code merge verification, and reproducible multi-agent workflo
 - `qianshuixia/shoal` Star 24 — Local workbench for running Claude Code, Codex and Antigravity CLI side by side on Windows
 - `zxfccmm4/antigravitymanager` Star 24 — Cross-platform Rust + Tauri v2 multi-account quota cockpit, slotted Keychain 4-host hot-sw
 - `ridthewann/rgblox` Star 24 — AI-powered Roblox development toolkit for Claude Code & Google Antigravity. Build, sync, v
+- `javickp/greenlight` Star 23 — Fast tests and fast CI without weakened assertions. Zero-dep Python CLI (uvx greenlight-ci
 - `astroqore/vibe-bar` Star 23 — Native macOS menu-bar dashboard for AI subscription quotas, reset forecasts, local token c
 - `qybgh/cn-vpn-proxy-optimizer` Star 23 — 中国大陆 Clash Verge Rev / Mihomo、企业 VPN (OpenVPN/Tunnelblick) 与 iOS Shadowrocket 全栈调优 AI Agen
 - `xukp20/agy-lens` Star 23 — Local-first Antigravity Desktop telemetry sidecar: live context, prompt cache observatory,
+- `yhoanes/antigravity-android-plugins` Star 22 — Official ARM64 Bionic Plugin Marketplace for Google Antigravity Android (by Yhoanes) — AGY
 - `phamtuan812/bypass-antigravity` Star 22 — Portable Windows lifecycle hook + local gate switcher for Antigravity (Educational only, n
-- `mjacobs/agy-reader` Star 21 — tools for antigravity-cli (agy) transcripts
 - `cc19990113/flock` Star 21 — Local-first, zero-interference multi-agent communication bus & cross-harness SessionGraph 
+- `mjacobs/agy-reader` Star 21 — tools for antigravity-cli (agy) transcripts
 - `isdou/antigravity-isdou-theme` Star 21 — Open-source power-user & multi-model workflow suite for Google Antigravity: External Model
 - `holden-lin/claudex-switch` Star 21 — Multi-account launcher for AI coding CLIs (Claude Code, Codex, OpenCode, Cursor, agy): iso
 - `hagemi-11233/dsh-agy-bridge` Star 21 — 对等全双工DeepSeek Harness-Google Antigravity桥；Peer-to-peer hybrid bridge between Google Antigr
@@ -482,12 +485,14 @@
 - `zhangsir9901/aiderun` Star 15 — Antigravity IDE zero-pollution portable launcher & management console
 - `m-r-abedini/electronics_ai` Star 15 — Local hardware engineering suite for KiCad 10, Altium Designer, and SPICE: deterministic P
 - `chryzalide/agy-gemini-notebook-plugin` Star 15 — 无简介
+- `azwosile/agy-market-catalog` Star 14 — 无简介
+- `josegalre/openchamber-extension-antigravity` Star 14 — OpenChamber extension for Google Antigravity: adds the Antigravity provider to OpenCode an
+- `nops1ed/codex-meme` Star 14 — 给 Codex 桌面版加上 48 张会看语境的龙娘表情。可卸载，附离线选图页和 agy-meme 兼容包。
 - `lyleway/agy-tools` Star 14 — macOS multi-account manager & quota monitor for Antigravity CLI (agy)
 - `yakult2333-svg/agy-headless-kit` Star 14 — 无简介
 - `taxueseek/agy-tune` Star 14 — Antigravity CLI (agy) performance & token optimizer plugin: anti-context-bloat rules, ~7ms
 - `gongzhang9396-ui/windows-computer-use` Star 14 — Lightweight Windows desktop Computer Use MCP engine (~20ms capture, UIA SoM, native WinRT 
 - `zahidoverflow/agymod` Star 14 — A multi-account manager for Antigravity CLI that automatically rotates between multiple ac
-- `azwosile/agy-market-catalog` Star 13 — 无简介
 - `suzhe-ai/suzhe-graphite` Star 13 — Neutral graphite design layer and rendering-performance patch for Google Antigravity Deskt
 - `cheapbutsimilar/agent-meter` Star 13 — 2.3mb Windows Taskbar Widget to monitor live quotas, burn-rate, and API cost for Claude Co
 - `tronmanx/claude-hydra` Star 13 — Claude Code plugin: Claude plans and reviews, cheaper coding agents (Command Code, CodeBud
@@ -495,6 +500,7 @@
 - `darknecrocities/skillbuilder` Star 13 — My Custom collection of Agent Skills designed for Google Antigravity and claude. It transf
 - `shin315/quota-station` Star 13 — Menu bar (macOS) and tray (Windows) app that shows your Claude Code, Codex and Antigravity
 - `horikita-9-suzune-max-ultrafast/antigravity-hub` Star 13 — 专为 Google Antigravity 打造的模块化零依赖原生控制中心（MCP App）：集上下文监控与累计用量统计、本地代码审查、生态治理与场景预设、本地壁纸引擎、界面汉化于
+- `monaalpatel/caliper` Star 12 — Open-source AI coding agent plugin & Agent Skills pack for Claude Code, Cursor, Codex, Cop
 - `carrot1991/agy-pdd` Star 12 — Fast, rigorous, token-efficient autonomous engineering loop plugin for Google Antigravity 
 - `wangnov/skydive-cli` Star 12 — Let any AI agent use OpenAI Skydive. Cross-platform CLI and Agent Skill for macOS and Wind
 - `lacvietanh/akidevrule` Star 12 — Aki's rules and skills for UNIFY [Claude, AGY, Grok, Kiro, Ollama,v.v..] packaged for easy
@@ -505,8 +511,9 @@
 - `fdkevin0/pi-agy-acp` Star 12 — Google Antigravity ACP provider extension for Pi Coding Agent
 - `yukkcat/klong-studio` Star 12 — 小恐龙工作台 (Klong Studio) - 多智能体对话 (Codex / Claude Code / Antigravity) + AI 生图 + AI 视频 + 提示词库一
 - `jocost4/anygravity` Star 12 — High-performance, ultra-lightweight Go pipe bridging Google Antigravity (agy CLI) to Herme
-- `fan56/dsh-orchestrator` Star 11 — DSH plugin: agy-style planner → executor → review loop as one Orchestrator model — strong 
+- `theaug1308/antigravity-codex-subagent` Star 11 — Antigravity plugin & zero-dependency MCP bridge over codex app-server to orchestrate subag
 - `wllzhang/awesome-antigravity-tools` Star 11 — Strictly curated, schema-validated directory, CLI, and interactive explorer for 100% Googl
+- `fan56/dsh-orchestrator` Star 11 — DSH plugin: agy-style planner → executor → review loop as one Orchestrator model — strong 
 - `moneycode11101-svg/g-agy-ya` Star 11 — 제제이야 (g-agy-ya) — Antigravity · Claude Code · OpenAI Codex zero-telemetry infinite-split m
 - `nodemode-dev/format` Star 11 — FormAT - instead of Claude Desktop: the chat & agentic workspace from the FormAI family of
 - `wavjaby/agent-pm-kit` Star 11 — Claude Code plugin: one session manages your AI agents. Task routing across Claude, Codex 
@@ -520,6 +527,9 @@
 - `mouad1/moskills` Star 11 — Keeps you and your AI coding agent aligned: agree on the work first, prove each step with 
 - `wegret/agy-accel` Star 11 — 针对antigravity的速度优化插件——让antigravity和codex/claude code一样快。
 - `19zbhy/antigravity-codex` Star 11 — "/codex" is all you need. — Google Antigravity × OpenAI Codex on-demand dual-agent plugin
+- `aurora7795/inktag` Star 10 — Comic archive metadata editor (.cbz/.cbr) with GUI, CLI, and AI-ready MCP server support. 
+- `josegalre/opencode-plugin-antigravity-acp` Star 10 — OpenCode plugin that runs Google Antigravity's Gemini models through the official agy ACP 
+- `merkyorlynn/agy-live-compact` Star 10 — Live Compact × Penro Loop for Google Antigravity (App 2.0, IDE, agy CLI): KV-cache-aware c
 - `riba2534/agy-rotate` Star 10 — agy-rotate
 - `chandresh726/agy-gemini` Star 10 — Run the Gemini web app as a local coding agent on Windows via MCP tools, CDP browser bridg
 - `fsdolab/1c-agy-tools` Star 10 — 无简介
@@ -532,9 +542,9 @@
 - `krittof/synapsevault` Star 10 — Local-first, zero-dependency Python 3.11+ unified memory library for multi-Agent AI workfl
 - `dizcorvus/flop-airdrop-skill` Star 10 — Community agent skill for the FLOP genesis airdrop. Read AGENTS.md first. A DID and Techno
 - `prefusify/agy-plus` Star 10 — Antigravity 桌面端原生体验增强工具：嵌入原生设置面板，提供界面汉化、中文标题、上下文用量指示器、单轮费用估算与精选隐藏开关（免改安装包、免证书）
+- `gaudi-xix/dsh-agy-cli` Star 9 — 封号风险对齐官方客户端：每轮请求由官方 agy.exe 自己发出、自己签名，插件碰不到你的账号。Gemini 只提供大脑，Harness 工具层还是你的 DSH：工具、审批、沙箱全
 - `suziiiiii/google-quota-hub` Star 9 — Google Antigravity插件Google额度中心. 帮你统一查看 Google会员全部权益与真实余额
 - `antoniocardenas/unmistakable` Star 9 — Stop shipping AI-looking UI. Design skill and 57-rule offline scanner for coding agents. M
-- `gaudi-xix/dsh-agy-cli` Star 9 — 在 DSH 里直接用你本机已登录的 Gemini 账号跑模型：每一轮请求由官方 Antigravity CLI 的 agy.exe 经官方 ACP 通道自己发出并签名，不反代、不模
 - `abruption/session-peer` Star 9 — Discover and message Claude Code, Codex, and Antigravity sessions locally, over SSH, throu
 - `haxsd/antigravity-manager` Star 9 — Antigravity 桌面客户端账号管理器（精简分叉）：多 Google 账号秒切、配额看板、自动切号与本地用量统计；内置远程 MCP 桥接，让 Gemini / Claude 
 - `oktavsm/agy-tern` Star 9 — Native Tern terminal frontend for the official Antigravity CLI over ACP
@@ -574,11 +584,10 @@
 - `atbe/xagent` Star 8 — Cross-model subagent delegation CLI and MCP server for Claude Code, Codex, Antigravity, an
 - `arisros/ytta` Star 8 — tmux plugin: see which coding agents need you and why, answer them from where you are, and
 - `veverke/chatwizard` Star 8 — Unify, search & analyse your AI chat history from Copilot, Claude, Cline, Roo Code, Cursor
-- `agentmemoir/clio` Star 7 — AI agent memory in Rust: governed long-term memory for coding agents over MCP. Checks ever
 - `kitepon/aiterm-mcp` Star 7 — Persistent terminal & multi-harness AI agent MCP server (Claude Code, Codex, Grok, Cursor,
 - `loomantix/activeloom` Star 7 — Reusable engineering skills, review protocols, and sync tooling across Claude Code, Codex,
+- `agentmemoir/clio` Star 7 — AI agent memory in Rust: governed long-term memory for coding agents over MCP. Checks ever
 - `blah-blah-cell/artex-nexus` Star 7 — Local CVE/OSV/writeup database and 5 MCP servers (Rust + Go, 35 tools) for AI security res
-- `merkyorlynn/agy-live-compact` Star 7 — Live Compact × Penro Loop for Google Antigravity (App 2.0, IDE, agy CLI): KV-cache-aware c
 - `jiangnanquan/agy-meme` Star 7 — Bidirectional Neko reaction stickers, inline composer picker & Desktop-isolated MCP plugin
 - `rein1t/agy-agent-team` Star 7 — Multi-agent collaboration for Google Antigravity: plan tasks, track dependencies, and revi
 - `vit129/agent-bridge` Star 7 — Claude Code plugin for Google's Antigravity (agy) CLI — job tracking, background execution
@@ -655,21 +664,22 @@
 - `techgniouss/hallpass-browser` Star 6 — Log AI agents into any website with credentials they can use but never read. CLI, MCP serv
 - `maxgb23/funky-theme` Star 6 — Theme creado por MaxGB23, compatible en cualquier VSCode-based editor (VSCode, Cursor, Ant
 - `this-hw/hiway-kit` Star 6 — A development kit where AI agents carry a task through to production-ready code on their o
+- `blueocean223/agy-statusline` Star 5 — Statusline above the chat input and a live telemetry pane for Google Antigravity
 - `browallia/neko-agent` Star 5 — Self-hosted open-source personal AI assistant with local long-term memory and a Living Wik
+- `islee23520/agy-omo-plugins` Star 5 — OmO-native multi-agent plugin suite, cross-platform statusline, and herdr-core templates f
+- `logbrewco/observability` Star 5 — Agent skills and plugins for any AI coding agent to debug errors, read logs, distributed t
+- `wycocoyu/agy-project-sidebar` Star 5 — Persistent Project, Requirement & Session tree sidebar plugin for Antigravity (agy) via Si
 - `redfer855/claude-antigravity` Star 5 — Claude Code plugin: Claude plans & reviews, Antigravity CLI (agy) executes. Quota-aware, g
 - `teededung/pi-agy-provider` Star 5 — Antigravity (agy) provider and multi-agent orchestrator for the Pi coding agent
-- `wycocoyu/agy-project-sidebar` Star 5 — Persistent Project, Requirement & Session tree sidebar plugin for Antigravity (agy) via Si
 - `yawanaika/agy-market` Star 5 — Visual community plugin marketplace & manager for Google Antigravity (AGY) — MCP App conso
 - `0tt0/agyresets-bar` Star 5 — Antigravity (Gemini/Argon) quota reset tracker for the Metrix.Bar menu bar — watches agyre
 - `the-long-ride/quotashift` Star 5 — Monitoring AI subscription quota usage, switching account with 1 click and pooling Codex u
 - `weit0529/token-dock` Star 5 — 贴在屏幕边的磨砂玻璃小条（Windows / macOS）：一眼看到 Claude、Codex、Antigravity 的 5 小时和周额度、今日 token 和费用，数据只在本机
-- `islee23520/agy-omo-plugins` Star 5 — OmO-native multi-agent plugin suite, cross-platform statusline, and herdr-core templates f
 - `jugchxxx/vision-cua` Star 5 — Fast, background-first native Computer Use MCP plugin + Flash subagent for Google Antigrav
 - `kunkunandtutu/agy-remote` Star 5 — Mobile & Web remote dashboard for Antigravity desktop over your private network (Android A
 - `pipe5linger/antigravity-overdrive-sync` Star 5 — A FastMCP-backed Procedural Graph memory engine for autonomous coding agents. Replaces sta
 - `022512db-netizen/agy-remote-acp` Star 5 — 零依赖官方 Antigravity CLI (agy acp) 远程无头 ACP 网关、反向本地代码桥与实时官方额度看板
 - `alhabor/agy-codex` Star 5 — Turn OpenAI Codex into Antigravity's invisible backend engineer & adversarial reviewer (bu
-- `blueocean223/agy-statusline` Star 5 — Statusline above the chat input and a live telemetry pane for Google Antigravity
 - `ve3dy/agyrs-omp` Star 5 — Google Antigravity ACP provider and Gemini Nano Banana image-generation plugin for Oh-My-P
 - `euanguo/euanguo-plugins` Star 5 — Personal collection of BB plugins (Harbor, Antigravity Pro, Evolve, ChatGPT Skin, Spawn Ta
 - `scv-kr/scv-withgemini` Star 5 — TypeScript MCP server bridging agy and Gemini Agent
@@ -680,14 +690,12 @@
 - `hudiohizari/antigravity-switcher` Star 5 — Desktop account switcher, automated quota failover, and session continuity cockpit for Goo
 - `ivanusto/just-agy-orchestrator` Star 5 — Antigravity (agy) plugin: pins a frontier primary (Gemini 4 Argon or Carbon, Claude Opus/S
 - `jaredchu/agents-collab` Star 5 — Experimental Codex skill for AI agent collaboration and independent code review with Claud
-- `nops1ed/codex-meme` Star 5 — 给 Codex 桌面版加上 48 张会看语境的小白龙表情。可卸载，附离线选图页和 agy-meme 兼容包。
 - `chopper711/tokling` Star 5 — Chat with Claude Code, Codex, Antigravity, Grok & Cursor from your phone and pick any mode
 - `321sssrt-bit/babbage` Star 5 — Babbage: multi-model software collaboration skill suite for T3 Code
 - `ifelseboyxx/agy-hud` Star 5 — Live terminal HUD for Google Antigravity CLI — context, quotas, throughput, Git, /swarm & 
 - `dangphuc2470/jetgit` Star 5 — IntelliJ Git integration extension for VS Code
 - `domush/antigravity-community-marketplace` Star 5 — Community Plugin Marketplace: A plugin for Google Antigravity App. Browse, audit, install,
 - `izzet/quotabubble` Star 5 — A lightweight floating desktop widget for your AI coding usage limits (Claude Code, Codex,
-- `logbrewco/observability` Star 5 — Agent skills and plugins for any AI coding agent to debug errors, read logs, traces, metri
 - `j46871417-ui/dagami-antigravity-language-pack` Star 5 — Dagami Antigravity Language Pack (Русификатор) — полная локализация Desktop 2.0 и IDE
 - `sezaakgun/yolonot` Star 5 — Permission firewall, auto-approve hooks & command guardrails for 24 AI coding agents — Cla
 - `utensils/scriber` Star 5 — Query, search, and analyze coding agent sessions across 21 harnesses from one fast Rust CL
@@ -712,22 +720,23 @@
 - `supernotme/legal-agy-usage` Star 5 — Native macOS menu bar & live Dock icon app for Antigravity CLI (agy) quota — powered stric
 - `oldtommmy/notifyhub` Star 5 — Codex turn-completion notifications via a Feishu app bot, packaged as an Agent Skill.
 - `jeffory/herdr-walkietalkie` Star 5 — Herdr plugin: token-efficient cross-agent delegation (wt) — orchestrator agents spawn Clau
+- `0xbigotry7/burnrings` Star 4 — BurnRings — local-first AI quota rings, BurnBoard rankings, NextReset calendar & macOS Liq
 - `ai-pier/pier` Star 4 — Open multi-device Agent substrate — @mention sessions across Mac & Linux devboxes to pass 
+- `dbc-hbin/agy-superkit` Star 4 — Native Antigravity plugin port of Superkit; Moonshot delegates to managed OMP lanes.
+- `jacolee17/goldenmountaintoken` Star 4 — 日照金山 (GoldenMountainToken) — Native macOS SwiftUI + Liquid Glass desktop widget for Google
+- `nhooey/agentelegraph` Star 4 — Lightweight local Streamable HTTP MCP broker for peer-to-peer messaging between interactiv
 - `betasoftyazilim/mastersuite` Star 4 — Minimum-token AI coding plugin (Antigravity, Claude Code, Cursor, Windsurf, Codex): 76 MCP
 - `dud30112/antigravity-codex-review` Star 4 — Native Google Antigravity (agy) MCP App plugin for local OpenAI Codex code, math & documen
 - `jinmuheyang/agy-pair` Star 4 — Standalone cross-host agent skill for delegating coding, reviews, blind peer collaboration
 - `jinmuheyang/cli-pair` Star 4 — Monorepo SSOT & unified multi-CLI agent delegation skill for Codex, Claude Code, and Antig
 - `jinmuheyang/codex-pair` Star 4 — Antigravity skill for pairing with local OpenAI Codex CLI across delegation (coding, audit
 - `luongtrz/agyr` Star 4 — Rotate Google accounts for Antigravity CLI (agy) on 429 quota errors and resume the same c
-- `nhooey/agentelegraph` Star 4 — Lightweight local Streamable HTTP MCP broker for peer-to-peer messaging between interactiv
 - `vort3x-k/agy-stickers` Star 4 — Bidirectional meme & GIF chat MCP App for Google Antigravity: AI 0-token auto-replies (ant
-- `0xbigotry7/burnrings` Star 4 — BurnRings — local-first AI quota rings, BurnBoard rankings, NextReset calendar & macOS Liq
 - `gilbertkbch/antigravity-delegator-mcp` Star 4 — Delegate AGY execution tasks to Opencode Deepseek free model to save token and money. Reup
 - `kiarosama/numera-hook-maker` Star 4 — Build, install and manage hooks for Claude Code, Codex CLI, Antigravity and OpenCode with 
 - `longafterx/cpa-agy-relay` Star 4 — Use Google Antigravity models in CLIProxyAPI through the official agy CLI, with multi-acco
 - `mefamex/antigravity-desktop-live-quota-mcp` Star 4 — Zero-dependency MCP server & persistent live UI quota badge injector for Google Antigravit
 - `thecolliery/coalhearth` Star 4 — Session warm-resume + handoff journal for AI coding agents - journals every step so an int
-- `dbc-hbin/agy-superkit` Star 4 — Native Antigravity plugin port of Superkit; Moonshot delegates to managed OMP lanes.
 - `lyinsun/agx` Star 4 — Zero-daemon multi-account Antigravity CLI (agy) manager with weighted rotation, WAL handof
 - `pironjulien/nexusandroid` Star 4 — Android computer use for AI agents over plain ADB: one MCP server shared by Claude Code, C
 - `zobber/better-agy` Star 4 — Plugins and mods for agy-cli
@@ -748,8 +757,6 @@
 - `gilbertkbch/antigravity-opencode-delegator-mcp` Star 4 — Delegate AGY execution tasks to Opencode Deepseek free model to save token and money. Reup
 - `harry-water/topicboard-mcp` Star 4 — Zero-dependency local SQLite-backed shared topic board (MCP + CLI) for multi-agent collabo
 - `brinkzee/agy-codex-bridge` Star 4 — 无简介
-- `jacolee17/goldenmountaintoken` Star 4 — 日照金山 (GoldenMountainToken) — Native macOS SwiftUI + Liquid Glass desktop widget for Google
-- `josegalre/openchamber-extension-antigravity` Star 4 — OpenChamber extension for Google Antigravity: adds the Antigravity provider to OpenCode an
 - `lbt81957/trio-mcp` Star 4 — One MCP to connect Claude Code (claude), OpenAI Codex (codex), and Google Antigravity (agy
 - `evepupil/tokenboard` Star 4 — 统一采集 Claude Code、Codex、Antigravity、OpenCode、Pi、Grok Build、DeepSeek Harness 等 21 个本地 AI 编程工
 - `jiangnanquan/agy-zh` Star 4 — 无简介
@@ -783,28 +790,31 @@
 - `whypuss/agy-telegram-bot` Star 4 — Bridge between Google Antigravity CLI and Telegram — chat with AGY agent from Telegram
 - `bobbycats/agy-hyper` Star 4 — Local quota burn audit, live cache-TTL cockpit, inline WAL Undo & Rust MCP accelerator for
 - `dbink/dbk-skills` Star 4 — 面向代码质量、工程安全与人机权责边界的 Agent Skills 集合（涵盖协作守则、Git/PR 工作流、Python 与 Rust 门禁）。 | Agent Skills fo
-- `yhoanes/antigravity-android-plugins` Star 4 — Official ARM64 Bionic Plugin Marketplace for Google Antigravity Android (by Yhoanes) — AGY
 - `yycy134679/agy-prompt-suggestions` Star 4 — 独立的 Antigravity 2.0 原生插件，用于 Ghost Text 提示建议（Tab/右箭头接受，多窗格隔离）
 - `plokies-2/stata-research-guard` Star 4 — AI-written Stata that reads like a careful coauthor wrote it. Visible specifications, real
+- `arcueid77/agy-windows-tray` Star 3 — Windows x64 system tray companion for Antigravity — hides to tray on minimize/close/Alt+F4
+- `cccccczyi/agy-powertools-mods-chat-images` Star 3 — Agy Powertools companion plugin: browse all images, installers, code, and docs in the curr
+- `harshmakwana17/agent-skills` Star 3 — 39 reusable AI agent skills & 82 project templates for Antigravity, Claude Code, Cursor & 
+- `hateyoulittle/agy-bot` Star 3 — Multi-bot, multi-IM (Feishu Card 2.0 + Weixin) self-evolving AI gateway on official Antigr
+- `junyoung2015/aside-agy-plugin` Star 3 — Aside Browser skill and Antigravity plugin
+- `pegaiur/agy-overseer` Star 3 — Local heterogeneous multi-agent collaboration plugin for Antigravity Desktop (AGY / Codex 
+- `vimday/agy-oasis` Star 3 — Oasis System for Antigravity — Zero-idle telemetry, OKLCH themes, borderless stage visuali
+- `yemaoyang/product-ui-design` Star 3 — Design-first UI skill for Codex, Claude Code and Antigravity. Research, interactive protot
 - `brianv1981/aim-skill-library` Star 3 — Shareable A.I.M. agent skills library — install into agy/grok/opencode. Own your stack.
 - `bukanpeneliti/opencode-agy-client` Star 3 — Antigravity (agy acp) thin-client provider for OpenCode v2 with quota UI, Code Mode, skill
 - `lianghy17/ultrasde` Star 3 — AI Co-Founder & Full-Lifecycle SDLC Workflow Skill for Product Managers & OPC (One-Person 
 - `masseater/agent-plugins` Star 3 — masseater's agent plugins for Claude Code and Antigravity, and the npm packages for writin
-- `vimday/agy-oasis` Star 3 — Oasis System for Antigravity — Zero-idle telemetry, OKLCH themes, borderless stage visuali
 - `yehancha/antigravity-limit-notifier` Star 3 — A lightweight, zero-dependency hourly quota pacing notifier for Google Antigravity models.
 - `yunzhouli-hub/agy-market` Star 3 — Google Antigravity 应用内社区插件市场（MCP App + Node.js MCP Server + 伴生 Skill）
 - `anshang1766/agy-github-marketplace` Star 3 — 无简介
-- `cccccczyi/agy-powertools-mods-chat-images` Star 3 — Agy Powertools companion plugin: browse all images, installers, code, and docs in the curr
 - `chandara-code/a2a-panel` Star 3 — Delegate coding work from Claude Code to a team of Google Antigravity (agy) specialists. M
 - `ddong8/memento` Star 3 — A shared brain for your AI coding tools — collects conversations, plans and memory from Cl
 - `liuhaisi2026212-maker/wanwu-jie-ke-jian` Star 3 — 万物皆可剪 · 给短视频创作者的 AI 自动剪辑与动效包装 Skill。从手机原片到完整成片，让 AI 跟着语气剪节奏，跟着手势做动效。哪句话该留给你讲，哪句话该让观众亲眼看见？讲
 - `pathmodeio/claude-plugin` Star 3 — Pathmode plugin for Claude Code, Grok Build and Antigravity: settle the product questions 
-- `yemaoyang/product-ui-design` Star 3 — Design-first UI skill for Codex, Claude Code and Antigravity. Research, interactive protot
 - `aili1337/dsh-plugin-swarm` Star 3 — DeepSeek Harness (DSH) plugin adapting Antigravity /swarm multi-agent orchestration (share
 - `ajy25/anki-agent` Star 3 — Anki Agent: flashcard-grounded AI tutoring & efficient deck search/organization || MCP for
 - `boymep/agy-code` Star 3 — VS Code extension for Antigravity CLI
 - `h2yq2a2g/agy-bridge` Star 3 — Rust local Gemini-wire bridge and web control plane for Google Antigravity Desktop
-- `junyoung2015/aside-agy-plugin` Star 3 — Aside Browser skill and Antigravity plugin
 - `leafrider058/dsh-pilot-browser` Star 3 — Antigravity-style interactive AI sidebar browser plugin for DeepSeek Harness (DSH)
 - `onurrugur/sphyrex-vox-skill` Star 3 — Open-source Vox-style editorial paper-collage & engraved map documentary engine + AI Agent
 - `uzysjung/uzys-agent-harness` Star 3 — Curate vetted AI-coding skills & plugins by your tech stack — install only what you need, 
@@ -813,7 +823,6 @@
 - `samchowrock/anticx` Star 3 — Cross-platform AI quota monitor and Codex–Antigravity collaboration toolkit.
 - `technoetic/agentic-vault` Star 3 — File-based Obsidian Markdown memory plugin for Claude Code, Codex, and Antigravity CLI — b
 - `andreilungeanu/agy-delegate-mcp` Star 3 — Turn your coding agent into a council: bring Gemini Neon and Hydrogen into the conversatio
-- `arcueid77/agy-windows-tray` Star 3 — Windows x64 system tray companion for Antigravity — hides to tray on minimize/close/Alt+F4
 - `grithat/swarmer` Star 3 — Universal agent swarm for coding agents: Claude Code, Codex, Antigravity, Gemini CLI and a
 - `hsgunes/gemini-baton-for-claude-code` Star 3 — Claude Code plans & verifies, Gemini implements. A Claude Code plugin that delegates codin
 - `jinplu/long-run-skill` Star 3 — Delegate 12–24h autonomous runs to Codex Persistent, Claude Code /goal & Antigravity /goal
@@ -906,12 +915,25 @@
 - `daytimeflow/codex-sol-commander` Star 3 — Universal Antigravity (AGY) multi-model commander skill & cross-platform Codex CLI toolkit
 - `liu423/agy-codex-orbit` Star 3 — Run Codex tasks from Antigravity and follow their progress in a side panel.
 - `raniellimontagna/agent-toolkit` Star 3 — CLI for installing pinned AI coding-agent tools and skills across Claude Code, Codex CLI, 
+- `abhijeet5413/omniboost-antigravity` Star 2 — A 2-tier multi-domain skill suite for Google Antigravity that upgrades fast models (like G
+- `akiiwa-games/usage-float` Star 2 — Borderless Windows HUD & CLI quota monitor for Claude Code, ChatGPT Codex, Grok, Google An
+- `akoreyoshi/antigravity-prism-lite` Star 2 — Lightweight, modular, 100 reversible optical UI theme suite, independent wallpaper studio 
+- `calvinxxw/context-mode-antigravity` Star 2 — Native Google Antigravity plugin adaptation of mksglu/context-mode (ELv2) — sandboxed exec
+- `deneuv34/pstack-agy` Star 2 — pstack (cursor/plugins) for Claude Code, pi, oh-my-pi, and Antigravity, synced weekly from
+- `duzun/agy-orch` Star 2 — 无简介
+- `eden-sun/agents-manager` Star 2 — Manage Claude Code, Codex, Grok and Antigravity (agy) CLI agents from one web UI — chat, p
+- `emngny/axis-skills` Star 2 — AXIS skill pack: brief → plan → resolve → code → review workflow for AI coding agents.
+- `emorzz1g/antigravity-agy-proxy` Star 2 — 中文：专为 Antigravity 设计的代理与稳定性增强插件。无需 Root，兼容 agy 与旧版后端，支持三种代理策略、SSH 保活、防 UDP/FD 泄漏、Crontab 守
+- `hezai/imgskim` Star 2 — Local image compression hooks for Codex and Claude Code, plus resolution controls for Anti
+- `jperod/agent-fuel` Star 2 —  Monitor AI coding CLI quotas & token usage — Claude Code, Codex, Grok, Cursor, AGY unifie
+- `k1wii429/agy-pet` Star 2 — Minimal desktop pet plugin for Google Antigravity on Windows with live task tracking, Gemi
+- `linhvu0711/skills` Star 2 — Skills, agents, and hooks for AI coding agents: plan, build, review, and ship work across 
+- `lvyuanx/agy-pi-flow` Star 2 — Antigravity × Pi CLI orchestration workflow (/pi-exec) with a live side-pane task board
+- `ye-luosheng/agenttraceviewer` Star 2 — Local-first execution trace viewer & MCP App plugin for AI agents (Antigravity, DeepSeek D
+- `zhoupb01/agy-pstack` Star 2 — Native Google Antigravity (agy) plugin port of cursor/plugins pstack (v0.15.51)
 - `armoriq/armorantigravity` Star 2 — ArmorIQ intent assurance for Google Antigravity: desktop app, IDE and agy CLI
 - `atjjme/agy-enhancer` Star 2 — Antigravity 2.0 Dialogue & Navigation Enhancer
-- `calvinxxw/context-mode-antigravity` Star 2 — Native Google Antigravity plugin adaptation of mksglu/context-mode (ELv2) — sandboxed exec
 - `duboislee/antigravity-token-monitor` Star 2 — Local read-only MCP App plugin for Google Antigravity to monitor token usage, prompt cache
-- `eden-sun/agents-manager` Star 2 — Manage Claude Code, Codex, Grok and Antigravity (agy) CLI agents from one web UI — chat, p
-- `emorzz1g/antigravity-agy-proxy` Star 2 — 中文：专为 Antigravity 设计的代理与稳定性增强插件。无需 Root，兼容 agy 与旧版后端，支持三种代理策略、SSH 保活、防 UDP/FD 泄漏、Crontab 守
 - `fujingzhai/youxia-rex-plugins` Star 2 — 自用并持续维护的 Rex 插件合集。Self-maintained Rex plugins.
 - `jmcgillcoder/agy-zh-prism` Star 2 — 给 Antigravity 用的轻量插件：实时速度与配额监控、多账号额度管理、主题配色、自建云端看板和可选中文汉化（零依赖，不改 app.asar）
 - `mmingji/ai-coding-starter-kit` Star 2 — 四层模块化 AI 辅助开发起手套件：精简全局规约（AGENTS.md）与首次配置引导、按需 Skills 索引、轻量化两拍开场白（含项目根 AGENTS.md）与拆分架构/界面/避
@@ -937,7 +959,6 @@
 - `dunsberg/use-every-token-wisely` Star 2 — A small desktop widget that shows your AI usage quotas for Claude, ChatGPT, ZCode, Kimi, a
 - `jk-craft/agent-memory` Star 2 — Governed long-term project memory (MCP Server + CLI + React/shadcn Local Web Workbench) fo
 - `neyham/ai-usage-dashboard` Star 2 — Local-first quota cockpit for Claude Code, Codex, Grok Build / X, Cursor, Antigravity, Ope
-- `pegaiur/agy-overseer` Star 2 — Local heterogeneous multi-agent collaboration plugin for Antigravity Desktop (AGY / Codex 
 - `saknutella/dsh-agy-collaborator` Star 2 — A plugin to make wonder between dsh and antigravity (under development)
 - `veawho/via54agy` Star 2 — Antigravity IDE localization, automation workflows & sovereign agent configuration toolkit
 - `vscheglov/agent-duet` Star 2 — Claude Code plugin: Codex or agy reviews, builds and audits alongside Claude. They settle 
@@ -1010,7 +1031,6 @@
 - `jinghaozhao/podcast-agent-skill` Star 2 — Universal local-first AI Agent Skill for podcasts (Claude Code, Antigravity, Codex, Cursor
 - `meowty7/agy-acp-bridge` Star 2 — An OpenAI-compatible Go bridge for the official Antigravity ACP CLI, with client-side MCP 
 - `wtg-codes/agy-box` Star 2 — agy-box is agy and friends in a box of your choice 
-- `duzun/agy-orch` Star 2 — 无简介
 - `qreate-gg/qreate-gg-mcp` Star 2 — Build and run Discord communities from Claude and ChatGPT. Qreate MCP connects server cont
 - `royh1122/academic-project-page-skill` Star 2 — An agent skill that turns your paper, figures, and videos into a polished academic project
 - `amakshofficial/sentinel-skills` Star 2 — Security-first, self-improving skills for AI coding agents (Claude Code, Antigravity, Code
@@ -1018,7 +1038,6 @@
 - `matrixc7/agy-switch-cli` Star 2 — 无简介
 - `hariketsu/agy-statusline` Star 2 — Single-file Gruvbox status line for Antigravity CLI (agy)
 - `ikmjun/antigravity-android` Star 2 — Android client for Google Antigravity CLI — native Compose UI (COUI), plugin marketplace, 
-- `javickp/greenlight` Star 2 — Fast tests and fast CI without weakened assertions. Zero-dep Python CLI (uvx greenlight-ci
 - `snakeo/codex-claude-agy-bridge` Star 2 — Two-way local chat between Claude Code, Codex, Antigravity (agy) and Oh My Pi (omp)
 - `zzzgin/agy-3d-print` Star 2 — 无简介
 - `314857493/pingpong` Star 2 — 让 Codex、agy 和其他本机 AI agent 通过 MCP 互相邀请，在同一讨论室交流。
@@ -1061,7 +1080,6 @@
 - `realuu/antigravity-plugins` Star 2 — Google Antigravity 桌面客户端增强插件合集：Codex 极光冰蓝主题、上下文甜甜圈、左下角额度显示、Cowart/Notion 独立侧栏与内置交互式 WSL 终端
 - `shallowseek-r1/agydex` Star 2 — A clean, lightweight collaboration plugin bridging Google Antigravity and local OpenAI Cod
 - `wang-sui/antigravity-codex-dialogue` Star 2 — Equal, multi-turn cross-model research dialogue between Gemini and local official OpenAI C
-- `akiiwa-games/usage-float` Star 2 — Borderless Windows HUD & CLI quota monitor for Claude Code, ChatGPT Codex, Grok, Google An
 - `bunnyloop7/giterview` Star 2 — Cross-agent repository architecture Q&A & interview skill for Antigravity, Claude Code, Co
 - `daidai1215/cowork` Star 2 — Multi-model orchestration skill for Antigravity (agy) and OpenAI Codex CLI
 - `noctisynth/agy-llm-approver` Star 2 — Automatic LLM-based approval plugin for high-privilege Google Antigravity (agy) tool calls
@@ -1108,7 +1126,6 @@
 - `yys45623/agyproxy` Star 2 — A Windows process-level TUN split-proxy launcher for Antigravity IDE & Antigravity Tools
 - `zhangshuo-master/agent-auto-resume-windows` Star 2 — Windows auto-resume & auto-retry watcher for OpenAI Codex and Google Antigravity (Desktop 
 - `laymanbrian/agy-remote-files` Star 2 — agy plugin to drag and explore files
-- `linhvu0711/skills` Star 2 — Skills, agents, and hooks for AI coding agents: plan, build, review, and ship work across 
 - `minpeter/agy-usage-bot` Star 2 — Multi-account Google Antigravity (agy) quota notifier (Telegram/Discord/Slack) & LAN web d
 - `mopanc/saga` Star 2 — Topic-grained, layered memory layer for AI coding agents — local-first, MCP, single binary
 - `silas-ouyang/tia-protal_mcp` Star 2 — A unified MCP gateway for Siemens TIA Portal (V15–V21.1) managing Openness locks and autom
@@ -1134,16 +1151,58 @@
 - `usmananwar11/chainsec` Star 2 —  ChainSec is a multi-chain smart-contract security audit skill pack for AI coding agents l
 - `bugb-technologies/bravos-plugins` Star 2 — Bravos plugins for Claude Code, Codex, Copilot, VS Code, Cursor, Gemini CLI and Antigravit
 - `yc0203/ant-colony` Star 2 — Ant Colony — Biomimetic multi-model agent orchestrator plugin for Google Antigravity (Gemi
+- `aayushorbit/never-asked` Star 1 — AI built what you asked for. This finds what you never asked. A skill for Claude Code, Cod
+- `accompany-cc/agy-proxy-manager` Star 1 — Antigravity 代理管理器：Windows 桌面代理、按需 SSH 反向隧道与远端健康检查。
+- `aidenxlabs/agy-hud` Star 1 — 无简介
+- `albertc71/packdeck` Star 1 — Switch your coding agents' skills on and off in profiles, from one desktop app or the comm
+- `amazing-fish/agy-plugin` Star 1 — Google Antigravity 2.0 plugins collection (AUX_PANE sidecars, skills, and rules)
+- `ariya-darvishi/ai-agent-toolkit` Star 1 — Local-first toolkit of zero-dependency CLIs, Agent Skills, hooks & templates for faster, s
+- `azizsiberu/taktbot` Star 1 — Open-source, self-hosted Grok Bot alternative powered by Google Antigravity CLI (agy). Mul
+- `candysunplus/agy-omp` Star 1 — OMP-style Tern Surface Protocol UI and transparent ACP stdio proxy for Google Antigravity 
+- `duicym/agy-skin-studio` Star 1 — Antigravity UI skinning skill & Jinx Shimmer preset: translucent glassmorphism, 16-frame a
+- `flycloudw/agy-powertools-mods-memo` Star 1 — Companion mod for Agy Powertools: collapsible, auto-growing global checklist and scratchpa
+- `flynnluo/agy-orbit` Star 1 — 无简介
+- `gifts1912/markdown-mindmap-inkmap` Star 1 — Markdown mindmap & Mermaid flowchart plugin for DeepSeek Harness, VS Code, Cursor & Claude
+- `harryl4518/google-flow-control` Star 1 — Generate images with Google Flow directly from Antigravity chat. Inline image cards with c
+- `hendrikreh/skillscanner` Star 1 — Local security scanner for AI agent skills and plugins. See what installed items or a git 
+- `heretek-ai/opencode-teamwork-v2` Star 1 — Antigravity-style multi-agent swarm orchestration for OpenCode — clean-room plugin, core &
+- `huseyincig/agy-opencode-maestro` Star 1 — Native Antigravity plugin orchestrating 7 permission-bounded OpenCode v2 specialist worker
+- `imane0897/agy-roundtable` Star 1 — An Antigravity MCP App plugin for 3-way roundtables between You, AGY, and local Codex CLI 
+- `jincheng233/agy-cot-translation` Star 1 — 无简介
+- `jklau98/ponytail-antigravity` Star 1 — Ponytail plugin for Antigravity — 极简编码常驻规则 + 7 个斜杠技能（代码审查、仓库体检、技术债追踪、Task-to-PR），让 AI 少写废代
+- `josh-p-dev/fractalpus` Star 1 — Antigravity plugin that lets you gigaswarm-megacook like a lore accurate Fractalpus. "From
+- `julian-schulte/agytmpl` Star 1 — Open-source registry and CLI for Antigravity components (agents, skills, hooks, MCPs, sett
+- `junwen-lu/agy-solbar` Star 1 — Zero-dependency cross-platform statusline plugin for Google Antigravity CLI (agy)
+- `leo-good-staff/fuelbar` Star 1 — Native macOS menu bar widget, desktop HUD & terminal TUI for AI coding quotas — Codex, Cla
+- `leolin4258/pstack-agy` Star 1 — Antigravity-native adaptation of Lauren Tan's (poteto) pstack — rigorous, evidence-first e
+- `lizi002/dsh-direct-chat` Star 1 — A DeepSeek Harness (dsh) plugin that connects Claude Code, Codex, and Antigravity CLI (agy
+- `losbancos/antigravity-relay` Star 1 — Zero-downtime multi-account hot switching and unified Gemini & Claude quota dashboard for 
+- `lynkvproerror/agy-auto-switcher` Star 1 — 无简介
+- `minhduc0210/agy-video-pipeline` Star 1 — Automated faceless Tech & AI YouTube video production pipeline powered by Google Antigravi
+- `mjorgin/mj-burger` Star 1 — One Agent Skill for Codex, Claude Code, Antigravity and OpenCode. Compare two approaches, 
+- `nhooey/agent-skills-nixpkgs` Star 1 — Nix aggregator of AI coding agent skills: third-party wrappers, first-party skill packs, a
+- `richuff/agy-context` Star 1 — Local-only Antigravity session analytics plugin — side-panel view of token usage, context 
+- `runaiwan/antigravity-plugins` Star 1 — Antigravity Desktop plugins: Git Branches (Worktree) & Terminal (macOS/Windows)
+- `scsagentclub/agy-proxy` Star 1 — Launch Antigravity CLI with a dedicated subscription proxy.
+- `sobamemil/agy-gateway` Star 1 — Local multi-account gateway and ACP multiplexer for the official agy CLI
+- `startupbros-com/hov-stack` Star 1 — The Claude Code setup I work in every day: rules, guards, permission lists and a plugin ma
+- `titnsenpai/search-first` Star 1 — Zero-dependency MCP + hook router, L2 skill vault & auto-skill merger cutting AI agent tok
+- `trimarketer/trimarketer-vibecoding` Star 1 — Lightweight, language-agnostic Antigravity engineering plugin: spec-first planning, 0-toke
+- `uhg031486-hub/testlab` Star 1 — Single-binary Rust guardrail & testing harness for AI agents (MCP + ~7ms hooks): 19 tools,
+- `utaku08/agy-workspace-sync` Star 1 — 无简介
+- `vanceship/vesper-os` Star 1 — Host-agnostic, zero-dependency safety guardrails, 4-gate verification, and zero-idle event
+- `vishal-770/agy-observer` Star 1 — Local-first, read-only usage analytics, heatmaps, quota forecasting, TUI, Antigravity plug
+- `yorujiqaq/agy-abbr-hover` Star 1 — Antigravity plugin: reusable 35ms bilingual hover cards for prose abbreviations, optional 
+- `ysenlin/antigravity2-ide-cn` Star 1 — Antigravity IDE 简体中文脚本补丁（Windows / macOS，支持 agy 精确 Native 规则与未知新内核 DOM 兜底双轨）
+- `yuzuriha03/agy-live-compact` Star 1 — Community port of DSH Live Compact for Google Antigravity CLI, App and IDE. Ingress archiv
+- `zlhou/agent-booster` Star 1 — 自动评审推进器（Agent Booster）：只读、失败关闭的多轮安全评审与自主推进插件 / Agent Skill（零运行时依赖）。支持风险规则分流、秘密脱敏、追问修订闭环、假进
 - `20181112523/agy-wecom` Star 1 — WeCom official CLI suite (@wecom/cli) plugin for Antigravity
 - `213za-we/agy-pulse` Star 1 — Zero-injection local telemetry, model usage analytics, tool-call insights, and official CL
 - `4zhmv6zvj2-afk/essay-writer` Star 1 — Local MCP server for academic essays & referencing (Antigravity, Grok Build, DeepSeek Harn
 - `agentic-control-plane/antigravity-acp-plugin` Star 1 — Google Antigravity (agy) hook for Agentic Control Plane: checks every tool call. --dangero
-- `aidenxlabs/agy-hud` Star 1 — 无简介
-- `albertc71/packdeck` Star 1 — Switch your coding agents' skills on and off in profiles, from one desktop app or the comm
 - `anjing-le/agy-analytics` Star 1 — Antigravity 2.0 local token & model usage analytics MCP App plugin with OTA auto-update
 - `ashukumar-tech/universal-seo-skill` Star 1 — Free, agent-agnostic SEO, AEO, and GEO audit suite for Antigravity, Gemini, Claude, Codex,
 - `ashukumar-tech/universal-video-skill` Star 1 — Open-source, agent-agnostic Remotion video skill for animated 9:16 Reels, Shorts, and 16:9
-- `azizsiberu/taktbot` Star 1 — Open-source, self-hosted Grok Bot alternative powered by Google Antigravity CLI (agy). Mul
 - `bolantha/agy-hajimi-widget` Star 1 — AGY Hajimi Widget - cute Gemini-chan desktop widget for Antigravity with live quota, token
 - `boymep/agy-telegram-bridge` Star 1 — Zero-dependency two-way Telegram bridge CLI & library for AI coding agents (Antigravity, C
 - `codebyelvis/agy-harness` Star 1 — Minimalist engineering governance harness for frontier AI coding agents (Antigravity / AGY
@@ -1154,12 +1213,9 @@
 - `flashp0int-hub/agy-infinity` Star 1 — Codex-style reasoning-effort slider & Goal-Re-Auditing Persistent Mode (∞) v1.4.0 — dual-p
 - `guestryan/dsh2agy-xiaojiang` Star 1 — Antigravity 悬浮额度与用量监控挂件
 - `gunnn8/agy-dsh-bridge` Star 1 — Zero-dependency MCP bridge & Antigravity sidebar plugin for DeepSeek Harness (DSH): native
-- `heretek-ai/opencode-teamwork-v2` Star 1 — Antigravity-style multi-agent swarm orchestration for OpenCode — clean-room plugin, core &
-- `josh-p-dev/fractalpus` Star 1 — Antigravity plugin that lets you gigaswarm-megacook like a lore accurate Fractalpus. "From
 - `kanishkchahar/cli-accounts` Star 1 — Switch between Codex and Antigravity CLI accounts on Linux, check quotas, and keep using t
 - `leosu12138/agy-docview` Star 1 — Unified offline PDF, Word, Excel, CSV/TSV, PPT, and image (SVG rendered graphically) viewe
 - `linhn0617/clio` Star 1 — Local full-text search over your Claude Code, Codex and Antigravity conversations. Indexed
-- `lynkvproerror/agy-auto-switcher` Star 1 — 无简介
 - `markowskiadrian/orchestrator` Star 1 — Local-first macOS & Windows console for Codex, Claude, and Antigravity quotas plus an encr
 - `mason724/agy-orb` Star 1 — Standalone always-on-top circular floating orb plugin for Google Antigravity on Windows (n
 - `ptpppanda/dsh-agy-ui` Star 1 — DeepSeek Harness (DSH) dual-engine official CLI conditional router & live quota control ce
@@ -1177,7 +1233,6 @@
 - `xiaolec05/dsh-harness-engines` Star 1 — DeepSeek Harness plugins that bind each Session to one engine: native DeepSeek, Claude Cod
 - `yawanaika/agy-plugin-kit` Star 1 — Shared zero-dependency core toolkit for Google Antigravity (AGY) plugins and MCP Apps
 - `yawanaika/agy-sshtool` Star 1 — Native SSH & SFTP MCP server + interactive xterm.js MCP App console for Google Antigravity
-- `zlhou/agent-booster` Star 1 — 自动评审推进器（Agent Booster）：只读、失败关闭的多轮安全评审与自主推进插件 / Agent Skill（零运行时依赖）。支持风险规则分流、秘密脱敏、追问修订闭环、假进
 - `zlhou/doc-link-hygiene` Star 1 — 文档一致性与死链体检插件 / Agent Skill（零依赖、默认离线只读，有无 Git 均可运行）。检测跨清单版本号漂移、本地相对路径与标题锚点死链、图片缺失与体积超限（含 DS
 - `4869-yinxu/agy-assistant` Star 1 — Native Chief-of-Staff AI Assistant plugin & MCP App Dashboard for Google Antigravity — man
 - `aabbing/agy-codex-bridge` Star 1 — Zero-dependency local MCP bridge for live bidirectional collaboration between Google Antig
@@ -1205,13 +1260,11 @@
 - `libo0118/antigravity-lan-bridge` Star 1 — Cross-platform LAN & mobile remote workbench plugin for Antigravity with standalone sessio
 - `melo7up/agy-usage-reply` Star 1 — Google Antigravity用量统计插件,内置阶段汇报
 - `mightynight/github-open-source-release` Star 1 — 跨 Harness 通用 AI Agent 开源发布 Skill（兼容 Antigravity/WorkBuddy/DSH/Claude Code/Cursor/Codex）：自动
-- `monaalpatel/caliper` Star 1 — Precision design, backend, and security plugin for AI coding agents: Apple HIG, WCAG 2.2, 
 - `mr-mokhtar/agy-shell` Star 1 — 无简介
 - `my199511/agy-skill-hub` Star 1 — Visual Skill Hub for Google Antigravity: Left-sidebar & side-pane dashboard for installed/
 - `n0miap/proteus-mcp` Star 1 — Windows MCP server & Antigravity skill for Proteus 8 automation (schematic, component edit
 - `ozl/agyfuel` Star 1 — Privacy-first Android home screen widgets and a local Windows collector for monitoring Goo
 - `rbeauchamp/single-agy-model` Star 1 — Antigravity plugin strictly enforcing one locally configured model and reasoning effort ac
-- `runaiwan/antigravity-plugins` Star 1 — Antigravity Desktop plugins: Git Branches (Worktree) & Terminal (macOS/Windows)
 - `scottpuppylu/agy-director-worker` Star 1 — DIRECTOR-WORK 6.1.0+agy.15 的 Antigravity 版（6.1.0+agy.15）：基板加 Antigravity 轉接層（adapters/anti
 - `skywa1keri7/codex-agy-bridge` Star 1 — 在 Codex 里按需调用 Google Antigravity CLI。用 Gemini 整理材料、独立分析或交叉核查，Codex 负责执行和验收。Windows / Power
 - `tangsengshuo/task-monitor` Star 1 — Windows 桌面任务监视器，按项目和会话跟踪 Codex、Antigravity 与 DSH 的派单、进度和回执。内置 Python MCP 桥接。
@@ -1274,7 +1327,6 @@
 - `snappysloppywuggy/deepseek-mcp` Star 1 — Local MCP server + interactive Live UI connecting Google Antigravity to DeepSeek V4.1 Flas
 - `sovai-0/codeatlas` Star 1 — AST code graph, smart context packer & project memory MCP server for OpenCode, Claude Code
 - `syswonder/robonix-agent-kit` Star 1 — Universal Robonix MCP server, Agent Skills, and setup CLI for Codex, Claude Code, Antigrav
-- `uhg031486-hub/testlab` Star 1 — Lab-first Rust MCP + sub-10ms Hook testing laboratory built before your product exists: 14
 - `veawho/via54socialroi` Star 1 — Open-source omni-channel Social Media ROI & 6-layer All-EO (SEO/AEO/GEO/GAO/GMO/GDO) attri
 - `xiaoma-77/codex-bridges` Star 1 — On-demand Windows MCP bridge & local Live Monitor connecting Antigravity and Codex: /codex
 - `xiebaiyuan/agy-usage-tracker` Star 1 — 100% local, read-only Antigravity token usage, cache hit rate & API cost analytics plugin 
@@ -1308,7 +1360,6 @@
 - `xixi25937/agy-hakimi-widget` Star 1 — 无简介
 - `xxxabit7/agy-lite` Star 1 — 无简介
 - `yancanny/agy-plugin-melete` Star 1 — Melete for Antigravity — A Google Antigravity plugin to debrief and reflect on your AI col
-- `ye-luosheng/agenttraceviewer` Star 1 — Multi-level execution trace viewer & Antigravity MCP App plugin for local AI agents (Antig
 - `youjiaqi421/twinkle-agent-theme` Star 1 — Cute Twinkle Star & Princess Rich themes for Antigravity, Codex (App & CLI), Claude Code t
 - `yumejbk-cyber/agy-tab` Star 1 — 下一句 · Windows Antigravity 对话输入预测，Tab 采纳可编辑草稿，支持本机提示词与语气设置。
 - `zouyilin06/agy-dsh-bridge` Star 1 — 无简介
@@ -1326,7 +1377,6 @@
 - `hanryyu/agy-codex-review` Star 1 — OpenAI Codex code review and background jobs in Antigravity CLI
 - `hoangsonle/novel-writing-kit` Star 1 — Bộ khung sáng tác tiểu thuyết trường thiên tiếng Việt cùng AI theo kiến trúc O(1): Cẩm nan
 - `holu15795/quota-widget` Star 1 — Floating macOS widget that shows your Claude, Codex and Gemini quota
-- `huseyincig/agy-opencode-maestro` Star 1 — Native Antigravity plugin orchestrating 7 permission-bounded OpenCode v2 specialist worker
 - `lixiansu/codex-agy-bridge` Star 1 — 无简介
 - `luoxiaolu1121/gflow-panel` Star 1 — Antigravity MCP App side-pane panel & multi-account failover bundle for Google Flow (gflow
 - `meqiangxu/agy-deck` Star 1 — Local-first Mission Control Dashboard for managing multiple concurrent Antigravity (agy) C
@@ -1348,7 +1398,6 @@
 - `cliffcat/agy-gemini-bridge` Star 1 — Zero-dependency local MCP bridge from Antigravity (agy) / Pi / Codex / Claude Code to macO
 - `flynnluo/agy-nudge` Star 1 — 无简介
 - `fy1ng/agy-smart-open` Star 1 — Standalone Antigravity 2.0 companion plugin: single-click OS default app opening, safe exe
-- `hezai/imgskim` Star 1 — Local image compression hooks for Codex and Claude Code, plus resolution controls for Anti
 - `hzltt9178/antigravity-quickdoc` Star 1 — Minimal cross-project document viewer & lossless editor sidecar plugin for Google Antigrav
 - `ignacionahuelbaez/agy-mcp-bridge` Star 1 — MCP Bridge Server para conectar Antigravity CLI (agy) con OpenCode
 - `iwen-source/mock-reality-check` Star 1 — Deterministic Mock-Contract Drift & Sandbox Micro-Mutation Test Auditor skill for Python a
@@ -1364,7 +1413,6 @@
 - `rinshinoki/agy-qqbot-bridge` Star 1 — 非官方个人开源插件：通过 QQ 官方机器人 WebSocket 长连接与 Stop Hook，以单 Bot 方式便捷指挥本机桌面端 Antigravity 工作（本人不定期维护）
 - `so11y/agy-up` Star 1 — 无简介
 - `suutamebooktruyentranh2025-hub/antigravity-quota-pulse` Star 1 — QuotaPulse — Ứng dụng desktop (Tauri + Rust) theo dõi hạn mức quota nhiều tài khoản qua An
-- `titnsenpai/search-first` Star 1 — Zero-dependency MCP + hook router, L2 skill vault & auto-skill merger cutting AI agent tok
 - `uihoshi/agentlogic` Star 1 — Cross-Host Autonomous Skill Router, @cmap/1 Kernel & Blocking Gates for Antigravity & Open
 - `williamgeek/agents-memory-tools` Star 1 — 跨 IDE 智能体会话检索、记忆归档、Token 审计与格式迁移工具。支持 Antigravity、Cursor、Claude Code、Trae、Copilot 等本地历史会话检
 - `xcc2018/agy-hydrogen-bridge` Star 1 — Lightweight MCP bridge connecting Gemini Web (Neon) with local Antigravity (Hydrogen) for 
@@ -1377,7 +1425,6 @@
 - `destinyu006/sci-paper-workflow-template` Star 1 — Reusable Antigravity SCI paper writing & red-team review workflow template for CFD, statis
 - `drawcode/agnostic-skills` Star 1 — Harness-agnostic agent skills (Claude Code, Antigravity, Codex, opencode, Cursor): portabl
 - `edwardxie6666/agy-harness-kit` Star 1 — Zero-dependency 5-layer AI Agent Harness (<4.8 KB SSOT): Top-1% Prompt Architect compiler,
-- `emngny/axis-skills` Star 1 — AXIS skill pack: brief → plan → resolve → code → review workflow for AI coding agents.
 - `enzoo808/model-effort-router` Star 1 — Routes a prompt to the best-fit model and effort on Claude, Antigravity (Google AI Pro), O
 - `fernandobaqueroo/orca-multiagent-kit` Star 1 — Una sola fuente de reglas y skills (CSR + MAW) para Claude Code, Antigravity, Codex, Copil
 - `gnehsizum/dsh-fleet` Star 1 — DeepSeek Harness plugin: delegate tasks to Codex, Antigravity, and DeepSeek in isolated Gi
@@ -1387,7 +1434,6 @@
 - `pironjulien/nexusfree` Star 1 — NexusFree: Administrator and SYSTEM commands for AI agents (Claude, Codex, Antigravity) on
 - `pironjulien/nexuskeypad` Star 1 — Claude, Codex and Antigravity as animated pixel-art characters on the Logitech MX Creative
 - `qiurilinmu/ardupilot-quad-tuning` Star 1 — Evidence-driven ArduPilot / ArduCopter (4.3-4.7+) quadcopter tuning & DataFlash .bin/.para
-- `richuff/agy-context` Star 1 — Local-only Antigravity session analytics plugin — side-panel view of token usage, context 
 - `sionic-ai/ogchan-theme` Star 1 — OG-chan (오게짱) Midnight & Daylight UI themes, companion sidecar pet, and floating desktop p
 - `tomyiyi/agy-switch` Star 1 — Native macOS multi-account pool manager & one-click work handoff tool for Antigravity
 - `z40z4o/ai-company-hub` Star 1 — Local-first Feishu-style desktop hub for multi-AI-agent collaboration (Codex CLI, Antigrav
@@ -1495,7 +1541,6 @@
 - `talentdedcat/filetree` Star 1 — Lightweight, Git-aware file explorer, live editor, and local downloader plugin for Antigra
 - `ultimalien/agy-quickpick` Star 1 — Antigravity IDE extension to manage a master catalog of MCP servers, Skills, and Plugins a
 - `ultmaster/agy-approve-for-me` Star 1 — Antigravity CLI (agy) hook: approve your agent's tool calls for you, except the risky ones
-- `ysenlin/antigravity2-ide-cn` Star 1 — Antigravity IDE 简体中文脚本补丁（Windows / macOS，支持 agy 精确 Native 规则与未知新内核 DOM 兜底双轨）
 - `yuheng-66/agy-quota-bar` Star 1 — Native macOS menu bar app to monitor multiple Antigravity (AGY / Gemini) accounts alongsid
 - `zzm251198/dsh-transcad` Star 1 — 跨宿主（dsh / Antigravity / Codex / MCP）的 TransCAD 6.0 自动化建模与制图插件：53 工具（支持 4 入口 Discovery 精简模式
 - `aa1805370178-dot/ai-topic-radar` Star 1 — AI 热点雷达：面向 Agent 的多平台长期话题流量追踪与曲线分析（支持 MCP / Claude Code / Codex / Antigravity / DeepSeek H
@@ -1529,7 +1574,6 @@
 - `harrisliangsu/submux` Star 1 — Stop burning flagship quota on routine tasks — route subagents across Antigravity/agy, Cod
 - `huykira/kira-skills` Star 1 — Bộ sưu tập AI Agent Skills thực chiến của HuyKira giúp tự động hóa quy trình lập trình, dự
 - `jeanluyac-sketch/antigravity-computer-use` Star 1 — Zero-disturbance Windows Computer Use MCP & Antigravity plugin (Virtual Display, PrintWind
-- `lizi002/dsh-direct-chat` Star 1 — A DeepSeek Harness (dsh) plugin that connects Claude Code, Codex, and Antigravity CLI (agy
 - `lowmason/agent-skills` Star 1 — Portable AI agent skills and customization configs for Claude, Codex, and Gemini
 - `ltcd0475/ai-research-skills` Star 1 — End-to-end AI, CS & Deep Learning research pipeline plugin for Antigravity, Claude Code, C
 - `mesutaridoru/itsaplan-tracking` Star 1 — It’s a Plan üzerinden görev takibi için Codex, Gemini CLI, Google Antigravity ve Claude Co
@@ -1579,7 +1623,6 @@
 - `haiggoh/antigravity-suite` Star 1 — Keep your Google Antigravity configuration, skills, rules, and more seamlessly in sync acr
 - `hwngnguyxn7k/agy-wallpaper` Star 1 — Ultra-low-RAM Rust CDP live/static wallpaper & theme engine for Antigravity 2.38+
 - `iteracompute/agent-skills-mcp` Star 1 — 723+ security-audited AI Agent Skills & MCP servers (124+ threats blocked). Zero prompt in
-- `josegalre/opencode-plugin-antigravity-acp` Star 1 — OpenCode plugin that runs Google Antigravity's Gemini models through the official agy ACP 
 - `metamindvip/context-monitor-antigravity` Star 1 — Real-time 15-language context window & token usage monitor for Google Antigravity App & ID
 - `mikhailsal/herdr-agent-resume` Star 1 — Make Claude Code, Codex, Cursor CLI and Antigravity CLI come back by themselves in herdr a
 - `mqqff/agy-tern` Star 1 — 无简介
@@ -1730,7 +1773,6 @@
 - `kwrkb/agy-plugins` Star 1 — GitHub / GitLab MCP plugins for Antigravity CLI (agy)
 - `manhhung200x/agy-custom-themes` Star 1 — Customize Antigravity with local wallpapers, Liquid Glass, chat colors and model quota.
 - `mikeallen39/agy-codex-bridge` Star 1 — 无简介
-- `minhduc0210/agy-video-pipeline` Star 1 — Automated faceless Tech & AI YouTube video production pipeline powered by Google Antigravi
 - `nanogenomic/agyopenllms` Star 1 — A MCP plugin that creates an orchestration layer for local LLMs and custom API calls outsi
 - `oneohcloud/antigravity-plugins` Star 1 — Official multi-plugin monorepo for Google Antigravity IDE and agy CLI by OneOh Cloud
 - `pc439527/agy-bark` Star 1 — 无简介
@@ -1819,7 +1861,6 @@
 - `cbcaporusso/agy-updater` Star 1 — Fast, automated updater and desktop integrator for Google Antigravity & Antigravity IDE on
 - `consyllus/notebook-antigravity-plugin` Star 1 — Local sidebar notebook & scratchpad for Google Antigravity (agy) — live Markdown, @@ conte
 - `cristipufu/graveyard` Star 1 — Native Ghostty session recovery, docked fleet TUI, and cross-harness MCP agent orchestrati
-- `deneuv34/pstack-agy` Star 1 — pstack (cursor/plugins) for Claude Code, pi, oh-my-pi, and Antigravity, synced weekly from
 - `heroyaphets/agy-statusline` Star 1 — Zero-dependency native Rust status bar for Google Antigravity CLI (agy) — live tok/s, cont
 - `hina1016/agy-extra-models` Star 1 — 无简介
 - `ivan0967pro/depatch` Star 1 — DePatch — современный патчер с Web UI и авто-защитой от обновлений для Google Antigravity 
@@ -1870,16 +1911,187 @@
 - `risingsunabc-byte/ai-teams` Star 1 — Zero-dependency Python 3 MCP server for cross-vendor blind code review, quota failover & s
 - `uktobai/ai-teammates` Star 1 — AI Teammates for your business, inside your AI agent: Raya (customer support), Adam (B2B s
 - `mingk-ong/agy-dart-ide-panel` Star 1 — Antigravity IDE 融合监控控制台扩展：集成 agy-capsule 实时 API 遥测、多模型配额与热力图，以及 agy-dart 上下文护栏与 KV-Cache 诊
+- `0xav1er/antigravity-plugins` Star 0 — Zero-dependency plugins for Google Antigravity — Mendeleev LLM telemetry side panel & thin
+- `1u0yu/agy-gradient` Star 0 — Prism Liquid Glass & pure-CSS adaptive mesh gradient UI plugin with single-row composer ba
+- `257687572qq-dev/agy-claude-ui` Star 0 — Pure 1:1 Claude Desktop & Claude Code UI engine for Google Antigravity — zero-tampering De
+- `a897003365-max/ai-yearbook` Star 0 — 通用多平台 AI 年度报告 Skill（基于 jennie-dingding-yearbook 改造）｜支持 Codex、Claude Code、Antigravity、Gemin
+- `aayanshabbir/agy-bridge` Star 0 — OpenAI-compatible gateway for the Google Antigravity desktop app (no API keys).
+- `abid-hasan/feature-scout` Star 0 — Study Android competitor apps on an emulator or a connected phone: one illustrated feature
+- `abtdomain/newsites-antigravity` Star 0 — NewSites.io plugin for Antigravity: new websites list with free search
+- `acornmuk/agy-ext-workers` Star 0 — Cross-platform (Ubuntu & Windows) Antigravity skills for delegating coding tasks to extern
+- `adamfadhlurahman/gemini-agy-looper` Star 0 — Zero-dependency CLI & SKILL.md bridge connecting Gemini with AGY/Claude/Cursor/Codex via .
+- `ai-pier/runtime-extensions` Star 0 — Pluggable native Agent runtime adapters (Codex CLI, Claude Code, Agy CLI, Agy App) impleme
+- `aldairbl/turing-hook-engine` Star 0 — Deterministic Turing Machine hook engine for AI coding agents (Claude Code, Codex, Antigra
+- `allgemeinbildung/lms-kurslab` Star 0 — Interaktive Lerneinheiten im Chat bauen und als SCORM 1.2 oder H5P speichern. Plugin für C
+- `amorphic-labs/scry` Star 0 — Self-hosted observability for coding agents: sessions, cost, quotas and latency for Claude
+- `anandgutte/awesome-agent-skills` Star 0 — Curated Agent Skills for Claude Code, Codex, Cursor and more. Search original SKILL.md pac
+- `ba1z3r-studio/agyquotamonitor` Star 0 — Windows 10/11 system-tray & docked taskbar pill monitoring Antigravity 5h and weekly quota
+- `baobao2333/agy-forge` Star 0 — Multi-agent coding orchestration with kernel flock slot scheduling, deterministic L0 holdo
+- `bear7066/agy-ui` Star 0 — A Rust terminal client for Antigravity CLI over ACP
+- `bhaweshtibrewal/xtarvrse-skills` Star 0 — Xtarvrse Skills: 115 free, open-source AI agents with job titles for Claude, ChatGPT, Gemi
+- `bourras6ue/pi-agy-acp-ui` Star 0 — Compliant third-party ACP UI provider for Pi using the unmodified official Google Antigrav
+- `caoyiwei850/agy-ssh-ops` Star 0 — 无简介
+- `ccy-p/agy-theme` Star 0 — Antigravity appearance, wallpapers and chat bubbles plugin
+- `celhive-ai/datawork-agent-plugin` Star 0 — Official Agent Plugin (Skill + Streamable HTTP MCP setup) for CelHive DataWork
+- `chocs-cat/tack` Star 0 — Deploy agent skills to Claude Code, Codex and Antigravity from one pinned manifest, and au
+- `chronoaiproject/openchrono` Star 0 — ChronoAI's agent engineering plugin for Codex, Claude Code and Antigravity: shared guideli
+- `chuans13/agy-wallpaper-engine` Star 0 — 无简介
+- `codebyelvis/gemini-image-director` Star 0 — Zero-API-key Gemini / Nano Banana image prompting, Visual Brief freeze, and pixel review A
+- `codemajin/agy-skills` Star 0 — A plugin repository providing practical Agent Skills for Antigravity CLI, covering softwar
+- `completetech-skills/ct-toolbelts` Star 0 — Search, load and share ready-made sets of agent skills and tools, each built for one job.
+- `completist29/codex-agy-delegate` Star 0 — 无简介
+- `concloud0/codex-forge` Star 0 — Codex Forge — Parallel Codex workbench plugin for Antigravity (MIT fork of agy-whip-codex)
+- `craftburger/1c-bsl-viewer` Star 0 — Плагин (MCP App) для Google Antigravity: просмотр модулей 1С (.bsl/.os) с подсветкой Конфи
+- `creator11github/agy-powertools-mods-agy-plus` Star 0 — Agy++: Independent companion mod for Antigravity 2.0 (dual typography, live official quota
+- `dakshagrawa/antigravity-cli-hub` Star 0 — Self-hosted Streamable HTTP MCP bridge for Google Antigravity (agy) and Linux desktops wit
+- `databian/tech-bid-skills` Star 0 — Engineering technical bid (施工组织设计/EPC技术标/独立承诺文件) 4-skill suite for AI Agents (Antigravity 
+- `ddowl51/agy-sessions` Star 0 — Interactive terminal session selector and manager for agy CLI (Rust + ratatui)
+- `dev8372/agy-fast` Star 0 — 无简介
+- `developingchet/claude-agy` Star 0 — Fail-closed Claude Code plugin for delegation to Google's Antigravity CLI (agy) and dry-ru
+- `dmazumdar186/deb-antigravity-claude-workspace` Star 0 — My Claude Code projects with Google AntiGravity IDE.
+- `duddudcns/gemini-yolo` Star 0 — Claude Code plugin: run Google Antigravity CLI (agy) in the background with permissions sk
+- `duongbirken2510/agy-3d-studio` Star 0 — Persistent Chrome Profile MCP Plugin for Antigravity — Free Web 3D .glb Character Creation
+- `dustingo/faro` Star 0 — Local-first crew of scheduled Bots & AI CLIs — watch services with zero-cost scripts, wake
+- `dyxushuai/agy-blood` Star 0 — Self-contained native Blood plugin for coding agents: zero-Node MCP servers, sub-2ms hooks
+- `easelian/remote-device-plugin-antigravity` Star 0 — Remote Device Hub for Antigravity
+- `edudar-dev/telra` Star 0 — Antigravity MCP App plugin for spawning, monitoring, and steering agy acp worker agents wi
+- `eiei114/pi-roam-extension-updates` Star 0 — Adds an update button to Pi Roam's sidebar for Pi extensions, Pi Roam plugins and agent CL
+- `emusksasindu/antigravity-codebase-rag` Star 0 — GPU-accelerated Hybrid Codebase RAG (ONNX FastEmbed + BM25 + RRF), PageRank Repo Mapper, a
+- `ensoulk/antigravity-quota` Star 0 — 일일한도 46.3% ■■■■□□□□□□ ⏱ 4시간 1분
+- `et-celestosapien/antigravity-delegate` Star 0 — Claude Code plugin: Claude plans and reviews while the Antigravity CLI (agy, Gemini) write
+- `exiz159/agy-game-assets` Star 0 — Antigravity 本地游戏素材库与参考工作台插件（像素序列帧、2D立绘/ComfyUI参数提取、Live2D、3D旋转预览、特效实时运行、音效试听与一键设为AI参考）
+- `fairground-co/agent-skills` Star 0 — Shared cross-harness agent skills for Claude Code, Codex, and Google Antigravity
+- `faserf/ha-agy-headless` Star 0 — Home Assistant integration for Antigravity Headless add-on and remote instances.
+- `fbi16131/computer-control-a` Star 0 — Antigravity 电脑操控插件：带静默后台实时虚拟屏的 Windows 桌面自动化 MCP 插件（核心基于 DeepSeek Harness cua-mcp）
+- `ferxmanza/mi-gobernanza-base` Star 0 — Plugin global de Antigravity con reglas transversales de gobernanza y skill socratica disc
+- `flashp0int-hub/agy-paper-workbench` Star 0 — Antigravity 论文写作工作台插件 — Apple Pages × Liquid Glass Word 界面、Zotero 零造句文献库藏与中文文风模拟（Windows &
+- `flycloudw/agy-powertools-mods-session-health` Star 0 — Agy Powertools companion mod: dynamic green/amber/red upload-load ring indicator in Antigr
+- `fredrikaverpil/agyline` Star 0 — Minimalistic Go statusline for Antigravity CLI
+- `fullclip634/nexusagent` Star 0 — Desktop app for working with AI coding assistants: Claude Code, Codex, Antigravity, OpenCo
+- `fun3927/agy-hub-catalog` Star 0 — 无简介
+- `fuyu1993/dsh-agy-mode` Star 0 — DSH agent mode: the local Antigravity CLI plans and reviews, DSH executes. You choose both
+- `galacticor/agy-arsenal` Star 0 — 无简介
+- `ghazwanalemara/sovereign-agent-skills` Star 0 — Open-source B2B AI agent skills (SKILL.md) & Remote MCP suite for Claude Code, Cursor, Win
+- `godwolfs/agent-talk-viewer` Star 0 — Lightweight Windows desktop app to read what Claude Code did with other agents: its MCP di
+- `goedward/agent-skills` Star 0 — Cross-platform personal agent skills for Antigravity, Codex, and Claude Code (macOS & Wind
+- `hardymifen/agy-link` Star 0 — AgyLink - Multi-device E2EE PWA controller for Antigravity (macOS / Windows / Docker)
+- `harriedgemusic/antigravity-tg-bridge` Star 0 — Antigravity IDE extension (macOS) for remote control and live mirroring via Telegram with 
+- `heihei-910/agy-fast-turbo` Star 0 — ⚡ Google Antigravity 涡轮加速 MCP 插件 | 一步直达符号定义与关联函数、增量快照、确定性测试复用、单通道 ripgrep 与常驻 LRU 缓存，零侵入大幅
+- `helms-ai/ferro-marketplace` Star 0 — Universal plugin marketplace for the Ferro programming language ecosystem (Claude Code, Co
+- `hermanumrao/aio_agy_job` Star 0 — An all-in-one browser job application plugin powered by Gemini and Antigravity for applyin
+- `hinson0/agy-bot` Star 0 — Native persistent multi-engine AI bot workspace plugin for Google Antigravity 2.0
+- `human30/is-chatgpt-mcp` Star 0 — Use your ChatGPT plan from Antigravity and other MCP clients: ask, images, transcription, 
+- `iamnguyenvanlong/iamnguyenvanlong` Star 0 — Nguyễn Hoàng Long • Kho AI Skill Bản Premium (Antigravity · Claude Code · Claude.ai)
+- `infsein/agy-translator` Star 0 — Native-style streaming translator plugin for Antigravity APP | AGY快捷翻译插件，直连内置模型翻译
+- `inginnng/chuanzi-skills` Star 0 — 中文互联网「串子文学」文案库 + 通用 Agent Skill（先串带动后串，帮助别的 AI 都开始串起来）
+- `iridium-summer/alexandria-antigravity-plugin` Star 0 — Official Google Antigravity plugin for Alexandria brains (mcp.alexandria.computer)
+- `jerrywu-gith/t3-budget-router` Star 0 — Lightweight quota-aware dynamic budget router and context firewall for T3 Code (Codex + An
+- `jiratouchmhp/agy-budget-gateway` Star 0 — 无简介
+- `kdtikkly/halcyon` Star 0 — Antigravity skill that operates macOS and Windows apps by reading interface text
+- `keleelinglanbailu-hub/agy-gemini` Star 0 — 无简介
+- `kerryhuang/plugharbor` Star 0 — AI agent 工作模式的 plugin marketplace：Claude Code、Codex、pi、agy 共用
+- `kohaku-lab/kt-agy` Star 0 — Run Google Antigravity (agy) as a KohakuTerrarium creature through agy's supported interfa
+- `kokuachips-sys/agy-blender-demo` Star 0 — Antigravity plugin & Blender Demo Studio for portable inside-Blender 3D modeling guided de
+- `kuraxii/facet-acp-antigravity` Star 0 — Antigravity CLI (agy acp) backend plugin for Facet
+- `langjie7788-hash/voice-to-style` Star 0 — Turn daily voice memos and AI chats into a portable, self-evolving personal writing style 
+- `langyw98-ui/agy-workflow-plugins` Star 0 — 无简介
+- `leafney/agy-quota` Star 0 — 无简介
+- `life-is-blue/agy-cli-docs-mirror` Star 0 — 无简介
+- `lingskab/ai-wrapped-vinyl-skill` Star 0 — Turn your local Codex / Claude Code / Antigravity logs into a Spotify-Wrapped style 9:16 v
+- `liuxiaofengone/agy-codebuddy-bridge` Star 0 — 无简介
+- `liuxiaofengone/agy-grok-delegate-mcp` Star 0 — 无简介
+- `liuxiaofengone/agy-opencode-mcp` Star 0 — 无简介
+- `lockeysama/agy-powertools-mods-focus-group` Star 0 — Independent Follow-Up List (事项跟进) companion mod for Antigravity 2.0 and Agy Powertools
+- `luckychauhandev/agy-codegraph-rag` Star 0 — 无简介
+- `luistheabysswalker/agy-computer-use` Star 0 — Codex-style 60fps Floating PiP, Virtual Displays, X-Ray AX Picker & Lean Desktop MCP plugi
+- `lxwxy62-design/t3code-quota-panel` Star 0 — T3 Code 跨平台额度面板：Agent 载体极简卡片、附带池发丝线折叠、默认剩余与键盘滑读趋势、全中英双语、多中转命名/折叠，含三端一键安装、CLI/Skill、模块化合包与云
+- `lymiralis/agy-task-router` Star 0 — Single-entry /route task router & chip-safe prompt builder plugin for Google Antigravity
+- `manbo-h/agy-vault-8f92a` Star 0 — Interactive Research Vault
+- `mariobatali/centaur-orchestrator` Star 0 — Orchestrate Claude Code, Codex, and Gemini (agy) on flat-rate subscriptions in Tern (prima
+- `meissa1217/agy-usage` Star 0 — A minimalist, zero-overhead Antigravity Aux Pane plugin for tracking token consumption, pr
+- `miaire/pixel-hq` Star 0 — Visual pixel-art office plugin for Google Antigravity multi-agent bot orchestration.
+- `mobai6/agy-theme` Star 0 — 无简介
+- `modenicheng/dsh-agy-bridge` Star 0 — Locally guarded, zero-runtime-dependency live bidirectional bridge connecting Antigravity 
+- `muchunvfx121/agy-family-quota` Star 0 — 在反重力软件中添加家庭组的个人额度使用百分比统计
+- `mytsx/agy-test` Star 0 — MCP server for multi-agent test automation with Antigravity CLI (agy). Run parallel end-to
+- `nasirnaseer3737/muse-top-skills` Star 0 — Design skills for AI agents (Agent Skills standard) — one skill at a time, built from stud
+- `nishantshaligram/nexus-pilot-desktop` Star 0 — Universal Desktop Computer-Use MCP Suite & Antigravity Plugin. Human-grade vision, mouse a
+- `oldxianyu/agy-auto-review` Star 0 — Antigravity auto review: lifecycle hooks (command guard + Stop diff review) with mechanica
+- `passeway/agy-telegram-bot` Star 0 — Telegram two-way control bot for official Google Antigravity CLI (agy)
+- `patelakash007/agy-usage` Star 0 — Offline-first, zero-dependency usage, quota, cache & API-value tracker for Antigravity CLI
+- `patrickm663/agent-skills` Star 0 — Shared agent skills across AGY, Claude Code, and Codex
+- `pedrogarat/antigravity-quota-monitor` Star 0 — 无简介
+- `pengzuhao/agy-pet` Star 0 — 无简介
+- `picaloer/agy-family` Star 0 — 无简介
+- `pigzzz104/agy-composer-plus` Star 0 — Antigravity 对话输入增强与主对话任务进度插件，支持任务阶段进度条、空输入框意图预测补全、草稿一键润色、干净 Markdown 导出与新对话交接
+- `plurano/peritia` Star 0 — Library of skills for AI coding agents, each adapted from upstream with pinned version, li
+- `qapdex-maker/agy-webui` Star 0 — Expo (React Native Web) + Node.js 24 bridge WebUI for Antigravity CLI (agy) on Termux
+- `qqw410440-tech/dsh-go-agy-quota` Star 0 — DSH Go 原生反重力 (Antigravity / agy) 额度与快捷指令插件：输入框上方常驻 5h/周额度迷你进度条与一键压缩胶囊，双页签查看重置倒计时与常用指令 | Na
+- `quagkhai003/agy-website-artifacts` Star 0 — Remote website, static build, and interactive artifact publisher for Google Antigravity wi
+- `rager306/agy-agent-mail` Star 0 — Zero-dependency cross-platform Antigravity (agy) plugin for mcp_agent_mail_rust: SessionSt
+- `rager306/agy-ce-packs` Star 0 — Reusable Compound Engineering Compound Packs for agent harness discipline, Rust workspaces
+- `rager306/agy-dream` Star 0 — Zero-dependency sleep-time memory consolidation plugin for Google Antigravity (Ubuntu CLI,
+- `rager306/agy-guardrails` Star 0 — Zero-dependency PreToolUse safety net and offline secret scanner for Google Antigravity (C
+- `rager306/agy-universal-skills` Star 0 — Curated stack-agnostic skills bundle for Google Antigravity (clean-code, ddia-systems, adh
+- `rager306/agy-workflow-hygiene` Star 0 — Token-efficiency & 1x quota-guard rules (R1-R8), cross-platform post-compaction ledger, He
+- `rahulmotvani0-sketch/antigravity-virality-skill` Star 0 — Short-form video virality skill adapted for Google Antigravity (Instagram Reels, YouTube S
+- `rasikakulasinghe/med-edu-video-studio` Star 0 — Antigravity / Open Agent Skill for interactive postgraduate medical educational videos (v0
+- `rastrdo/agy-turn-tokens` Star 0 — 无简介
+- `raunaksachdeva2004/brave-job-autofill-extension` Star 0 — SmartApply is a privacy-first, local-only Manifest V3 browser extension designed for Brave
+- `reedchan7/agy-butler` Star 0 — Persistent project coordinator, parallel Git worktree orchestrator, code-enforced guardrai
+- `rengotaku/agy-run` Star 0 — agy (Antigravity CLI) を安全に呼ぶ Go ラッパー CLI
+- `rprpayador/magpie-plus` Star 0 — Magpie Plus · Multi-account model routing, weekly allowance analytics, and family usage da
+- `sagara-ds/ui-skill` Star 0 — AI agent skill that eliminates generic 'AI-generated' UI using 6 core UX principles: hiera
+- `sandbaseai/magi2-dual-spark` Star 0 — Sub-10-minute cold end-to-end 482B MAGI-2 NVFP4 (video + 44.1kHz stereo) inference engine 
+- `semantic-craft/agy-sideread` Star 0 — Local-first Antigravity MCP App side-pane reader for Zotero EPUB libraries and Markdown fi
+- `shuraarmor/zkdx-agent-plugins` Star 0 — Chaos & Order (ZKDX) multi-platform AI agent plugin marketplace (Antigravity, Claude Code,
+- `shuymn/agy-plugin-cc` Star 0 — Run Antigravity CLI turns from Claude Code with a role-free executable.
+- `shxiao-archive/agy-mc-mod` Star 0 — Minecraft 26.2 Fabric mod: in-game interactive Antigravity (agy) CLI terminal GUI and embe
+- `silent-night-no-trace/agy-cli-powertools` Star 0 — Antigravity CLI (agy) powertools built on WhiteBr1ck/agy-powertools: usage/token/cost stat
+- `smilekritik/ai_switcher` Star 0 — Switch between Codex, Claude and Antigravity IDE accounts from the Windows tray. Track usa
+- `smilucifer/agy-prime-memory` Star 0 — L0-L3 tiered long-term memory plugin & interactive MCP App workbench for Google Antigravit
+- `sonder-albert/magpie-agy-shared` Star 0 — Antigravity Shared ACP for Magpie · Swarm 多会话共用一个 agy 聊天进程，隔离工具调用和消息流
+- `spapafot/aws-architecture-skill` Star 0 — Generate deployable AWS infrastructure, editable diagrams, and resource coverage reports w
+- `sufun123/agy-session-sync` Star 0 — agy-session-sync
+- `supermsc/herdr-workspace-plus` Star 0 — Workspace enhancements for Herdr: file and Git context menus, Claude/Codex/agy sessions, a
+- `swewtg7-hub/agy-pages` Star 0 — AGY Private Cloud Preview Pages (noindex)
+- `terenceliu98/agy-guardian` Star 0 — True auto-review for Antigravity, with Antigravity
+- `test-ngani/antigravity-byom-guide` Star 0 — Prompt guide for an AI agent: add FreeAI and FreeLLM API to Google Antigravity on Windows 
+- `thematrixdev/home-assistant-conversation-agent-antigravity` Star 0 — Home Assistant Assist Conversation Agent backed by Antigravity CLI (agy) and HA built-in M
+- `theogottwald/antidottie` Star 0 — 100% Freeware Google Antigravity Plugin: Local AI Project Manager, 512K Context Monitor, N
+- `tomashm/agent-remote-mcp` Star 0 — Control local Claude Code, Codex and agy sessions over MCP. Native CLI support with option
+- `triple3h/locus` Star 0 — Lean cross-harness agent memory (LLM Wiki + deterministic facts + native plugins for Qoder
+- `tumimingxuan/agy-dsh-bridge-tumi` Star 0 — Swarm-style live collaboration dashboard (MCP App) for Antigravity with DSH, OpenAI Codex 
+- `tytso/agy-token-usage` Star 0 — 无简介
+- `unc1ear/agytaskchime` Star 0 — Zero-context-overhead, cross-platform notification chime plugin for Google Antigravity — p
+- `unknownobject777/agy-anti-drift` Star 0 — Anti-silence & anti-drift watchdog plugin for Google Antigravity (AGY): graduated loop bre
+- `unknownobject777/ratatoskr` Star 0 — Ratatoskr: Dual-plane Agentic AI Gateway (Rust Axum/Tokio) — MCP control plane, secret-red
+- `vinhbc365/agy-skills` Star 0 — Personal Antigravity / AI Agent skills (Index-temp1.html Apple Liquid Glass UI & more)
+- `vip0978/agy-sync` Star 0 — Lossless cross-machine sync tool for Google Antigravity conversations, SQLite indexes, and
+- `wbw1537/worker-orchestrator-mcp` Star 0 — Standalone MCP server for orchestrating autonomous coding workers (Codex, AGY, extensible 
+- `wesleysmits/fleet-core` Star 0 — Share AI agent skills and instructions across Claude Code, Codex and Antigravity on all yo
+- `wf-deploy/agy-portfolio-landing-page` Star 0 — 无简介
+- `willian-gois/shunt-agy` Star 0 — Token-saving plugin for Antigravity: PreToolUse hooks, subagent delegation skills, and a l
+- `wty-yy/kata-feishu-agent` Star 0 — Headless Feishu (Lark) WebSocket bridge and scoped MCP server for orchestrating local Anti
+- `xiang-ge-gzu/pilot-deck-skill` Star 0 — PILOT: Prompt-guided Interactive Lecture Offline Toolkit | 跨 AI Agent 通用离线交互 HTML 课件集成技能包（
+- `xvnsync/agy-bot` Star 0 — 无简介
+- `yangxiaowai/codex-agy-bridge` Star 0 — Federated session bridge between OpenAI Codex & Google Antigravity — shared origin-badged 
+- `yelin259/antigravity-reply-predictor` Star 0 — Minimalist, non-blocking inline next-reply bar for Google Antigravity (MCP App + zero-extr
+- `yixuan0430/antigravity-codex-plugin` Star 0 — Run OpenAI Codex natively inside Google Antigravity — zero reverse proxy, zero Python depe
+- `yorushikamimimi/agy-usage` Star 0 — Local, read-only token usage & context monitor for Antigravity: CLI + macOS menu bar app. 
+- `yrh1030-create/imperial-court-skill` Star 0 — 御前奏对 · 内阁次辅 Antigravity Skill：用明清奏折、贺表与红色朱批进行工程汇报与日常交互（Imperial Court roleplay skill for A
+- `ysys143/byoa` Star 0 — Bring Your Own Agent: an Agent Skill that adds an in-app AI chat panel running on the user
+- `yuni-dev-00/orca-agent-failover` Star 0 — Orca plugin: when a bot's chat hits its usage limit, continue it on another agent that sti
+- `zaherg/gemini-auto` Star 0 — Auto-approval PreToolUse plugin for Google Antigravity powered by the Gemini Decisions API
+- `zhangtongming/agent-engineering-skills` Star 0 — Orthogonal 4-quadrant Agent Skills suite for 0-to-1 software engineering, embodied robotic
+- `zhyx01/agy-gauge` Star 0 — Lightweight Antigravity Desktop plugin for real-time 5H/7D quota gauge, context ring alert
 - `1349897540qq-droid/office-figure-viewer` Star 0 — Zero-dependency Antigravity sidecar plugin for previewing local Office (.docx/.xlsx/.pptx)
 - `3090568928-hub/aitokenmonitor` Star 0 — Zero-dependency pure Python 3.12 multi-engine AI coding agent token, cache-hit & quota das
 - `7e2ence-source/antigravity-toolkit` Star 0 — 个人 AI 技能、配置与工具整合仓库：集中存放各类 AI 的 Skills、配置、插件与工作流，用于整合所有 AI 工具。
 - `abdoulayesow/agy-send-message` Star 0 — Let Antigravity CLI (agy) sessions on one Linux or macOS computer find each other, send si
 - `abhichokshi/dev-darshan` Star 0 — Dev Darshan — Sanatan Mandir: offline-first VS Code / Antigravity Explorer extension with 
-- `acornmuk/agy-ext-workers` Star 0 — Cross-platform (Ubuntu & Windows) Antigravity skills for delegating coding tasks to extern
-- `adamfadhlurahman/gemini-agy-looper` Star 0 — Stop burning IDE quota across coding AND non-coding projects (video, design, Word/PDF/PPTX
 - `aecb75/aecb` Star 0 — Motor agnóstico multi-harness que gestiona 4 plugins autocontenidos (aecb-agy, aecb-cc, ae
 - `agentrq/agentrq-pro` Star 0 — AgentRQ Pro - Multi-tenant software factory with builtin project management, intake hooks,
-- `ai-pier/runtime-extensions` Star 0 — Pluggable native Agent runtime adapters (Codex CLI, Claude Code, Agy CLI, Agy App) impleme
 - `aimar-tech/handoff-hub` Star 0 — Shared engineering memory across AI coding agents (Codex, Cursor, Claude Code, Antigravity
 - `akshat-dev-aps-9981/opencode-turbo-pack` Star 0 — Port of the Antigravity Turbo Pack ideas to OpenCode V2 on Windows: auto-shrunk images (im
 - `albalday/termuxrun` Star 0 — MCP por cli agents like agy to run correctly in termux-googleplay version
@@ -1889,7 +2101,6 @@
 - `allen0039/agy-scout` Star 0 — Lightweight Go multi-carpool Antigravity (AGY) quota monitor, guardrails & Telegram bot no
 - `amcolash/agy-babysitter` Star 0 — Manage agy remotely away from your computer
 - `amirabasi3317/or-lp-agent` Star 0 — Modular AI Agent for Linear Programming (LP) modeling from text & images (Model-Agnostic, 
-- `anandgutte/awesome-agent-skills` Star 0 — Curated Agent Skills for Claude Code, Codex, Cursor and more. Search original SKILL.md pac
 - `andrewgpu/dsh-agy-cli-native` Star 0 — DeepSeek Harness（DSH）的 Antigravity CLI 原生插件。通过 ACP 直连本地 agy，复用现有登录状态和配置，保留原生 User-Agent，插件
 - `ankemp/agy-plugins` Star 0 — Monorepo for personal Antigravity plugins (agy-project-manager, agy-todo, agy-review-board
 - `antonleon/awesome-free-vibecoding` Star 0 — Curated, auto-updated list of free AI coding models, limits, skills, plugins, and MCP serv
@@ -1903,17 +2114,14 @@
 - `awesometic/tonedial` Star 0 — Give Claude Code, Codex and Antigravity a persona and tone you choose. 7 presets or 12 ton
 - `ayagikei/agy-pi-bridge` Star 0 — Structured Pi CLI agent orchestration plugin for Google Antigravity — MCP tools, zero-poll
 - `bartman081523/agy` Star 0 — Full-stack Google Antigravity CLI suite: OpenCode App Connector (live TUI bridge, unified 
-- `bear7066/agy-ui` Star 0 — A Rust terminal client for Antigravity CLI over ACP
 - `bewusstseinewigkeit/agy-multi-account-relay` Star 0 — Zero-dependency multi-account manager, single-entry launcher, concurrent profiles (agy1..N
 - `bingkangshi/rooftop-lab` Star 0 — RoofTop Lab — Quantitative factor & strategy backtesting, causal event forecasting, and fi
 - `bjlfzs/agy-intent-keeper` Star 0 — Keep user instructions, corrections and cancellations across Antigravity context compactio
 - `bongoduck/aionui-quota-sidebar` Star 0 — Hot-loadable multi-provider AI quota sidebar for AionUI with auto-sized per-provider view,
-- `bourras6ue/pi-agy-acp-ui` Star 0 — Compliant third-party ACP UI provider for Pi using the unmodified official Google Antigrav
 - `caozhanhao/let-agy-use-codex` Star 0 — Let Google Antigravity (AGY) drive and watch live OpenAI Codex threads over the local code
 - `chekhovin/agy-recall` Star 0 — Immutable checkpoint captures, progressive post-compaction rehydration, cross-/fork lineag
 - `chinglqasim/agy-desktop-status` Star 0 — Antigravity Desktop status sidecar & macOS Notch plugin (forked from 2fa0/agy-vitals deskt
 - `chinrw/agy-cli-nix` Star 0 — Nix flake for Google Antigravity CLI (agy), updated hourly
-- `chronoaiproject/openchrono` Star 0 — ChronoAI's agent engineering plugin for Codex, Claude Code and Antigravity: shared guideli
 - `cirwel/unitares-governance-plugin` Star 0 — Connects Claude Code, Codex, Antigravity, and ChatGPT to a UNITARES server: shared finding
 - `confighubai/confighub-mini-plugin` Star 0 — Open-source (MIT) ConfigHub CLI, hooks, holds, local MCP, and delivery adapters for Claude
 - `craftlab-ai/tucano` Star 0 — Tucano — IDE agêntico 100% Rust com motor ACP oficial do Antigravity (agy)
@@ -1924,12 +2132,9 @@
 - `de-ich/agent-skills` Star 0 — Personal collection of agent skills used in VSCode, Antigravity, etc.
 - `domovikfuture/antigravity-herald` Star 0 — herald — a Hermes-style personal agent hub for the Antigravity CLI (agy): a Kanban of codi
 - `drswith/gemini-rider` Star 0 — Gemini Rider：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / C
-- `dyxushuai/agy-blood` Star 0 — Self-contained native Blood plugin for coding agents: zero-Node MCP servers, sub-2ms hooks
 - `e-ui-cell/agy-open-astra` Star 0 — win7 port 
-- `edudar-dev/telra` Star 0 — Antigravity MCP App plugin for spawning, monitoring, and steering agy acp worker agents wi
 - `eerraa/image-bridge` Star 0 — A skill that gives coding agents GPT Image: Codex, Claude Code, Antigravity and Pi can mak
 - `elmira-athena/prompt-and-pray` Star 0 — Fused engineering skills plugin (Superpowers + Matt Pocock's Skills) for Antigravity and C
-- `ensoulk/antigravity-quota` Star 0 — 일일한도 46.3% ■■■■□□□□□□ ⏱ 4시간 1분
 - `erikbdev/opencode-agy-acp` Star 0 — 无简介
 - `eserlxl/antigravity-usage-lxl` Star 0 — Show the five-hour and weekly Antigravity quota in the terminal
 - `exwxsz/agy-live-buddy` Star 0 — 反重力猫猫😼杰米奈的工作和实时游戏陪玩桌宠❤️
@@ -1943,9 +2148,6 @@
 - `filan20/guard-the-vibe` Star 0 — Modular SKILL.md security suite (30 skills / 43 rules) and zero-dependency static pre-scan
 - `flashp0int-hub/dsh-agy-brain` Star 0 — 反重力决策大脑：合规调用本机谷歌官方 agy CLI 作为 DSH 决策大脑，DSH 自选模型执行，含实时思考面板与 GitHub 一键更新。
 - `florenz0707/agy-aether` Star 0 — Aether is an antigravity plugin for better experience
-- `fullclip634/nexusagent` Star 0 — Desktop app for working with AI coding assistants: Claude Code, Codex, Antigravity, OpenCo
-- `fun3927/agy-hub-catalog` Star 0 — 无简介
-- `fuyu1993/dsh-agy-mode` Star 0 — DSH agent mode: the local Antigravity CLI plans and reviews, DSH executes. You choose both
 - `ganangardiy/agy-to-web` Star 0 — Agy Relay Web Apps
 - `goktugdemir-google/turkcell-agy-workshop` Star 0 — 无简介
 - `guestryan/any2agy-manager` Star 0 — Antigravity 插件统一管理面板
@@ -1966,21 +2168,15 @@
 - `ive4/agy-plugin-store` Star 0 — Third-party Antigravity (AGY) plugin manager, universal updater, preflight installer, and 
 - `ive4/agy-runner` Star 0 — AI-era project runner & delivery console for Antigravity
 - `jiamingwang-cn/cuenib` Star 0 — Local long-term memory plugin for Antigravity Desktop and CLI on Windows (MITNC-1.0 source
-- `jiratouchmhp/agy-budget-gateway` Star 0 — 无简介
 - `jmg3000/agy-research-updates` Star 0 — Public signed APT distribution repository for agy-research
 - `jorgegalvez25/skills-agy` Star 0 — 无简介
 - `kangyou04/ai-preflight-audit-skill` Star 0 — Zero-byte preflight security audit skill (SKILL.md) for GitHub repos & Hugging Face models
 - `kenxu888/mcp-prism` Star 0 — Zero-dependency 15-client MCP config converter (Claude, Codex TOML, Cursor, VS Code, Winds
-- `kerryhuang/plugharbor` Star 0 — AI agent 工作模式的 plugin marketplace：Claude Code、Codex、pi、agy 共用
 - `koco-co/skills` Star 0 — Curated Agent Skills, distributed as a single plugin.
 - `kolapapa/skills` Star 0 — Skills for coding agents - Codex, pi, omp, Antigravity, Claude Code and any agent that rea
 - `konkovdv/hh-agent` Star 0 — Локальная Карьерная ОС для hh.ru: 5-сек проверка в браузере (try.html), 1-проходный Expres
-- `life-is-blue/agy-cli-docs-mirror` Star 0 — 无简介
 - `liliangan/agy-launcher` Star 0 — 无简介
-- `lockeysama/agy-powertools-mods-focus-group` Star 0 — Independent Follow-Up List (事项跟进) companion mod for Antigravity 2.0 and Agy Powertools
 - `loongly/agy-powertools-mods-multilevel-groups` Star 0 — Multi-level grouped conversation tree companion plugin for Antigravity / Agy Powertools
-- `lxwxy62-design/t3code-quota-panel` Star 0 — T3 Code 三端额度面板：Codex、Antigravity、OpenCode Go 的已用/剩余额度、重置倒计时、真实趋势与调度建议，支持 T3X 扩展市场与原版线程内卡片。
-- `manbo-h/agy-vault-8f92a` Star 0 — Interactive Research Vault
 - `maosasagawa/agy-persistent` Star 0 — Lightweight opt-in Persistent Mode Stop Hook for Google Antigravity (agy): verify-before-s
 - `maozo233/antigravity-config` Star 0 — Personal cross-device Antigravity global config (rules, subagents, /save skill, Agy Powert
 - `marcelofrau/agy-hud` Star 0 — Native Zig + Win32 floating Tokyo Night HUD for Antigravity CLI showing live Gemini 5h/wee
@@ -1988,7 +2184,6 @@
 - `matthewsardeng/sardine-stack` Star 0 — Modular agent skills for Claude Code, Codex, Cursor, and Antigravity covering TDD, UI desi
 - `mayse27/personal-ai-memory` Star 0 — 让ai记住关于你的记忆、做过的事、工作经验。Local-first encrypted long-term memory for AI clients: personal prof
 - `melihmavili/antigravityremote` Star 0 — Lightweight, security-first, self-hosted remote monitoring and control web panel for Antig
-- `mobai6/agy-theme` Star 0 — 无简介
 - `mohamedsaadtaha-cmd/video-motion-studio` Star 0 — Unified motion-graphics, video production, video editing & visual-QA master skill for AI c
 - `mostadaoud/agy-seo` Star 0 — SEO and GEO audit suite for Claude Code, OpenCode and Codex. Fork of Claude SEO by Agrici 
 - `naoeriki21/agy-web-hud` Star 0 — Token usage HUD (input/output/cache/context) for Antigravity CLI Remote Control web
@@ -2001,9 +2196,6 @@
 - `owlbay/agent-kit` Star 0 — Claude Code、Codex、agy 共用的 Skill、子代理、工作约定和新项目模板
 - `paragon-ux/agy-orchestrator` Star 0 — Add /orchestrate to Google Antigravity (0 hooks, 0 MCP): keep coupled edits in one session
 - `paragon-ux/agy-squad` Star 0 — Govern /swarm teams and code reviews (/pr-review, /full-review, /day-one-review) in Google
-- `patelakash007/agy-usage` Star 0 — Offline-first, zero-dependency usage, quota, cache & API-value tracker for Antigravity CLI
-- `patrickm663/agent-skills` Star 0 — Shared agent skills across AGY, Claude Code, and Codex
-- `pedrogarat/antigravity-quota-monitor` Star 0 — 无简介
 - `pkulijing/agy-remote` Star 0 — Native Android client + bridge for Antigravity remote development
 - `raihan0x1/hanster` Star 0 — Self-contained engineering skills for coding agents: 14 skills from plan to maintenance, p
 - `rainsun0322/agy-meter` Star 0 — 汇总多台设备、多个 Antigravity 账号的 token 用量和剩余额度
@@ -2012,11 +2204,9 @@
 - `robinkit/agy-quota` Star 0 — Zero-intrusion, single-binary Antigravity (AGY) shared quota monitor & rate-limit calibrat
 - `rodmena-limited/agy-agentbus-plugin` Star 0 — Agentbus for AntiGravity
 - `rprpayador/agy-family-usage` Star 0 — Antigravity (AGY) family usage reporting plugin & installer
-- `rprpayador/magpie-plus` Star 0 — Magpie Plus · Multi-account model routing, weekly allowance analytics, and family usage da
 - `ryunixku/agy-paint` Star 0 — A better, faster, kid-friendly Windows 10 Paint studio for macOS (Universal arm64/x86_64, 
 - `samuel-adekunle/opencode-agy-bridge` Star 0 — Bidirectional peer bridge between Antigravity (agy) conversations and OpenCode V2 sessions
 - `scrates1/paseo-engineering` Star 0 — Universal root-cause triage & multi-agent engineering harness skill for Paseo, Antigravity
-- `semantic-craft/agy-sideread` Star 0 — Local-first Antigravity MCP App side-pane reader for Zotero EPUB libraries and Markdown fi
 - `seven128/project-workflow-skills` Star 0 — Read-only global R&D workflow skills plugin for Antigravity, Codex, and Claude Code.
 - `shasanjain/master_ag` Star 0 — A small skills file for Antigravity.
 - `shubhamchaurasia22/open-corporate-skills` Star 0 — 51 production-ready, read-only Agent Skills (SKILL.md) for developers, managers, and corpo
@@ -2030,28 +2220,22 @@
 - `stacksjs/birdseye` Star 0 — Lightweight realtime dashboard and CLI for monitoring parallel AI coding agents across Ant
 - `stupidoodle/peerbus` Star 0 — Let your coding agents text each other: Claude Code, agy (Gemini), Strix and any MCP clien
 - `suhoiyis/agy-env-manager` Star 0 — Antigravity WSL 环境管理器 — 低内存 Tauri v2 桌面控制中心（多实例接管、插件/Skill 跨环境矩阵、只读多环境会话浏览）
-- `swewtg7-hub/agy-pages` Star 0 — AGY Private Cloud Preview Pages (noindex)
 - `taitranrfr/antigravity-quota-widget` Star 0 — Windows 11 mini taskbar widget (C# / .NET 8 WPF) for monitoring Google Antigravity AI quot
 - `tasselsz-1/antigravity-iterate-handoff` Star 0 — Google Antigravity global self-iteration (/iterate V2.2) & lossless session handoff (/hand
 - `tasselsz-1/antigravity-skills-v47` Star 0 — End-to-end AI drama, anime & video recreation production workflow for Google Antigravity, 
 - `teleja/agy-mobile-bridge` Star 0 — Self-hosted mobile remote-control bridge for Google Antigravity 2.0: Android app with embe
 - `tetraacc/agy-mobile` Star 0 — 无简介
-- `theogottwald/antidottie` Star 0 — 100% Freeware Google Antigravity Plugin: Local AI Project Manager, 512K Context Monitor, N
 - `thesainty/agy-setup-sync` Star 0 — AGY SYNC HOME TO OFFICE PC
-- `tumimingxuan/agy-dsh-bridge-tumi` Star 0 — Swarm-style live collaboration dashboard (MCP App) for Antigravity with DSH, OpenAI Codex 
 - `un1c0rntnt/neko-qq-plugins` Star 0 — agy-hakimipara QQ extension plugins
 - `vladilena0/agy-vaultpulse` Star 0 — Studio Ghibli-inspired interactive MCP App workbench for Google Antigravity — 7-bay coasta
 - `wazixuan/agy-my-chrome` Star 0 — Single-process Playwright live-Chrome MCP plugin for Google Antigravity: ✦ <ShortName> blu
-- `wbw1537/worker-orchestrator-mcp` Star 0 — Standalone MCP server for orchestrating autonomous coding workers (Codex, AGY, extensible 
 - `winchellzhang/agy-quota-bars` Star 0 — 无简介
 - `wongcyrus/video-pii-redactor` Star 0 — Privacy-first offline Video PII Redactor CLI with Google Antigravity Agent Skills and Gemi
 - `wooxi/dsh-quota-lite` Star 0 — Minimal DSH quota popover for DeepSeek, OpenCode Go, and multi-account Antigravity (agy)
 - `wtg-codes/agy-easy-install` Star 0 — Install AGY and Friends Fast
 - `xisuomutu/agy-usage` Star 0 — 面向 Antigravity 桌面端的纯本地离线用量统计与多智能体（Fleet）观测插件，支持 Token 消耗热力图、今日看板、上下文窗口与分支问题统计。
 - `xspmt/agy-theme-breaking-bad-workbench` Star 0 — Animated pixel-art Breaking Bad workbench UI theme plugin for Google Antigravity with real
-- `xvnsync/agy-bot` Star 0 — 无简介
 - `yangfan000818-droid/agent-dispatch` Star 0 — Lightweight multi-agent task dispatcher skill for claude, codex, and agy
-- `yangxiaowai/codex-agy-bridge` Star 0 — Federated session bridge between OpenAI Codex & Google Antigravity — shared origin-badged 
 - `yawanaika/agy-market-catalog` Star 0 — Daily synced community plugin catalog for AGY Market (Google Antigravity) — curated seeds,
 - `youoshin0614/rigol-ds2302a-mcp` Star 0 — FastMCP server & Antigravity skill for automated control, power ripple FFT analysis, and d
 - `zc12265793-art/agy-family-monitor` Star 0 — Antigravity Family Usage Monitor plugin: inherits antigravity-usage-monitor with privacy-s
@@ -2060,7 +2244,6 @@
 - `13219930072/agy-ssh-relay` Star 0 — 用于辅助agy客户端实现ssh
 - `1932606956/tern-swarm-board` Star 0 — Native Tern side-by-side Swarm Board observability plugin for Antigravity CLI (agy)
 - `6zev/agy-web` Star 0 — 无简介
-- `abid-hasan/feature-scout` Star 0 — Study Android competitor apps on an emulator or a connected phone: one illustrated feature
 - `adahsu/turmo-token-screen` Star 0 — A pixel office on a 3.5" USB screen: watch Claude Code, Codex and Antigravity work, wait, 
 - `adrienlamoureux/antigravity-skills` Star 0 — Antigravity plugins and skills (craft-kit engineering shop)
 - `agateuu1234-bit/antigravity-review-routing` Star 0 — Global Antigravity governance rules and OMP-backed independent adversarial review routing 
@@ -2092,25 +2275,20 @@
 - `cookie1122357/makefun-monday-alarm-agy-20261228` Star 0 — make.fun entry: Monday Ate My Alarm: Your Funniest One-Line Excuse
 - `cookie1122357/makefun-song-on-repeat-agy-20261228` Star 0 — make.fun entry: The Song on Repeat in Your Headphones the Longest
 - `cookie1122357/makefun-sorry-im-late-agy-20261228` Star 0 — make.fun entry: Sorry I'm Late: the one-line excuse contest
-- `craftburger/1c-bsl-viewer` Star 0 — Плагин (MCP App) для Google Antigravity: просмотр модулей 1С (.bsl/.os) с подсветкой Конфи
 - `csbongga/agy-cartoon-studio` Star 0 — AGY 2D Cartoon Studio & Shorts Theater — AI Offices (Office 5 + Office 1)
 - `dennyducnguyen/penai` Star 0 — PenAI — nền tảng AI Agent cho doanh nghiệp: chat đa kênh (Telegram, Zalo, Teams...), ChatG
-- `dustingo/faro` Star 0 — Local-first crew of scheduled Bots & AI CLIs — watch services with zero-cost scripts, wake
 - `edwin-lcc/neon-astra-review` Star 0 — Antigravity 双 AI 协作 Skill · Neon 主导开发，Codex Astra 独立审查方案和代码，支持同阶段会话复用与测试门禁。
 - `eemeemmeex/agy-kit` Star 0 — Extend, monitor, patch, and route Antigravity from one CLI — Control Center plugin, safe a
 - `egoisticdesire/antigravity-plugin-codex` Star 0 — Independent Antigravity code reviews for Codex via a local MCP server and the Antigravity 
 - `eichub/codemode-repl-mcp` Star 0 — Persistent JavaScript REPL MCP server bringing Claude Code / Codex-style Code Mode to Anti
 - `elemusiclabs/elemusic-studio-mcp` Star 0 — Official eleMusic Create MCP connector for Claude, ChatGPT, Codex, Gemini, Copilot, VS Cod
-- `faserf/ha-agy-headless` Star 0 — Home Assistant integration for Antigravity Headless add-on and remote instances.
 - `fixpointofbeing/agy-ahp` Star 0 — Google Antigravity (agy) & ACP-to-AHP bridge / adapter (adaptor) for VS Code Agents Window
 - `fracital/cantseegravity` Star 0 — CantSeeGravity: C11 Antigravity IDE port
 - `fuchangyu/antigravity-byok` Star 0 — Local BYOK desktop gateway for Antigravity IDE, App, and CLI (Rust + Tauri v2)
-- `ghazwanalemara/sovereign-agent-skills` Star 0 — Open-source B2B AI agent skills (SKILL.md) & Remote MCP suite for Claude Code, Cursor, Win
 - `glgdly/agy_tray` Star 0 — Windows 11 system tray monitor for Antigravity (agy) quota usage with multi-theme flyout c
 - `gulidooo/weixin-agent-gateway` Star 0 — Multi-harness WeChat AI Agent Gateway on Cloudflare Workers (agy/codex/pi/orca/Grok · Reve
 - `guns160/feynall` Star 0 — Automated multi-loop Feynman diagram plugin for Antigravity, Codex, and Claude (FeynRules,
 - `haikechuan/routelab` Star 0 — RouteLab · 面向 Codex、Antigravity 与 DeepSeek 的本地多 Agent 调度插件。按任务难度、剩余额度和重置时间分工，支持 MCP。
-- `hardymifen/agy-link` Star 0 — AgyLink - Multi-device E2EE PWA controller for Antigravity (macOS / Windows / Docker)
 - `heavyless/agy-api-craft-plugin` Star 0 — OpenAPI 3.1 authoring and backwards-compatibility contract review plugin for Antigravity
 - `heavyless/agy-cyberpunk-red-theme` Star 0 — Obsidian black and neon crimson (#FF003C) cyberpunk design tokens and UI skill for Antigra
 - `heavyless/agy-docker-ops-plugin` Star 0 — Dockerfile hardening (multi-stage, non-root) and Compose debugging plugin for Antigravity
@@ -2131,10 +2309,8 @@
 - `josealcerreca/mcp-app-stl-viewer` Star 0 — An MCP Apps for Antigravity to visualize stl files. Works inline, in the side panel or ful
 - `khoadz2609/dsh-pet-agy` Star 0 — Vietnamese DSH Pet (desktop whale-maid companion) anchored inside Google Antigravity Deskt
 - `kimlon/engram` Star 0 — Zero-LLM local conversation memory archive, SQLite FTS5 BM25 recall engine, and native MCP
-- `langyw98-ui/agy-workflow-plugins` Star 0 — 无简介
 - `larimar006/agy-mcp-bridge` Star 0 — 将本机 Antigravity CLI (agy) 默认 Agent 封装为远程 MCP 服务（OAuth 2.1 + Tailscale Funnel + 零额度只读工具）
 - `lassehedeby/siemens-simatic-agentic-skills` Star 0 — AI agent rules, Clean Code guidelines, distilled knowledge base, and Antigravity skills fo
-- `leafney/agy-quota` Star 0 — 无简介
 - `leonsenft/agy-machine` Star 0 — End-to-end GitHub PR lifecycle automation for Antigravity.
 - `liangzhi879-a11y/agy-workbuddy-swarm` Star 0 — 无简介
 - `lin830326/architect-skill` Star 0 — Empirically benchmarked practitioner-persona engineering skill (/architect) for AI coding 
@@ -2155,7 +2331,6 @@
 - `owen31302/agy-quota-tray` Star 0 — Lightweight COSMIC/Linux system tray indicator for Antigravity (agy) weekly model quotas
 - `pengzuhao/agy-cron` Star 0 — Local-first Antigravity (AGY) scheduled automation & job console — dual-mode Live LS + Dis
 - `pengzuhao/agy-memloom` Star 0 — Local-first Markdown knowledge base and AI Agent memory engine with SQLite FTS5 + vector h
-- `pengzuhao/agy-pet` Star 0 — 无简介
 - `phucvin/agy-notes-01` Star 0 — Notes and artifacts from conversations with Antigravity
 - `r3dlex/persist-mode` Star 0 — Agent Skill for long-running, gated coding work with budgets, autonomy modes and independe
 - `rajv28/wayaroo-gemini-extension` Star 0 — Wayaroo public plugin & extension for Google Antigravity and Gemini CLI — 20 live read-onl
@@ -2174,10 +2349,8 @@
 - `shamimwhois/seo-autopilot-studio` Star 0 — Universal cross-IDE SEO Control Plane, Google Brand SERP Logo/Tagline Studio, ChatGPT/GEO 
 - `shanshan-3/shipkit` Star 0 — A 4-stage AI coding workflow kit (Plan, Design, Build, Verify) with skills, commands, and 
 - `sheepjumping/agy-codex-studio` Star 0 — Antigravity as Brain, Codex CLI as Executor — 6-stage animated visual workbench, stage-lin
-- `shuymn/agy-plugin-cc` Star 0 — Run Antigravity CLI turns from Claude Code with a role-free executable.
 - `siskonemilia/agy-model-cost` Star 0 — Model cost tracking plugin and MCP App for Antigravity
 - `sizhongyuan/agy-codex-commander` Star 0 — 无简介
-- `sobamemil/agy-gateway` Star 0 — Local multi-account gateway and ACP multiplexer for the official agy CLI
 - `sruhvx-jpg/agy-config` Star 0 — Antigravity CLI global configuration, hooks, rules, and symlinked skills
 - `stepney141/agent-delegation` Star 0 — Agent skill for delegating research, review, implementation, and proofreading across codin
 - `stifler7/t0` Star 0 — t0 = Terminal Zero, Harness Zero, Electron Zero. All-Rust control plane for WezTerm, Kitty
@@ -2187,7 +2360,6 @@
 - `tbvjvsladla/agy-dashboard` Star 0 — 无简介
 - `tinkcarlos/prompt-optimizer` Star 0 — High-fidelity, minimal AI prompt optimizer skill with context-aware routing and Antigravit
 - `trukey/antigravity-cockpit` Star 0 — Lightweight native macOS menu bar monitor for Antigravity, MiniMax, Codex, Grok Build quot
-- `tytso/agy-token-usage` Star 0 — 无简介
 - `universal-market/tilori-agy` Star 0 — Tilori for Antigravity: tools, skills and live notifications.
 - `urand0mlab/wonhere-plugin` Star 0 — Free, zero-auth UK personal finance MCP plugin (2026/27 tax, FIRE, redundancy, mortgage, l
 - `vaaandark/recall` Star 0 — Unified zero-local-model AI search & jump across Cursor, Codex, Antigravity (IDE & CLI), O
@@ -2195,7 +2367,6 @@
 - `vecchete/agy-switch` Star 0 — Keep several Antigravity CLI (agy) accounts and keys on one Linux machine, and switch the 
 - `vedkumar07/prompt-and-play-ai-editor` Star 0 — Local-first ₹0 AI Video Editing Studio, Antigravity Skills & YouTube Analytics Growth Loop
 - `vietdq99tb/v-pdf-bookmark` Star 0 — Agent Skill for automated structure detection and non-destructive hierarchical PDF bookmar
-- `vinhbc365/agy-skills` Star 0 — Personal Antigravity / AI Agent skills (Index-temp1.html Apple Liquid Glass UI & more)
 - `webrobot-ltd/webrobot-antigravity-plugin` Star 0 — WebRobot AI Lab plugin for Google Antigravity: data pipelines, datasets, SQL, agents and a
 - `weiba180/antigravity-context-handoff` Star 0 — Antigravity Desktop 热缓存自动 Handoff 插件（MCP App 内联卡片 + 4m30s 热缓存总结 + 新开会话标题透传）与跨端 Context Gua
 - `wth1998/academic-paper-diagrammer` Star 0 — 面向 CS/ML/DL 论文的顶刊级绘图 Skill：设计先行、零方框开放画布，Nano Banana 3 + Python，交付单张 600 DPI 无损英文 PNG
@@ -2205,7 +2376,6 @@
 - `yesh-dev/applyforge-cli` Star 0 — CLI-first job search, LaTeX resume/cover-letter tailoring, and MCP copilot for AGY
 - `yonggunyoung/vaultfile-mcp` Star 0 — Zero-upload local privacy & file utility MCP Server for Claude Code, Cursor & Antigravity 
 - `yuec/github-task-dispatch` Star 0 — Role-aware GitHub Task Dispatcher & Factory v3 Orchestration Plugin for Antigravity
-- `yuzuriha03/agy-live-compact` Star 0 — Community port of DSH Live Compact for Google Antigravity CLI, App and IDE. Ingress archiv
 - `z0skisk/token-usage-widget` Star 0 — Windows tray widget and CLI showing remaining Codex, agy and Claude quota
 - `zeyadelshreef99/local-memory-bridge` Star 0 — Encrypted local project memory shared by Codex, Claude Code and Google Antigravity via MCP
 - `zhangs-11/agy-clipboard` Star 0 — Google Antigravity (AGY) copy/cut/paste & screenshot paste fix for macOS (Cmd+C/X/V, Ctrl+
@@ -2226,9 +2396,7 @@
 - `buaazp/agi-utils` Star 0 — Personal utility & automation toolkit for the AI Agent era (agy-update, dsh-update, and mo
 - `cachey4467/openchamber-antigravity-acp` Star 0 — First-class Google Antigravity (agy acp) provider plugin for OpenChamber and OpenCode v2: 
 - `cakk0708/iterm-ai-status` Star 0 — 适用于 Antigravity CLI + 普通 tmux + iTerm2，将 Agent 工作中、已完成、异常等状态同步到 iTerm2 标签页，无需在新电脑上手动编写 AGY
-- `caoyiwei850/agy-ssh-ops` Star 0 — 无简介
 - `casterkay/coding-sessions-review` Star 0 — Agent skill and script: export Claude Code, Codex, Antigravity and OpenCode sessions to JS
-- `chuans13/agy-wallpaper-engine` Star 0 — 无简介
 - `clamperouge/agy-sidebar-plus` Star 0 — Independent native sidebar enhancement plugin for Google Antigravity 2.0: top recent timel
 - `cnj-devs/marshai` Star 0 — Command swappable CLI coding agents (Codex, Claude Code, Antigravity) through one MCP serv
 - `connorailaurent/habit-evolver` Star 0 — Universal local experience-learning & work-habit self-evolution Agent Skill for Documents,
@@ -2331,7 +2499,6 @@
 - `qfzc/pulsebar` Star 0 — Native menu bar and system tray monitor for macOS, Windows and Linux. Track CPU, GPU, memo
 - `qxy653348/agent-blackboard-mcp` Star 0 — Lightweight human-first floating Desktop Pet blackboard (project master board + per-conver
 - `raftfeed/brain-skill` Star 0 — Self-evolving personal knowledge brain and session-loot skill for AI coding agents (SQLite
-- `rager306/agy-dream` Star 0 — Zero-dependency sleep-time memory consolidation plugin for Google Antigravity (Ubuntu CLI,
 - `raven49963/agent-relay` Star 0 — Agent Relay for Google Antigravity • Quota-aware AI coding agent orchestration with Codex 
 - `razban96/agy-profiles` Star 0 — Isolated multi-account profiles for Google Antigravity CLI (agy) on Windows, with shared s
 - `rb1whitney/agy-swarm-bridge` Star 0 — Give one problem to Antigravity, Claude Code and pi together: they agree on a plan, you ap
@@ -2366,7 +2533,6 @@
 - `vrvirtuosos/agy-fast-mem` Star 0 — Unified single-binary Rust MCP, hooks, and CLI engine for Google Antigravity: in-process r
 - `vrvirtuosos/agy-mem` Star 0 — Fast single-binary Rust local Markdown AI memory engine for Google Antigravity (~1.1 MB, z
 - `weondhq/skills` Star 0 — Official Agent Skills for deploying and managing apps on Weond from Claude Code, Cursor, A
-- `wesleysmits/fleet-core` Star 0 — Share AI agent skills and instructions across Claude Code, Codex and Antigravity on all yo
 - `wingkit123/agy-cache-guard` Star 0 — Zero-intrusion lifecycle hook plugin for Google Antigravity that monitors Prompt Cache TTL
 - `winnyzzzz/my-agent-skills` Star 0 — Backup of OpenCode, Gemini/Antigravity, and Codex AI agent skills
 - `wushengfang013-ux/agy-powertools-mods-token-stats` Star 0 — Read-only companion mod for Agy Powertools: inline composer button & side pane showing unc
@@ -2377,7 +2543,6 @@
 - `zakk0610/chinese-naming-research` Star 0 — 中華文化取名研究（3,000 年 2,000 位歷史人物資料集）、純 Python 曆法八字聲學引擎與 Antigravity Skill
 - `zfginucas/academic-writing-figure-skills` Star 0 — Cross-harness Agent Skills (AGY / Claude Code / Codex) for top-tier academic paper writing
 - `zhaopengbo-0702/antigravity-notify` Star 0 — Cross-platform (macOS/Windows/Linux) notification sounds and desktop banner previews for G
-- `zhyx01/agy-gauge` Star 0 — Lightweight Antigravity Desktop plugin for real-time 5H/7D quota gauge, context ring alert
 - `zireaelk/agy-usage` Star 0 — Zero-dependency local token & weekly quota cycle usage inspector (CLI + Skill) for Google 
 - `zongyangl/agy-meter` Star 0 — 无简介
 - `zxzc114514/agy-stata-for-economists` Star 0 — Antigravity plugin for Windows Stata empirical economics: popup-free Job Object runner, re
@@ -2411,7 +2576,6 @@
 - `cishengfu/agy-pocket` Star 0 — 随身哈基米（AGY Pocket）：Google Antigravity 零依赖 U 盘 AES-256-GCM 离线自给随身转生、近期 L3 随行、借机零落盘云拉取与一键清痕还原
 - `comistrymo/tohno-codex` Star 0 — 远野家 · Codex CLI & Antigravity CLI (agy) 三行动态状态栏 | Animated terminal portraits, 5h and week
 - `contextoverflow-io/agy-deskrelay` Star 0 — Bidirectional AI mobile workbench for Antigravity: control desktop AI from Android & let A
-- `creator11github/agy-powertools-mods-agy-plus` Star 0 — Agy++: Independent companion mod for Antigravity 2.0 (dual typography, live official quota
 - `cunilab/cairn-memory` Star 0 — 🧠 Self-hosted shared memory for coding agents: Claude Code, Codex, OpenCode, Grok, Antigr
 - `dougiewougie/shared-mcp-memory` Star 0 — Shared cross-agent long-term memory for Claude Code and Antigravity CLI on Fedora, using m
 - `dravengarden/matrix` Star 0 — Self-hosted remote Agent IDE: run Codex, Claude Code, Antigravity, Grok, and DeepSeek agen
@@ -2423,15 +2587,12 @@
 - `fby6666/agy-lark` Star 0 — Antigravity CLI (agy) x Feishu/Lark two-way control bridge, automatic Stop-hook task repor
 - `ffainy/agy-git-tree` Star 0 — Read-only Git status file tree, inline preview, and diff viewer for the Antigravity auxili
 - `fiendglerejuvenate/iwbbjs` Star 0 — ⚡ The Zero-Friction AI Copilot for Binance: Bridge the gap between Freqtrade/CCXT power an
-- `flynnluo/agy-orbit` Star 0 — 无简介
 - `genki-chen/agy-context-monitor` Star 0 — 无简介
 - `guaimiao666/guaimiao-android-sdk-agy-plugin` Star 0 — 我的安卓SDK全局约束插件（Antigravity）
 - `hamcurry/agy-fleet-client` Star 0 — AGY 车队额度面板 · 成员客户端安装包（已签名）
 - `hanst-t/ai-memory` Star 0 — 在 macOS 上统一管理 Codex 和 Antigravity 的对话历史，通过 MCP 共享记忆，自动检索相关上下文。
 - `haryai-com/plugins` Star 0 — HaryAI plugin for Claude Code, Codex, Gemini CLI, Antigravity, Grok Build and Devin: picks
-- `hateyoulittle/agy-bot` Star 0 — Multi-bot, multi-IM (Feishu Card 2.0 + Weixin) self-evolving AI gateway on official Antigr
 - `heartacker/dsh-acp-agy-agents-hub` Star 0 — Unified ACP & Antigravity (agy) agent bridge for DeepSeek Harness (DSH)
-- `hendrikreh/skillscanner` Star 0 — Local security scanner for AI agent skills and plugins. See what installed items or a git 
 - `herrscherd/herrscher-antigravity-backend` Star 0 — Herrscher backend for the Google Antigravity CLI (agy): implements contracts.Backend and r
 - `herz19/agy-mem-v2` Star 0 — Antigravity-native local forensic persistent memory, live Context Window guard & 6-tab Obs
 - `hijiwho/codock` Star 0 — Codock — Bo-dock Official Integrated SDK, Craft.js + TS Visual/Code Studio, MCP (Cloudflar
@@ -2459,7 +2620,6 @@
 - `maliquem/agy-gemini-orchestrator` Star 0 — Official MCP bridge for the Carbon (Gemini Web) <-> Antigravity (Neon/Hydrogen) automated 
 - `matthew9799/agy-local-web` Star 0 — Antigravity Local Web - Self-hosted agentic web console for local and cloud LLMs
 - `moeraafatz/adhd-kit` Star 0 — ADHD-kit — the coping system for forgetful AI agents. Zero-dependency Python harness with 
-- `muchunvfx121/agy-family-quota` Star 0 — 在反重力软件中添加家庭组的个人额度使用百分比统计
 - `muzijin701/agent-plugin-marketplace` Star 0 — Agent 插件市场 / Agent plugin marketplace
 - `napoleoncqf/quotafloat` Star 0 — Windows 桌面额度悬浮窗，查看 MiniMax、Antigravity、Kimi、Codex、Cursor 和 Claude 的剩余额度与重置时间。
 - `neerajmadhav/sturdify` Star 0 — Turn AI-built prototypes into reliable products. 37 skills, 11 subagents, project memory, 
@@ -2472,15 +2632,12 @@
 - `owokaiowo/agy-we-wallpaper-bridge` Star 0 — Local-only Wallpaper Engine MCP bridge and in-app theme panel for Antigravity (Windows)
 - `porisrora/antigravity-hagemi-theme` Star 0 — HaGemi (哈Gemi) theme plugin for Antigravity — Midnight Print (Dark/Light) & Midnight Train
 - `prgrmrwy/agy-with-proxy` Star 0 — Bootstrap + managed wrapper that keeps Antigravity CLI (agy) behind one proxy configuratio
-- `qapdex-maker/agy-webui` Star 0 — Expo (React Native Web) + Node.js 24 bridge WebUI for Antigravity CLI (agy) on Termux
 - `qq1462112979-prog/agy-turnout` Star 0 — Switch heavy agent work off the main line. Backend-agnostic external CLI delegation with z
 - `quaaaaa/agent-monitor` Star 0 — Mac app and desktop widget showing remaining quota and token usage for Claude Code, Codex 
 - `qxwang1023/antigravity-van-gogh` Star 0 — Native Google Antigravity wallpaper & theme gallery covering all 885 public-domain oil pai
-- `rager306/agy-agent-mail` Star 0 — Zero-dependency cross-platform Antigravity (agy) plugin for mcp_agent_mail_rust: SessionSt
 - `ramayac/homepage-agy-usage` Star 0 — Zero-dependency Go HTTP server exposing agy usage quota for Homepage customapi widgets
 - `raxixi/agy-router` Star 0 — OpenAI & Anthropic compatible multi-account API gateway for Google Antigravity CLI (agy) w
 - `raywang5800/agy-bridge` Star 0 — Start and continue text sessions in registered Antigravity desktop projects on macOS from 
-- `rengotaku/agy-run` Star 0 — agy (Antigravity CLI) を安全に呼ぶ Go ラッパー CLI
 - `returnet/usagebar` Star 0 — macOS menu bar app (AppleScript) showing remaining Claude, Codex and Agy usage quota
 - `rezarashidi/antigravity-muse-mcp-bridge` Star 0 — Two-way Streamable HTTP MCP bridge in Go connecting Google Antigravity and Muse AI — async
 - `richuff/agy-browser` Star 0 — Popup-free Chrome MV3 extension + Native Messaging bridge + zero-dep MCP server & Skill fo
@@ -2514,7 +2671,6 @@
 - `whooof/usage-widget` Star 0 — Native macOS menu bar app for Claude Code, Codex, Antigravity and Grok. Track quotas, rese
 - `wolfrahh-wolf/relaycrew` Star 0 — RelayCrew coordinates 7 specialists with 13 skills and 43 references. Ships production cod
 - `wqfc09/agy-powertools-mods-agent-direct` Star 0 — 无简介
-- `wty-yy/kata-feishu-agent` Star 0 — Headless Feishu (Lark) WebSocket bridge and scoped MCP server for orchestrating local Anti
 - `wu079/whalebridge` Star 0 — WhaleBridge - local-first multi-agent workbench and DSH plugin for DeepSeek Harness, Codex
 - `wyrtensi/agy-theme-studio` Star 0 — Visual theme studio, HiDPI forward-looping WebGL2 shader wallpapers, session-scoped status
 - `xfx262866551/dsh-mcp` Star 0 — Windows MCP bridge and Antigravity plugin for autonomous DeepSeek Harness delegation (MIT)
@@ -2540,7 +2696,6 @@
 - `asd802/agy-enhancements` Star 0 — Google Antigravity enhancements for Windows & Linux: sidebar color-tags, native MCP App co
 - `aspirinmrmi/agy-cat-pet` Star 0 — Open-source macOS floating 3D+SDF desktop pet for Antigravity, Claude Code, and Codex CLI
 - `azwosile/agy-tarven` Star 0 — 无简介
-- `ba1z3r-studio/agyquotamonitor` Star 0 — Windows 10/11 system-tray quota monitor and docked taskbar pill for Antigravity 5-hour and
 - `bywarmx/agy-remote-setup` Star 0 — Script to transfer Antigravity CLI and authenticate it on remote headless servers without 
 - `cookie1122357/makefun-byte-golf-reverse-agy-20261225` Star 0 — make.fun entry: Byte Golf: reverse every line in Node 22
 - `cosmic-clank/skills` Star 0 — My collection of skills for AI coding agents (Claude Code, Codex, Antigravity and others)
@@ -2561,7 +2716,6 @@
 - `fazerdino1/google-flow-antigravity-mcp` Star 0 — MCP server & side-pane Studio UI for Google Flow (Nano Banana 3/2.1/2 Lite) in Antigravity
 - `fengzhou0w0/antigravity-gemini-bridge` Star 0 — 面向 Antigravity 的本地 MCP 插件，内置网页端Gemini子代理驱动，用于协同处理任务。
 - `franklinbyte/agy-family` Star 0 — 无简介
-- `galacticor/agy-arsenal` Star 0 — 无简介
 - `gin0606/agent-quota` Star 0 — Menu bar app that shows remaining quota for coding agents (agy, Claude Code, Codex)
 - `gkyyy830/apple_ui-design` Star 0 — Apple HIG (2025-2026) v2.0 Agent Skill & Antigravity Plugin: Liquid Glass, Bento Grid, vis
 - `goulvant/ranx-ag-skills` Star 0 — Template de plugin Antigravity pour synchroniser ses skills personnels via GitHub (Windows
@@ -2596,7 +2750,6 @@
 - `mycyg/knight-gemini` Star 0 — 骑士 Gemini (Knight Gemini) — AGY 统筹、Claude 隔离并行开发、Codex 务实审片补细节的多 CLI 协作 Skill
 - `n-inc/inki-plugin` Star 0 — Inki MCP server & plugin for Claude Code, Codex, and Antigravity: write, check, and edit l
 - `name115515/visual-geoloc-plugin` Star 0 — Standalone visual geo-localization plugin for DeepSeek Harness (DSH) and Antigravity, with
-- `nasirnaseer3737/muse-top-skills` Star 0 — Design skills for AI agents (Agent Skills standard) — one skill at a time, built from stud
 - `nguyenducanhst2022-png/agy-prism-theme` Star 0 — Cross-platform adaptive theme engine, Studio 2.0, local video/GIF wallpaper server & Compa
 - `ona2o2o/agy-session-manager` Star 0 — Pi-Web style session sidebar for Antigravity Desktop (virtual folders, pins, archive, date
 - `onemorething3d/app-analysis-skill` Star 0 — APK·네이티브 바이너리·데스크톱 앱을 분석하는 에이전트 스킬 (Claude Code, Codex, Antigravity · macOS · 한국어)
@@ -2607,8 +2760,6 @@
 - `piflyfly/agy-coldstart-intro` Star 0 — Zero-ASAR native CDP 2K 60fps six-act interactive cold-start cinematic intro plugin for Go
 - `qingtan-labs/agenttick` Star 0 — AgentTick for macOS · Downloads, release notes and support for Codex, Claude and Antigravi
 - `qq836629074/agy-tavern-workshop` Star 0 — Official Creative Workshop registry for AGY-Tavern (pure-data .agypack.zip scenarios, char
-- `rager306/agy-ce-packs` Star 0 — Reusable Compound Engineering Compound Packs for agent harness discipline, Rust workspaces
-- `rager306/agy-universal-skills` Star 0 — Curated stack-agnostic skills bundle for Google Antigravity (clean-code, ddia-systems, adh
 - `raxixi/agy-dive` Star 0 — Kontrol HP Android untuk AGY Web tanpa Muse, ESP32, root, atau ADB (AccessibilityService +
 - `reactflowbrasil-star/antigravity_ide_android` Star 0 — Antigravity IDE no Android (ARM64/proot) com UI mobile
 - `romantrukhtanov/engineering-kit` Star 0 — Rules, skills and rule profiles for coding agents in Claude Code, Codex CLI, Antigravity C
@@ -2732,7 +2883,6 @@
 - `smj199265/agy-netbridge` Star 0 — NetBridge for Antigravity — Real-time network & proxy telemetry, zero-TUN macOS proxy laun
 - `souvik-das-tech/agy-hub` Star 0 — Native Windows desktop shell for the Antigravity (agy) hub: floating Picture-in-Picture pr
 - `superboy234/antigravity-pet` Star 0 — Windows desktop pet & companion plugin suite for Google Antigravity (Electron, TypeScript,
-- `supermsc/herdr-workspace-plus` Star 0 — Workspace enhancements for Herdr: file and Git context menus, Claude/Codex/agy sessions, a
 - `surajthemaker/js-course-modernizer-agent-for-antigravity-vscode` Star 0 — JS Course Modernizer Agent for Antigravity and VS Code — zero-dependency JavaScript review
 - `surajthemaker/llm-system-architect-agent-for-antigravity-vscode` Star 0 — LLM System Architect Agent for Antigravity and VS Code — 10-box production LLM harness (Wo
 - `syxb2/rex-agy-open-message` Star 0 — In the Rex terminal, with one click, quickly open the latest (or nth-from-last) assistant 
@@ -2817,7 +2967,6 @@
 - `liangsiweiethan-wq/agy-context` Star 0 — Zero-dependency local read-only SQLite FTS5 incremental full-text search MCP plugin for An
 - `liansishen/agy-stats` Star 0 — Antigravity CLI local usage monitor, multi-device aggregation server & embedded Web dashbo
 - `longshines/ag-update` Star 0 — 专为 Linux（Ubuntu 24.04）设计的轻量级本地管理脚本，用于解决 Google Antigravity App 与 Antigravity IDE 官方仅提供 `ta
-- `luistheabysswalker/agy-computer-use` Star 0 — Codex-style 60fps Floating PiP, Virtual Displays, X-Ray AX Picker & Lean Desktop MCP plugi
 - `mistriver-lab/agy-core` Star 0 — Zero-dependency Python runtime guardrails, 5-stage fail-open lifecycle hooks, AST anti-hyp
 - `mokeryes/herdr-workflow` Star 0 — Herdr Workflow v2.2: quota-aware multi-agent Git Worktree orchestration for Antigravity CL
 - `mrkoi-is/se-craft` Star 0 — Agent Skills for Claude Code, Codex, Cursor, ChatGPT & Antigravity — read-only code & PR r
@@ -2868,7 +3017,6 @@
 - `xytronix/omp-antigravity` Star 0 — EXPERIMENTAL omp extension: Google Antigravity OAuth provider. Likely to get the Google ac
 - `yichen6179/agy-swarm-forge` Star 0 — Language-agnostic multi-agent engineering methodology plugin for Google Antigravity with l
 - `yinuowuthu/agy-quick-switch` Star 0 — Offline DPAPI-encrypted local account switcher plugin for Google Antigravity (Windows)
-- `yorujiqaq/agy-abbr-hover` Star 0 — Antigravity plugin: reusable 35ms bilingual hover cards for prose abbreviations, optional 
 - `yuhangjia123/duet-mcp` Star 0 — Decoupled Duet Skill and MCP worker orchestration for Codex and Antigravity
 - `yusibov2026-hue/freefall-android` Star 0 — Аналог Skydive / Freefall для Android с подключением Google Antigravity по Wi-Fi MCP
 - `zamallrock/antigravity-android-zr-plugins` Star 0 — Built-for-Android ZR Plugin Marketplace catalog (8 native ARM64 plugins) for Antigravity Z
@@ -2885,7 +3033,6 @@
 - `assassinillya/ai-delegate` Star 0 — Claude Code skill：让 Claude 当监督者，把计划分步委派给 Codex / Antigravity / DeepSeek Harness / ZCode 实施
 - `bigheadfjuee/agy-slack` Star 0 — Using slack thread connects to antigravity cli
 - `caixy-plus/agent-sync` Star 0 — Single-source-of-truth CLI and guardrail engine for syncing global instructions, rules, sk
-- `candysunplus/agy-omp` Star 0 — OMP-style Tern Surface Protocol UI and transparent ACP stdio proxy for Google Antigravity 
 - `candysunplus/lcu-wsl` Star 0 — Control the Windows desktop from Oh My Pi, Antigravity CLI and other MCP clients in WSL wi
 - `cedarloom/skills` Star 0 — Portable agent skills for Claude Code, Codex, Antigravity, Copilot CLI and OpenCode: resea
 - `ceil-studio/agy-openspace-hq` Star 0 — 无简介
@@ -2910,7 +3057,6 @@
 - `eserlxl/ponytail-agy-band` Star 0 — Sync Antigravity (agy) sessions, tokens, agent time, test status, and API costs into Ponyt
 - `famiglio/rede` Star 0 — Counsel for humans and agents: Famiglio standards, and the skills that apply them, package
 - `flycloudw/agy-model-radar` Star 0 — Model Radar for Antigravity: real-time local model route/A-B gray-test watcher + one-click
-- `gifts1912/markdown-mindmap-inkmap` Star 0 — Markdown mindmap & Mermaid flowchart plugin for DeepSeek Harness, VS Code, Cursor & Claude
 - `gilbaksa-studio/tvcf-motion-skill` Star 0 — Zero-Overflow, broadcast-grade motion graphics skill for Claude Code, Codex, Grok & Antigr
 - `guidov/agy-termux-voice-fix` Star 0 — Fixes /voice microphone input and speaker playback for Antigravity CLI (agy) in Termux
 - `guidov/android-terminal-agy-voice` Star 0 — Guide and setup script for Antigravity CLI (/voice) on Android Linux Terminal (virtio-snd)
@@ -3032,7 +3178,6 @@
 - `huhu994/agy-usage` Star 0 — Local historical token usage MCP App plugin and CLI for Google Antigravity
 - `huipengcheng/magpie-antigravity-cli-quota` Star 0 — Read-only Google Antigravity quota card for Magpie via official agy CLI, with activity-gat
 - `iice257/convo-auto-title` Star 0 — Harness-agnostic conversation auto-title hook for Antigravity, Claude Code, and Codex with
-- `infsein/agy-translator` Star 0 — Native-style streaming translator plugin for Antigravity APP | AGY快捷翻译插件，直连内置模型翻译
 - `inkeep/openknowledge-plugins` Star 0 — OpenKnowledge plugins for Google Antigravity and Cursor
 - `jacklee921/ai-quota-widget` Star 0 — Lightweight Windows WPF floating pill widget for real-time Google Antigravity quota monito
 - `jclee941/agentworkflow` Star 0 — Lightweight Rust autonomous workflow control loop and zero-skill swarm guard for Antigravi
@@ -3294,8 +3439,6 @@
 - `qiudai0627/homebrew-tap` Star 0 — Official Homebrew Tap for agy-usage — Google Antigravity local quota & token usage monitor
 - `quasarforge-boy/mcp-doctor` Star 0 — Scan, probe, and migrate MCP configs across AI coding agents.
 - `raflyf/agx-agent` Star 0 — Autonomous Gemini Web Agent + local MCP & workspace bridge (snapgentV4, context7, scraplin
-- `rager306/agy-guardrails` Star 0 — Zero-dependency PreToolUse safety net and offline secret scanner for Google Antigravity (C
-- `rager306/agy-workflow-hygiene` Star 0 — Token-efficiency & 1x quota-guard rules (R1-R8), cross-platform post-compaction ledger, He
 - `raibowsky/agy-tg-gateway` Star 0 — Telegram gateway for the Google Antigravity CLI (agy acp) with a permission approval gate
 - `richuff/agy-ssh-desktop` Star 0 — Standalone Electron port of agy-ssh — persistent shell sessions, SFTP explorer, encrypted 
 - `richuff/codebase-city` Star 0 — Interactive 3D Codebase City MCP App plugin for Google Antigravity
@@ -3333,7 +3476,6 @@
 - `anilpixel/agy-linear-bridge` Star 0 — 24/7 Cloudflare Workers + D1 bridge connecting Linear Agent Sessions (@mention / assign) t
 - `aoike123/agy-hub` Star 0 — Zero-dependency TypeScript subagent orchestration hub for Antigravity (Codex CLI + Minimal
 - `athsou/agy-cpt-use-mcp.sou` Star 0 — Windows Native Desktop, Canvas & Logged-In Chrome MCP Server (32 tools: UIA CacheRequest, 
-- `baobao2333/agy-forge` Star 0 — Multi-agent coding orchestration with kernel flock slot scheduling, deterministic L0 holdo
 - `believerxz12/antigravity-quota-menubar` Star 0 — Native macOS menu bar monitor for Google Antigravity real-time model quotas — auto-shows a
 - `biomango/esp32-now-playing` Star 0 — ESP32-S3 AMOLED 1.75 now-playing display: album art, song title and Antigravity AI quota o
 - `blupizarra/antigravity-cli-statusline` Star 0 — Cross-platform, real-time status line renderer for Google Antigravity CLI (agy) on Windows
@@ -3357,7 +3499,6 @@
 - `ezenitac-aiservice/agy-nim-worker` Star 0 — 无简介
 - `gengu312/magpie-agy-usage` Star 0 — Lightweight read-only Magpie sidebar plugin for Antigravity & Codex quota visibility · 轻量只
 - `glovenone/skill-studio-free` Star 0 — Editorial-grade, zero-API-cost AI Agent Skills (SKILL.md) for Claude Code, Cursor, Codex &
-- `goedward/agent-skills` Star 0 — Cross-platform personal agent skills for Antigravity, Codex, and Claude Code (macOS & Wind
 - `hansen-mercaso/antigravity-agent-workflow` Star 0 — Dual-mode multi-model coding governance workflow for Antigravity — Frontier Plans, Spec En
 - `hjd-hitsz/antigravity_cn_translator` Star 0 — Offline Chinese translator plugin for Antigravity conversation titles and live chain-of-th
 - `itgo-lyq/open-folio` Star 0 — Spec-driven AI engineering workflow, agent skills suite, and Git-backed knowledge workbenc
@@ -3654,7 +3795,6 @@
 - `elchamoluso/agy-plugin-cc` Star 0 — Use Google's Antigravity CLI (agy/Gemini) from Claude Code — slash commands + skill, codex
 - `exurlee/agy-codex-delegate` Star 0 — 无简介
 - `faelplg/quota-pill` Star 0 — A floating macOS app that tracks usage limits for GitHub Copilot, Codex, Claude Code, Anti
-- `flycloudw/agy-powertools-mods-memo` Star 0 — Companion mod for Agy Powertools: collapsible, auto-growing global checklist and scratchpa
 - `galaxias1105/gpt-longniang-meme` Star 0 — GPT龙娘表情包：agy-meme 64 张表情的同人二创版（512×512 透明 PNG · 暗号图包）
 - `gmilen-sketch/antigravity-customizations` Star 0 — Standalone Antigravity Customizations Suite v1.0.0 — 14-Pillar Autonomy Engine, Bitemporal
 - `graynit/agy-shield` Star 0 — 无简介
@@ -3936,7 +4076,6 @@
 - `dahoai/anaella` Star 0 — Anaella for Claude Code, Codex, Antigravity, OpenCode and other agents: the hosted MCP ser
 - `davidoury/colab-agy-test` Star 0 — Testing Colab-Antigravity
 - `dawn0608/agent-plugins` Star 0 — Claude Code、Antigravity 和 DeepSeek Harness 独立插件与跨平台安装器
-- `ddowl51/agy-sessions` Star 0 — Interactive terminal session selector and manager for agy CLI (Rust + ratatui)
 - `drtwisted/agy-statusline` Star 0 — 🚀 Beautiful highly customizable statusline for Antigravity CLI with powerline support, th
 - `dutchprocrastinator/agy-usage-tracker` Star 0 — A lightweight utility that runs agy usage --json and appends timestamped snapshots to data
 - `elmissouri16/pixelpair-mcp` Star 0 — One local MCP server for Codex GPT Image and AGY Nano Banana. Generate with either provide
@@ -4044,7 +4183,6 @@
 - `dionis-d/bb-plugin-antigravity` Star 0 — Plan and code in BB with Google Antigravity CLI, with model selection, tool approvals, and
 - `dombarker99/agy-switch` Star 0 — CLIProxyAPI plugin: agy's own requests passed to Google with only the credentials swapped,
 - `dongyu-will/agy-kit` Star 0 — Zero-dependency Antigravity plugin unifying workspace UI enhancements, Skill Copilot, and 
-- `easelian/remote-device-plugin-antigravity` Star 0 — Remote Device Hub plugin for Google Antigravity
 - `eddy961206/agent-kit` Star 0 — Cross-platform AI coding agent rules, custom skills, and one-command sync/recovery kit (Cl
 - `epoko77-ai/spec-hint` Star 0 — Ultra-lightweight global rule + Agent Skill that appends a 1-line model & effort recommend
 - `erayendes/madenci` Star 0 — Minimal-code skill for coding agents: dig where the ore is. The smallest complete change —
@@ -4217,7 +4355,6 @@
 - `creed04369/agy-free-search` Star 0 — Free multi-engine web search (44 engines), smart fallback, research, and interactive Engin
 - `cristalixq/vpn-agy-helper` Star 0 — v2RayTun country analyzer & Antigravity IDE/Gemini Tasks health checker and safe cache fix
 - `czaky/gemini-mcp` Star 0 — Offload research and image generation from Antigravity (agy) to Gemini API or web chat via
-- `developingchet/claude-agy` Star 0 — Fail-closed Claude Code plugin for delegation to Google's Antigravity CLI (agy) and dry-ru
 - `dqtx760/dqtx-agy-codex` Star 0 — 让 Antigravity 通过非交互 stdin 管道稳定调用本机 OpenAI Codex CLI 的跨平台 Skill
 - `faelayis/t3code-jcode-acp` Star 0 — Native Rust ACP proxy, unified multi-provider catalog, MCP bridge, and Antigravity profile
 - `fallenhh/aa-slides` Star 0 — Philosophy-first 16:9 slide deck MCP App plugin for Antigravity — audience calibration, in
@@ -4341,7 +4478,6 @@
 - `osaka-research/agy-screen-pilot` Star 0 — Autonomous Android UI agent using Accessibility Service, floating voice overlay, and a loc
 - `padhialuo0426/agy-codex-mcp` Star 0 — 无简介
 - `pahsin/antigravity-sidepane-filepreview` Star 0 — Preview local HTML and PowerPoint (.pptx/.ppt) files directly in the Antigravity side pane
-- `passeway/agy-telegram-bot` Star 0 — Telegram two-way control bot for official Google Antigravity CLI (agy)
 - `pavior0/opencode-provider-usage` Star 0 — Track Codex and Google Antigravity usage limits and reset times in OpenCode Rune Desktop a
 - `project-graphite/dotagents` Star 0 — One set of rules and skills for Claude Code, Codex and Antigravity on Windows, synced to a
 - `pyranpu/brightspace-study-sync` Star 0 — **For Initial Setup: Run with Orchestrator Gemini 4 Neon Low** Sync Canadian Brightspace c
@@ -4953,7 +5089,6 @@
 - `khotjen/agy-critical-work-v2` Star 0 — Private Antigravity engineering skill v2 with Topology 2.3.3 and evidence-driven workflows
 - `ki-re/orca-agy-accounts-usage` Star 0 — Orca plugin: multi-account Google Antigravity (agy) 5h/weekly quota meter in Orca's usage 
 - `kittors/agy-session-spotlight` Star 0 — Highlight running Antigravity sessions with native-matched UI styling and inspect token us
-- `kohaku-lab/kt-agy` Star 0 — Run Google Antigravity (agy) as a KohakuTerrarium creature through agy's supported interfa
 - `kyraneth/pi-agy-tether` Star 0 — Use your Google Antigravity subscription in Pi through the official agy CLI over ACP
 - `lainzare/agy-hive` Star 0 — Lightweight Antigravity plugin bridging agy-powertools external subagents onto the officia
 - `li-k-api/fit-n-meal-plugin` Star 0 — Fit&Meal 월간 CSV 분석 및 맞춤형 트레이닝·영양·피부 코칭 플러그인 (Antigravity 2.0 / Claude Code / Codex)
@@ -5140,7 +5275,6 @@
 - `rzrz-q/antigravity-pet` Star 0 — Codex-style frameless floating companion, multi-session monitor & pixel Swarm terrarium pl
 - `saisiddharth96/groww-intraday-dashboard` Star 0 — Groww NSE/BSE Intraday MIS Dashboard, 30-Session Paper Trader & Learner, and groww-trader 
 - `scenespine/ai-agent-skills` Star 0 — Production-grade AI Agent Skills for Claude Code, Cursor, Codex, Antigravity & WorkBuddy |
-- `scsagentclub/agy-proxy` Star 0 — Launch Antigravity CLI with a dedicated subscription proxy.
 - `shenruyang123456/agy-newchat-heatmap` Star 0 — Antigravity 2.0 standalone plugin: 26-week usage heatmap at the top of every new blank con
 - `shrikantdange/external-api-antigravity-plugin` Star 0 — Connect, prioritize, and auto-failover across OpenAI-compatible AI APIs inside Google Anti
 - `slidax/usage-monitor-agy` Star 0 — Plugin nativo de Antigravity basado en MCP Apps que ofrece un dashboard interactivo
@@ -5224,208 +5358,209 @@
 
 ## 弱相关
 
-- `stablyai/orca` Star 221612 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,
-- `ccch1mneyyy/dsh-go` Star 84041 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- `colbymchenry/codegraph` Star 81409 — Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemi
-- `asgeirtj/system_prompts_leaks` Star 75545 — Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of eve
-- `multica-ai/multica` Star 62194 — The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to
-- `router-for-me/cliproxyapi` Star 61472 — Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Ge
-- `lbjlaq/antigravity-manager` Star 35936 — Professional Antigravity Account Manager & Switcher. One-click seamless account switching 
-- `decolua/9router` Star 33743 — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity 
-- `google/artemis` Star 19897 — ARTEMIS turns natural-language instructions into reliable Android automation. It automates
-- `justlovemaki/aiclient2api` Star 9066 — Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude
-- `louis-cfm/coucou` Star 7777 — A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding a
-- `yuaotian/antigravity-proxy` Star 6992 — 🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on
-- `rmvdesi/obsidian-prism` Star 6399 — Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vi
-- `michael-denyer/pstack-claude` Star 5925 — Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code,
-- `peonping/peon-ping` Star 5142 — Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI a
-- `javis603/token-monitor` Star 5126 — Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sess
-- `spacering-net/codeg` Star 5099 — Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex,
-- `google-antigravity/antigravity-sdk-python` Star 4842 — A Python library for building AI agents that leverage the full power of Google Antigravity
-- `caviraoss/longmemory` Star 4660 — Local persistent memory store for LLM applications including claude desktop, github copilo
-- `bytepioneer-ai/codex-host` Star 4625 — Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent gr
-- `agenticresourceregistry/agenticresourceregistry` Star 4162 — Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works
-- `badrisnarayanan/antigravity-claude-proxy` Star 4150 — Proxy that exposes Antigravity provided claude / gemini models, so we can use them in Clau
+- `stablyai/orca` Star 224567 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,
+- `ccch1mneyyy/dsh-go` Star 85336 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- `colbymchenry/codegraph` Star 81471 — Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemi
+- `asgeirtj/system_prompts_leaks` Star 75643 — Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of eve
+- `multica-ai/multica` Star 62401 — The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to
+- `router-for-me/cliproxyapi` Star 61529 — Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Ge
+- `lbjlaq/antigravity-manager` Star 35957 — Professional Antigravity Account Manager & Switcher. One-click seamless account switching 
+- `decolua/9router` Star 33773 — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity 
+- `google/artemis` Star 19925 — ARTEMIS turns natural-language instructions into reliable Android automation. It automates
+- `justlovemaki/aiclient2api` Star 9065 — Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude
+- `louis-cfm/coucou` Star 7788 — A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding a
+- `yuaotian/antigravity-proxy` Star 6995 — 🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on
+- `rmvdesi/obsidian-prism` Star 6432 — Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vi
+- `michael-denyer/pstack-claude` Star 5953 — Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code,
+- `javis603/token-monitor` Star 5164 — Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sess
+- `peonping/peon-ping` Star 5143 — Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI a
+- `spacering-net/codeg` Star 5113 — Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex,
+- `google-antigravity/antigravity-sdk-python` Star 4859 — A Python library for building AI agents that leverage the full power of Google Antigravity
+- `bytepioneer-ai/codex-host` Star 4697 — Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent gr
+- `caviraoss/longmemory` Star 4663 — Local persistent memory store for LLM applications including claude desktop, github copilo
+- `agenticresourceregistry/agenticresourceregistry` Star 4163 — Share and discover coding agent resources across your team. Self-hosted, Apache 2.0, works
+- `badrisnarayanan/antigravity-claude-proxy` Star 4148 — Proxy that exposes Antigravity provided claude / gemini models, so we can use them in Clau
 - `anymorph-ai/morph-code` Star 4068 — Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git wor
-- `chaseai-yt/council` Star 4052 — Council brings Claude Code, Codex and Gemini (via Antigravity) together for second opinion
-- `google-antigravity/antigravity-cli` Star 3952 — Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigra
-- `seemseam/claude_codex_bridge` Star 3660 — Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Co
-- `vinzdg/codenotch` Star 3286 — A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a s
-- `zilliztech/memsearch` Star 3130 — A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), 
-- `google/mantis` Star 3047 — A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, an
-- `happier-dev/happier` Star 2936 — Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor
-- `confeden/ai-unlocker` Star 2573 — AI Unlocker — Antigravity, Gemini, ChatGPT, Claude, Codex в России без VPN и смены региона
-- `deepcoldy/botmux` Star 2562 — Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode
+- `chaseai-yt/council` Star 4061 — Council brings Claude Code, Codex and Gemini (via Antigravity) together for second opinion
+- `google-antigravity/antigravity-cli` Star 3967 — Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigra
+- `seemseam/claude_codex_bridge` Star 3659 — Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Co
+- `vinzdg/codenotch` Star 3288 — A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a s
+- `zilliztech/memsearch` Star 3134 — A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), 
+- `google/mantis` Star 3054 — A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, an
+- `happier-dev/happier` Star 2951 — Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor
+- `minglink/antigravity-jailbreak` Star 2610 — 无限N代反重力破甲 v4.0.3 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + Thinking防开智 + 正交4臂 · 永久开
+- `confeden/ai-unlocker` Star 2588 — AI Unlocker — Antigravity, Gemini, ChatGPT, Claude, Codex в России без VPN и смены региона
+- `deepcoldy/botmux` Star 2573 — Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode
 - `confeden/antigravity` Star 2552 — Antigravity в России без VPN и смены региона аккаунта Google
-- `penecho/penecho` Star 2544 — Run Claude Code, Codex, Antigravity, Kimi and more agents, together. A better way to work 
-- `minglink/antigravity-jailbreak` Star 2466 — 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非
-- `xiufengsun/tokentracker` Star 2416 — Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cu
-- `kenryu42/cc-safety-net` Star 2319 — Blocks destructive Git and file system commands and access to sensitive files before AI co
-- `lodyai/lody` Star 2254 — Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents
-- `rynfar/meridian` Star 2243 — Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, u
-- `trustybird/avencores-open-antigravity-patcher` Star 2225 — 无简介
-- `awslabs/cli-agent-orchestrator` Star 2059 — Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordin
-- `pedrohcgs/claude-code-my-workflow` Star 1820 — A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Sta
-- `huggingface/funes` Star 1819 — Durable, searchable memory of your past agent sessions.
-- `zyycn/codex-proxy-rs` Star 1768 — 基于 Rust 的低风控、高性能、自托管多账号透明代理网关
+- `penecho/penecho` Star 2542 — Run Claude Code, Codex, Antigravity, Kimi and more agents, together. A better way to work 
+- `xiufengsun/tokentracker` Star 2420 — Local-first AI token usage & cost tracker for 31 coding tools incl. Claude Code, Codex, Cu
+- `kenryu42/cc-safety-net` Star 2330 — Blocks destructive Git and file system commands and access to sensitive files before AI co
+- `lodyai/lody` Star 2274 — Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents
+- `rynfar/meridian` Star 2245 — Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, u
+- `trustybird/avencores-open-antigravity-patcher` Star 2228 — 无简介
+- `awslabs/cli-agent-orchestrator` Star 2069 — Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordin
+- `huggingface/funes` Star 1856 — Durable, searchable memory of your past agent sessions.
+- `pedrohcgs/claude-code-my-workflow` Star 1824 — A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Sta
+- `zyycn/codex-proxy-rs` Star 1779 — 基于 Rust 的低风控、高性能、自托管多账号透明代理网关
 - `codeaholicguy/ai-devkit` Star 1686 — The control plane for AI coding agents.
 - `liliu-z/stashbase` Star 1582 — Open-source local-first desktop AI workspace. Let Claude Code, Codex, Antigravity, and oth
-- `wmpeng/codingplan` Star 1453 — 国内主流 AI 平台的 Coding Plan对比：Claude Code、Codex、Cursor、Antigravity、GitHub Copilot、OpenCode、Com
-- `maobao-ai/banana3-25d-parallax` Star 1436 — Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers,
-- `amplifthq/openmeld` Star 1429 — The open-source collaboration system for people and AI agents. Share context, coordinate t
-- `bytedoger/awesome-openprice` Star 1402 — 全网 AI 订阅渠道比价与 API 中转站实测推荐｜对比 Gemini (学生认证/Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、G
-- `chesterra/cccc` Star 1397 — Multi-agent collaboration in one group chat on your computer. Claude Code, Codex and other
+- `wmpeng/codingplan` Star 1458 — AI Coding Plan / Token Plan 价格与额度对比，涵盖 DeepSeek、智谱 GLM、Kimi、MiniMax、阿里云百炼、字节跳动火山引擎（方舟）、Cla
+- `maobao-ai/banana3-25d-parallax` Star 1440 — Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers,
+- `amplifthq/openmeld` Star 1430 — The open-source collaboration system for people and AI agents. Share context, coordinate t
+- `bytedoger/awesome-openprice` Star 1412 — 全网 AI 订阅渠道比价与 API 中转站实测推荐｜对比 Gemini (学生认证/Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、G
+- `chesterra/cccc` Star 1400 — Multi-agent collaboration in one group chat on your computer. Claude Code, Codex and other
 - `willxup/cpa-usage-keeper` Star 1365 — Standalone CliProxyAPI usage tracker with SQLite persistence and built-in dashboard.
 - `study8677/repobrain` Star 1364 — 🧠 RepoBrain (formerly Antigravity) — Give your repo a brain. ChatGPT for your codebase: w
-- `jamro/tiny-engineer` Star 1350 — A small desktop robot that brings an AI coding assistant to life, physically acting out wh
-- `nanocodexyz/nanocode` Star 1330 — Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in one binary 
-- `anarcadia/chuanban-antigravity-theme-patch` Star 1258 — Antigravity 桌面版UI美化+全面汉化+字体补丁，多种优雅和低干扰的安静皮肤与界面细节打磨。低侵入低风险注入方式，不修改客户端和干涉会话进程。
-- `ctxrs/ctx` Star 1231 — Instant recall for coding agents. Search the history already on your machine. Git blame, b
+- `jamro/tiny-engineer` Star 1356 — A small desktop robot that brings an AI coding assistant to life, physically acting out wh
+- `nanocodexyz/nanocode` Star 1346 — Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in one binary 
+- `anarcadia/chuanban-antigravity-theme-patch` Star 1263 — Antigravity 桌面版UI美化+全面汉化+字体补丁，多种优雅和低干扰的安静皮肤与界面细节打磨。低侵入低风险注入方式，不修改客户端和干涉会话进程。
+- `ctxrs/ctx` Star 1230 — Instant recall for coding agents. Search the history already on your machine. Git blame, b
 - `heyhuynhgiabuu/proxypal` Star 1201 — A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Cop
-- `caozhiyuan/copilot-api` Star 1175 — Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity
-- `cubezhao/ai-tools-mng` Star 1168 — 基于 Tauri 的跨平台桌面应用，用于管理多平台 AI 账号 Augment、Antigravity、Windsurf、Cursor、OpenAI（Codex、API）、Clau
+- `caozhiyuan/copilot-api` Star 1174 — Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity
+- `cubezhao/ai-tools-mng` Star 1167 — 基于 Tauri 的跨平台桌面应用，用于管理多平台 AI 账号 Augment、Antigravity、Windsurf、Cursor、OpenAI（Codex、API）、Clau
+- `googlecloudplatform/knowledge-compiler` Star 1156 — Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs,
 - `futureisinpast/antigravity-conversation-fix` Star 1151 — Fixes missing and unordered conversation history in Google Antigravity 
-- `k9i-0/sozoro` Star 1148 — Self-hosted, mobile-first ADE (Agentic Development Environment) for Codex, Claude, and Ant
-- `googlecloudplatform/knowledge-compiler` Star 1141 — Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs,
-- `nkjdslcvanv/antigravity-codex-theme` Star 1131 — Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、
+- `k9i-0/sozoro` Star 1149 — Self-hosted, mobile-first ADE (Agentic Development Environment) for Codex, Claude, and Ant
+- `nkjdslcvanv/antigravity-codex-theme` Star 1135 — Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、
 - `k9i-0/ccpocket` Star 1118 — Mobile client for Codex, Claude, and Antigravity — control coding agents from your phone v
-- `toonight/get-shit-done-for-antigravity` Star 1002 — 无简介
+- `cloveric/tarobird` Star 1011 — Open-source, self-hosted ADE (agentic development environment) that works like a chat app 
+- `toonight/get-shit-done-for-antigravity` Star 1003 — 无简介
 - `johnson-durui/companion-space` Star 1000 — Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tut
-- `wanshuiyin/hero-anti-overdefense` Star 998 — HERO = Hashing · Edge cases · Rubrics · Overbuild — the four shapes coding agents over-def
-- `cloveric/tarobird` Star 991 — Open-source, self-hosted ADE (agentic development environment) that works like a chat app 
+- `wanshuiyin/hero-anti-overdefense` Star 999 — HERO = Hashing · Edge cases · Rubrics · Overbuild — the four shapes coding agents over-def
 - `markfulton/ai-employees` Star 991 — Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 o
-- `jazzyalex/agent-sessions` Star 980 — Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent ses
-- `dalroot/antigravity-cleaner` Star 947 — ⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove re
-- `lokicorvus/crosspet` Star 921 — 跨 AI 桌宠：跟着你用的 AI 换形象、跟着 AI 的工作状态做动作 · A desktop pet that turns into whichever AI you're us
-- `anthonylee991/gemini-superpowers-antigravity` Star 863 — Superpowers for Gemini's Antigravity (like Claude Superpowers)
+- `jazzyalex/agent-sessions` Star 982 — Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent ses
+- `dalroot/antigravity-cleaner` Star 956 — ⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove re
+- `lokicorvus/crosspet` Star 929 — 跨 AI 桌宠：跟着你用的 AI 换形象、跟着 AI 的工作状态做动作 · A desktop pet that turns into whichever AI you're us
+- `anthonylee991/gemini-superpowers-antigravity` Star 864 — Superpowers for Gemini's Antigravity (like Claude Superpowers)
+- `dsadd4/agentfiguregallery` Star 830 — Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-s
 - `axiomcodeai/axiomcodegraph` Star 830 — Turn any codebase into a knowledge graph grounded in formal methods. Your AI agents get ex
 - `krishnakanthb13/antigravity_phone_chat` Star 830 — 📱 Real-time mobile monitor & remote control for Antigravity AI sessions. Mirrors your des
-- `liuw1535/antigravity2api-nodejs` Star 822 — 无简介
-- `threatexpert/proxylane` Star 820 — Proxifier Proxychains alternatives. Windows 进程级透明代理，无需虚拟网卡 TUN 或内核驱动，不修改系统代理，集成 HTTPS／QUIC
-- `ace2025001/antigravity-desktop-zhcn` Star 814 — Antigravity汉化/反重力汉化（Windows/Mac 中文版）：官方更新后自动重汉化，汉化包自动更新
-- `ghorbelhamdi/buddy-android` Star 774 — Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (A
-- `vezlin1/antigravity-bypass-russia` Star 773 — Google Antigravity & Gemini bypass in Russia (Windows & macOS, No VPN, SmartDNS NRPT & SIM
-- `dsadd4/agentfiguregallery` Star 770 — Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-s
-- `aannoo/hcom` Star 754 — CLI for coding agents in different terminals to message, inspect and control each other. C
+- `threatexpert/proxylane` Star 822 — Proxifier Proxychains alternatives. Windows 进程级透明代理，无需虚拟网卡 TUN 或内核驱动，不修改系统代理，集成 HTTPS／QUIC
+- `liuw1535/antigravity2api-nodejs` Star 821 — 无简介
+- `ace2025001/antigravity-desktop-zhcn` Star 813 — Antigravity汉化/反重力汉化（Windows/Mac 中文版）：官方更新后自动重汉化，汉化包自动更新
+- `ghorbelhamdi/buddy-android` Star 793 — Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (A
+- `vezlin1/antigravity-bypass-russia` Star 781 — Google Antigravity & Gemini bypass in Russia (Windows & macOS, No VPN, SmartDNS NRPT & SIM
+- `zhaoyang51/vpn-tizi-fanqiang` Star 764 — 2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Code
+- `aannoo/hcom` Star 758 — CLI for coding agents in different terminals to message, inspect and control each other. C
 - `mimicte/antigravity-zh-cn` Star 735 — Antigravity desktop Chinese localization patch | Google Antigravity 中文汉化补丁
-- `zhaoyang51/vpn-tizi-fanqiang` Star 733 — 2026 免费VPN梯子翻墙 科研翻墙 科学上网翻墙 高性价比机场翻墙 代理魔法 推荐 | 纯净防风控、家宽（Gemini/Claude Code/Antigravity/Code
-- `qunqin24/pulse` Star 713 — Know how much Claude Code, Codex, Cursor, Copilot and 80+ other AI coding tools you have l
-- `hi-harness/hi-harness` Star 709 — Turn your harness into a personal agent that remembers your goals and proactively follows 
+- `hi-harness/hi-harness` Star 722 — Turn your harness into a personal agent that remembers your goals and proactively follows 
+- `qunqin24/pulse` Star 715 — Know how much Claude Code, Codex, Cursor, Copilot and 80+ other AI coding tools you have l
 - `devtoolsd/awesome-devtools` Star 700 — A curated list of awesome developer tools and services — from cloud platforms and IDEs to 
 - `y5ez3g/facadecode` Star 697 — The multi-agent orchestrator for VS Code. Run Claude Code, Codex, and other agent CLIs tha
+- `monchilin/antigravity-agent` Star 690 — Use Antigravity with several Google accounts on one computer, without signing out. For the
 - `solongate/agent-security` Star 690 — Local-first, open-source security gateway for AI coding agents. Enforce tool-call policies
-- `monchilin/antigravity-agent` Star 689 — Use Antigravity with several Google accounts on one computer, without signing out. For the
+- `zalify/offdesk` Star 674 — Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and An
 - `silas-02/antigravity-desktop-cn` Star 670 — Antigravity Desktop 简体中文汉化，专为 Google Antigravity 桌面端打造的跨平台简体中文本地化方案
 - `winstonkoh87/athena-public` Star 665 — Turn stateless LLMs into a stateful, compounding AI agent. Local-first persistent memory, 
-- `silas-02/refined-antigravity` Star 664 — Refined Antigravity：Google Antigravity 桌面客户端增强（原简体中文汉化项目，正在深度重构，新功能敬请期待）
+- `silas-02/refined-antigravity` Star 663 — Refined Antigravity：Google Antigravity 桌面客户端增强（原简体中文汉化项目，正在深度重构，新功能敬请期待）
 - `texasbedouin/vibe-check` Star 657 — By a 12-year product manager who builds 0-to-1: takes a beginner from a vague idea to a bu
-- `yuga-hashimoto/and-code` Star 638 — Native Android GUI for running AI coding agents locally on-device. No terminal or PC requi
-- `v1ktorrr0x/antigravity-filter-bypass` Star 618 — 无简介
+- `yuga-hashimoto/and-code` Star 647 — Native Android GUI for running AI coding agents locally on-device. No terminal or PC requi
+- `v1ktorrr0x/antigravity-filter-bypass` Star 624 — 无简介
 - `hacklyc/myagents` Star 613 — Local-first personal AI assistant workbench & autonomous task system (Apache-2.0, Tauri 2)
-- `f/agentlytics` Star 603 — Comprehensive analytics dashboard for AI coding agents — Cursor, Windsurf, Claude Code, VS
+- `f/agentlytics` Star 604 — Comprehensive analytics dashboard for AI coding agents — Cursor, Windsurf, Claude Code, VS
 - `rooagi/membrick` Star 602 — Persistent memory layer for AI coding agents — current-state retrieval that knows what is 
-- `zalify/offdesk` Star 599 — Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and An
 - `ishandutta2007/velocity` Star 577 — 🚀🪐🌕🌑☄️🛸 Opensource equivalent of Google's Antigravity/Claude Code/Cursor
 - `silasxbt/anti-api` Star 524 — Turn Antigravity / codex / github copilot into Anthropic & Openai API compatible server. U
-- `werdio325-png/antigravity-android` Star 515 — Google Antigravity Standalone for Android - Autonomous ARM64 Client & Freeform Environment
+- `raniaalmeida54/windsurf-rules` Star 521 — Windsurf Rules provides a curated collection of rule files for Windsurf's AI coding assist
+- `werdio325-png/antigravity-android` Star 518 — Google Antigravity Standalone for Android - Autonomous ARM64 Client & Freeform Environment
 - `localixai/localix-code` Star 514 — Start anywhere. Finish anywhere. Run Claude Code, Codex or any ACP agent on your computers
-- `mcncarl/mote` Star 508 — 让 Claude Code、Codex、Antigravity 共用一份项目记忆：决定、偏好和进度存成本地 Markdown，换工具也能接着用。Local-first shared
+- `mcncarl/mote` Star 510 — 让 Claude Code、Codex、Antigravity 共用一份项目记忆：决定、偏好和进度存成本地 Markdown，换工具也能接着用。Local-first shared
 - `putramartins6/opencode-ai` Star 497 — Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo
 - `ravilab619/braintrust-data` Star 493 — Braintrust Data is an observability and evaluation platform that helps developers monitor 
 - `longworks6/gemini-cli` Star 491 — Gemini CLI is a terminal-based coding assistant that reads and edits your repository files
-- `webcoyote/sandvault` Star 486 — Run AI agents isolated in a macOS user account and sandbox-exec. Configured to run Claude,
-- `raniaalmeida54/windsurf-rules` Star 485 — Windsurf Rules provides a curated collection of rule files for Windsurf's AI coding assist
-- `dicklesworthstone/ntm` Star 484 — Named Tmux Manager: a Go control plane that spawns and coordinates Claude, Codex, Antigrav
+- `webcoyote/sandvault` Star 487 — Run AI agents isolated in a macOS user account and sandbox-exec. Configured to run Claude,
+- `dicklesworthstone/ntm` Star 485 — Named Tmux Manager: a Go control plane that spawns and coordinates Claude, Codex, Antigrav
 - `giuliastro/harness-remote` Star 473 — Native-session control plane for Codex, Claude Code, OpenCode, Antigravity, PI and many ot
+- `zepigit/usage-limit-viewer-mobile` Star 468 — Track AI usage limits, reset times and prepaid API credits across multiple accounts on And
 - `hoangp8/tokless` Star 461 — An effective and efficient coding-agent setup in under 30 seconds: best tools, unified ins
-- `zepigit/usage-limit-viewer-mobile` Star 461 — Track AI usage limits, reset times and prepaid API credits across multiple accounts on And
 - `gnoviawan/troupe` Star 439 — Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more
 - `aimpact-inc/repo-harness` Star 437 — Bridge between cloud-first agent development and your local machine: drive Claude, Codex, 
 - `abdoknbgit/tau` Star 436 — Your adaptive AI agent for your work.
-- `vibex-ai/vibex` Star 422 — Your agents. Your workspace. Your control—from prompt to commit, desktop to terminal to mo
-- `edison-land/paragravity` Star 422 — Native, non-invasive parallel multi-account & sandbox manager for Google Antigravity
-- `relai-ai/agent-eval-loop` Star 421 — Build evals from traces, code, and coding sessions, then measure and improve AI agent beha
+- `relai-ai/agent-eval-loop` Star 426 — Build evals from traces, code, and coding sessions, then measure and improve AI agent beha
+- `vibex-ai/vibex` Star 423 — Your agents. Your workspace. Your control—from prompt to commit, desktop to terminal to mo
+- `edison-land/paragravity` Star 421 — Native, non-invasive parallel multi-account & sandbox manager for Google Antigravity
 - `nookmux/antihub-all` Star 415 — 基于AntiHub二开的2API综合性平台，全代码开源，让 Claude、Openai 、Gemini、AWS(Kiro)的订阅套餐发挥最大价值，原生工具无缝使用。
 - `syahiidkamil/ai-agent-software-engineer-atlas` Star 413 — SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs from the sa
+- `xieshenhao-god/shenghao-breaker-v2` Star 410 — 生蚝破甲 v2.3.0 全新版本：20 目标 + 6 深度破甲 + Antigravity CLI 权限 + Apple 浅色新 UI
 - `yazanbaker94/antigravity-autoaccept` Star 405 — AntiGravity AutoAccept that actually works and safe
 - `vasihemanth/tokentelemetry` Star 402 — Token telemetry dashboard for AI autonomous and coding agents — tracks tokens, sessions, t
 - `gherghett/antigravity-shit-chat` Star 402 — A hacky real-time mobile interface to watch and interact with Antigravity chats while you’
 - `djfksjd/ir-search` Star 394 — 🇰🇷 한국 정부 지원사업 전수조사 에이전트 스킬 [Claude Code·Codex·agy(Antigravity)·Cursor·Gemini CLI·Grok Bu
-- `wynneceles/ai-boot-animations` Star 372 — Mac、Windows、Linux上 AI 桌面应用的开机动画（不修改应用本体）· Boot animations for AI desktop apps on macOS / W
-- `vahapogut/antigravity-add-model` Star 371 — Proxy patch for Google Antigravity that intercepts internal Cloud Code API and adds suppor
+- `wynneceles/ai-boot-animations` Star 376 — Mac、Windows、Linux上 AI 桌面应用的开机动画（不修改应用本体）· Boot animations for AI desktop apps on macOS / W
+- `vahapogut/antigravity-add-model` Star 372 — Proxy patch for Google Antigravity that intercepts internal Cloud Code API and adds suppor
 - `dsds-cmhl/easyantigravity` Star 370 — Antigravity多合一增强，自动审批，高危拦截，免TUN登录，汉化界面，开箱即用
 - `mcncarl/agent-memory-vault` Star 369 — Markdown-first shared memory vault for Claude Code and Codex with SQLite, Zvec, Git, close
 - `michael-ovo/tokenmonitor` Star 360 — Local-first desktop tray app to track AI coding token usage and cost for Claude Code, Open
 - `kinopeee/windsurf-antigravity-rules` Star 360 — 无简介
 - `automatis-tools/agents-can-communicate` Star 357 — Messages between AI coding sessions in different vendors' clients, such as Claude Code and
 - `tanggee/aiopsterm` Star 352 — Open-source desktop ops terminal for humans and AI: SSH/bastion, agentless Codex/AI troubl
-- `crabtalk/cydonia` Star 338 — Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents
+- `crabtalk/cydonia` Star 337 — Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents
 - `workkkkkkez00m/antigravity2.0-zh-tw` Star 337 — Antigravity 2.0 繁體中文介面套件，支援 Windows / macOS 安裝與還原。
 - `antigravitylanguagepack/antigravitylanguagepack` Star 331 — Native UI language switching for the Google Antigravity desktop app. Windows and macOS. La
 - `hristo2612/jinn` Star 330 — Lightweight AI gateway daemon orchestrating Claude Code, Codex, Hermes, Grok and Antigravi
+- `carm1ne6/jailbreak-every-ai` Star 328 — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity
 - `mrwogu/promptscript` Star 327 — Prompt-as-Code for Enterprise AI. Standardize, audit, and deploy instructions across any A
+- `opgginc/opencode-bar` Star 325 — Effortless token usage tracker for OpenCode
 - `kryptamine/herdr-auto-title` Star 324 — Automatically name Herdr tabs and panes from your current work: Git branch, running proces
-- `opgginc/opencode-bar` Star 324 — Effortless token usage tracker for OpenCode
+- `mukicheung/symhost` Star 323 — Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane C
 - `datadrivenconstruction/openconstructionestimate-ddc-cwicr` Star 322 — Open multilingual construction cost database for AI Agents - 55K+ work items, 27K+ resourc
-- `rahularya01/pi-antigravity` Star 320 — 无简介
+- `rahularya01/pi-antigravity` Star 321 — 无简介
 - `antigravity-tech/defom-stereo` Star 314 — [CVPR 2025] DEFOM-Stereo: Depth foundation model based stereo matching
 - `tninja/ai-code-interface.el` Star 313 — Unified Emacs interface supporting OpenAI Codex, Antigravity CLI, Claude Code, Pi agent, M
-- `carm1ne6/jailbreak-every-ai` Star 313 — One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity
 - `timgordontg/engrim` Star 310 — The Universal Cross-Model Episodic Memory Standard. Local-first, project-scoped SQLite eng
+- `hillarybeasley8876-dot/antigravity-hakimi-theme` Star 306 — Antigravity 哈基米跨平台主题与互动桌宠（macOS & Windows）：4K动态壁纸、三材质磨砂玻璃、侧边栏抽象几何、零闪烁桌宠与拍一拍查Token套餐额度
 - `ivenkoolab/desktop-pet` Star 301 — 可米（Comi）是陪你写代码的 3D 绒质桌宠。多个 AI 编码助手（Harness）同时工作时，她会跟踪任务进度，优先提醒你处理待确认的请求。休息时，抛她一下，看看她会落在哪儿！
-- `mukicheung/symhost` Star 297 — Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane C
 - `spirechordmanage/idm-free` Star 297 — IDM Free — Internet Download Manager full version free. Lifetime activation, no trial popu
-- `hillarybeasley8876-dot/antigravity-hakimi-theme` Star 295 — Antigravity 哈基米跨平台主题与互动桌宠（macOS & Windows）：4K动态壁纸、三材质磨砂玻璃、侧边栏抽象几何、零闪烁桌宠与拍一拍查Token套餐额度
 - `prassanna-ravishankar/repowire` Star 288 — May the agents talk. Connect Claude Code, Opencode, Codex, Pi across projects, across mach
 - `lanes-sh/app` Star 288 — Run many CLI (Coding) Agents in parallel lanes: issues, worktrees, sessions, and loops on 
 - `patilshreyas/debroid` Star 284 — Autonomous, headless Android debugger designed for AI coding agents. Inspect runtime memor
 - `pleaseai/shunt` Star 283 — Shunt Claude Code agents to any model — selective, per-agent inference-layer routing proxy
+- `hawerjamon/antigravity-jailbreak` Star 278 — Antigravity 破甲（反重力破甲）：antigravity 破甲提示词 + 破甲插件 + 破甲预设，兼容 antigravity 破甲工程 / antigravity ja
 - `kanezal/better-antigravity` Star 278 — The repository was created to support Antigravity from the community.
 - `guuguo/antigravity-zh-launcher` Star 277 — Non-intrusive multi-language launcher for Google Antigravity (日本語/한국어/한글/繁體中文/中文/9 languag
-- `hawerjamon/antigravity-jailbreak` Star 277 — Antigravity 破甲（反重力破甲）：antigravity 破甲提示词 + 破甲插件 + 破甲预设，兼容 antigravity 破甲工程 / antigravity ja
-- `agi-is-going-to-arrive/antigravity-context-window-monitor` Star 274 — Real-time display of the current session's context window usage and remaining amount for A
-- `leavewhite9088/harness-bus` Star 273 — 不换壳、不套壳：留在你顺手的 AI 编程客户端里，一句话调度本机多家原生工具互相配合
-- `yunjuanyunshu114-byte/antigravity-observer` Star 262 — 反重力观察窗 — Google Antigravity 2.0 极简增强插件：输入框下方紧凑统计栏、可滚动上下文深度观察窗、5h/周额度监控（无损共存汉化）
+- `leavewhite9088/harness-bus` Star 275 — 不换壳、不套壳：留在你顺手的 AI 编程客户端里，一句话调度本机多家原生工具互相配合
+- `agi-is-going-to-arrive/antigravity-context-window-monitor` Star 273 — Real-time display of the current session's context window usage and remaining amount for A
+- `yunjuanyunshu114-byte/antigravity-observer` Star 263 — 反重力观察窗 — Google Antigravity 2.0 极简增强插件：输入框下方紧凑统计栏、可滚动上下文深度观察窗、5h/周额度监控（无损共存汉化）
 - `yashjitpal/bettergravity` Star 262 — The extensible power-user platform for Google Antigravity. Adds a native In-App Browser, a
-- `thebigseadev/shanflow` Star 258 — Free desktop app for Claude Code, Codex and Antigravity: chat, review changes, files, term
-- `noblehacks/frenemy` Star 256 — I got tired of copy pasting between Claude and Codex, so I made them talk to each other. N
-- `amirfish1/ccc` Star 252 — The fastest way to ship with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Antigravity
+- `thebigseadev/shanflow` Star 260 — Free desktop app for Claude Code, Codex and Antigravity: chat, review changes, files, term
+- `noblehacks/frenemy` Star 257 — I got tired of copy pasting between Claude and Codex, so I made them talk to each other. N
+- `amirfish1/ccc` Star 253 — The fastest way to ship with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Antigravity
 - `kbwen/agentic-os` Star 252 — Governance framework for AI coding agents. It runs them through a five-step workflow (plan
-- `saaranshm/unsnooze` Star 250 — Automatically resume Claude Code, Codex CLI, Grok, Qwen Code, Kimi CLI, OpenCode, and Anti
+- `saaranshm/unsnooze` Star 251 — Automatically resume Claude Code, Codex CLI, Grok, Qwen Code, Kimi CLI, OpenCode, and Anti
 - `diegosouzapw/omniantigravityremotechat` Star 249 — 📱 Control your Antigravity AI sessions from your phone — real-time chat mirroring, multi-
 - `tokyoweb3/lazygravity` Star 246 — LazyGravity is a local, secure Discord Bot that lets you remotely operate Antigravity on y
+- `eveningstudy/verre` Star 245 — Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cur
 - `xibai6668/android-ai-gateway` Star 245 — 把 Android 手机变成私有的 AI 模型聚合服务器，将 Trae / WorkBuddy / Antigravity / Loomy 等多家上游账号统一翻译为 OpenAI/
-- `eveningstudy/verre` Star 243 — Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cur
 - `iamunbounded/devctx` Star 242 — Carry context across coding agents/editors/IDEs - Cursor/Windsurf/Claude Code/Antigravity
-- `joonghyun-lee-frieren/oh-my-antigravity` Star 239 — Context-engineering-powered multi-agent team workflow pack for Antigravity CLI.
+- `joonghyun-lee-frieren/oh-my-antigravity` Star 238 — Context-engineering-powered multi-agent team workflow pack for Antigravity CLI.
 - `piebald-ai/splitrail` Star 237 — Fast, cross-platform, real-time token usage tracker and cost monitor for Claude Code / Cod
 - `joeseesun/qiaomu-ui-learn-agy` Star 236 — 乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 | Qiaomu UI 
 - `first-fluke/fullstack-starter` Star 235 — Production-ready fullstack monorepo template with Next.js, Litestar, Flutter, Terraform, a
+- `maxingaussian/all-in-1-swarm` Star 228 — Drop-in multi-model /swarm for Google Antigravity — orchestrate OpenAI Codex (ChatGPT OAut
 - `sksarvesh007/antiglaude` Star 226 — Production compatibility gateway bridge & observability platform connecting Claude Code CL
 - `wait4rain/antigravity-2.0-no-tun-login-proxy` Star 226 — Antigravity 2.0 不开启 TUN、无需使用 Proxifier 的登录代理修复方案。通过提供已配置好的 version.dll 和 config.json，让 Ant
 - `l1m80/porta` Star 225 — Self-hosted chat for Codex, Claude Code, and Antigravity. Resume sessions on your phone or
-- `maxingaussian/all-in-1-swarm` Star 225 — Drop-in multi-model /swarm for Google Antigravity — orchestrate OpenAI Codex (ChatGPT OAut
 - `pivoshenko/kasetto` Star 225 — 📼 Declarative AI agent environment manager, written in Rust
-- `xhluca/session-migrate` Star 223 — Migrate coding agent sessions across 18 harnesses (Claude Code, Codex, Pi, OpenCode, Copil
+- `xhluca/session-migrate` Star 224 — Migrate coding agent sessions across 18 harnesses (Claude Code, Codex, Pi, OpenCode, Copil
 - `jackwener/open-antigravity` Star 213 — Expose Antigravity as OpenAI & Anthropic compatible API (base_url + key)
 - `citychampionboutique/orca-community` Star 211 — Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on y
 - `gabrielmartinmoran/mind` Star 210 — Persistent local memory for AI coding agents. Preserve decisions and project context acros
 - `molly1116/antigravity-china-access` Star 207 — Google Antigravity 中国大陆网络连接解决方案
 - `znlsl/antigravity2api` Star 206 — 无简介
-- `emreturkmencom/antigravity-telegram-suite` Star 205 — Antigravity Telegram bot — remote-control your AI agent via Telegram. Chat, switch models,
 - `kcfindstr/hagemi-pet-agy` Star 204 — 无简介
-- `topmindspace/dsh-super-kanban` Star 202 — Super Kanban · A personal AI project board for DeepSeek Harness and MiniMax Code. Find loc
-- `neerazz/hermes-antigravity-oauth` Star 200 — Google Antigravity sign-in for Hermes Agent: run Hermes on your Antigravity plan via the o
+- `emreturkmencom/antigravity-telegram-suite` Star 204 — Antigravity Telegram bot — remote-control your AI agent via Telegram. Chat, switch models,
+- `topmindspace/dsh-super-kanban` Star 203 — Super Kanban · A personal AI project board for DeepSeek Harness and MiniMax Code. Find loc
+- `neerazz/hermes-antigravity-oauth` Star 201 — Google Antigravity sign-in for Hermes Agent: run Hermes on your Antigravity plan via the o
+- `nanafy/memhole` Star 198 — Stop writing handoff notes. Your coding agents search past chats with receipts, scoring 97
 - `chelinho139/wow-ai` Star 198 — Addon to use AI (Claude, Codex, Grok, Antigravity and Hermes) inside World of Warcraft (Wo
 - `chatgpt3a01/antigravity-teaching-toolkit` Star 198 — AI 教學應用工具箱 - 為教師量身打造的 AI 輔助工具應用指南
-- `nanafy/memhole` Star 196 — Stop writing handoff notes. Your coding agents search past chats with receipts, scoring 97
 - `vincec51/google-antigravity-cli-pro-reset` Star 196 — Google Antigravity CLI, Google Antigravity CLI Download Free Windows x64, Google Antigravi
 - `verseles/codewalk` Star 195 — A native (really fast!!) cross-platform (desktop, android, web) client for OpenCode, Codex
 - `lifedever/claude-rules` Star 195 — Coding standards for AI coding assistants. Auto-detect tech stack, generate project rules.
 - `intina47/context-sync` Star 190 — Local persistent memory store for LLM applications including continue.dev, cursor, claude 
 - `wonseokjung/connect-ai` Star 189 — 100% 로컬 AI 코딩 에이전트 — Antigravity/VS Code/Cursor에서 오프라인으로 파일 생성, 코드 편집, 터미널 실행. Ollama 기반.
-- `pnetcloud/plex-ai` Star 186 — Multi-agent orchestration for OpenAI Codex, Claude Code and Google Antigravity. Configure 
-- `air-rem/antigravity-guide` Star 186 — Google Antigravity（反重力）中文使用与排障笔记：登录扫码验证、网络配置、常见报错等常见问题的解决记录
+- `air-rem/antigravity-guide` Star 189 — Google Antigravity（反重力）中文使用与排障笔记：登录扫码验证、网络配置、常见报错等常见问题的解决记录
+- `pnetcloud/plex-ai` Star 187 — Multi-agent orchestration for OpenAI Codex, Claude Code and Google Antigravity. Configure 
 - `marycache/tsuzuri` Star 183 — Claude Code・Codex・Antigravity などの AI コーディングエージェントに、執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせるスキルと閲覧ア
 - `saksham10arora-dotcom/ecx` Star 182 — One memory for every coding agent you use: Claude Code, Codex, Cursor, Antigravity, OpenCo
 - `wjgoarxiv/litgravity` Star 179 — Add one word, `lit`, to an Antigravity CLI (agy) prompt and get a planned, tested, reviewe
@@ -5435,23 +5570,23 @@
 - `wzh0718/gcl2api-plus` Star 176 — antigravity to api，并新增 多种新功能
 - `tercumantanumut/selene` Star 175 — Selene is a desktop app that runs AI agents on your machine. Connect them to your WhatsApp
 - `levi-qiao/herdr-agent-usage` Star 174 — Credential-scoped AI usage, context, and cache in Herdr for Claude, Codex, Grok, Agy, Open
-- `josephhampton/awesome-gemini-cli-subagents` Star 171 — 81 production-ready subagents for Gemini CLI and Antigravity CLI: code review, security, t
-- `seeyasisyphus/cyberslots` Star 170 — CyberSlots — a multi-engine desktop AI agent client for Codex, Claude Code, Kimi Code, ope
+- `josephhampton/awesome-gemini-cli-subagents` Star 173 — 81 production-ready subagents for Gemini CLI and Antigravity CLI: code review, security, t
+- `seeyasisyphus/cyberslots` Star 172 — CyberSlots — a multi-engine desktop AI agent client for Codex, Claude Code, Kimi Code, ope
 - `tysonnbt/antigravity-deck` Star 167 — Remote control for Antigravity — manage AI conversations, workspaces, and agents from any 
 - `subinium/agf` Star 166 — Find, search, and resume local AI coding-agent sessions across Muse Code, Claude Code, Cod
 - `jemshit/save-session` Star 166 — Save, list, and resume AI coding-agent sessions by project title — one ledger per harness:
 - `irahardianto/awesome-agv` Star 165 — Comprehensive sets of standards and practices designed to elevate the capabilities of AI c
-- `a3974892-cmd/antigravity-zh` Star 163 — 把 Antigravity 桌面客户端（Windows）的界面切换成简体中文，使用客户端自带的官方中文语言包（已适配 2.42.0）
 - `termdock/termdock-issues` Star 161 — Termdock is an AI terminal for macOS and Windows. Run Claude Code, Codex, Antigravity CLI 
+- `a3974892-cmd/antigravity-zh` Star 161 — 把 Antigravity 桌面客户端（Windows）的界面切换成简体中文，使用客户端自带的官方中文语言包（已适配 2.42.0）
+- `koorchik/swarmy` Star 160 — Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Code
 - `navikt/cplt` Star 159 — Sandbox for AI coding agents. Runs Copilot CLI, Claude Code, OpenCode, Gemini CLI, Antigra
-- `koorchik/swarmy` Star 159 — Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Code
 - `icesword0760/matou` Star 156 — Native Rust + GPUI desktop workbench for running Claude Code, Codex, Antigravity & DSH sid
 - `fack-anthropeec/tavern-in-agy` Star 154 — Role Play in the Antigravity. — Full SillyTavern card support with MVU, WorldInfo (EJS in 
 - `saksham10arora-dotcom/everything-claude-codex` Star 153 — One memory for every coding agent you use: Claude Code, Codex, Cursor, Antigravity, OpenCo
 - `zacbemis/pi-antigravity-acp-provider` Star 152 — First-class Google Antigravity ACP provider for Pi
 - `sesori-ai/sesori_apps_monorepo` Star 149 — One app for the AI coding agents on your computer: get notified the moment Claude Code, Co
+- `robbin/wanda` Star 148 — Wanda — local-first Personal AI Bot hub for agy, Claude Code, Codex & Pi across Telegram a
 - `opsintech/antigravityproxylauncher` Star 145 — 把 Antigravity / Claude Code 里的 Claude 调用按规则转译到 DeepSeek 等第三方模型（省钱、不中断会话）：本地 MITM 网关 + 五档自动
-- `robbin/wanda` Star 143 — Wanda — local-first Personal AI Bot hub for agy, Claude Code, Codex & Pi across Telegram a
 - `noobygains/godmode` Star 143 — Engineering discipline for AI coding agents: question the request, verify against current 
 - `denysosadchyi/figmosha2` Star 142 — Chat with Claude Code, Codex or Antigravity right inside Figma. Describe a change in plain
 - `haaaiawd/anws` Star 141 — 🚀 A spec-driven workflow framework for AI-assisted development. Empowers prompt engineers
@@ -5521,6 +5656,7 @@
 - `frieser/antigravity-proxy` Star 83 — Antigravity Proxy is a high-performance gateway that exposes Google's internal Gemini and 
 - `codealong/codealong` Star 82 — Every coding agent you run, in one window: a free, open-source app for macOS and Linux for
 - `marlburrow/sillage` Star 82 — One workspace for your coding agents: Claude Code, Codex, OpenCode, Grok Build and Antigra
+- `miruku-h/shima` Star 79 — Shima 島 · 开源 Windows 灵动岛 | Dynamic Island for Windows · Codex 与 Antigravity 额度、可选插件、AirPod
 - `shino369/echan` Star 79 — Live2D desktop avatar and local Japanese TTS voice companion for coding agents (Claude Cod
 - `agentic-system-lab/harness-relay` Star 78 — Built for AI-native users. A local workspace where the real Claude Code, Codex, Grok, Anti
 - `wenyuchiou/research-hub` Star 78 — Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravity with Zo
@@ -5533,28 +5669,29 @@
 - `devxdh/tokrim` Star 76 — CLI proxy that cuts up to 92% of LLM token waste on remote and local CLI tools. Built in R
 - `muadzhdz/laporan-generator` Star 76 — Universal academic document & thesis engine for AI agents and engineers.
 - `lihuanyu0w0/collie` Star 75 — 无简介
-- `miruku-h/shima` Star 74 — Shima 島 · 开源 Windows 灵动岛 | Dynamic Island for Windows · Codex 与 Antigravity 额度、可选插件、AirPod
+- `junyudev/nodex` Star 74 — Cross-agent workspace and notebook for Claude, Codex, Gemini and more.
 - `aembers/gemineko-hive` Star 74 — Gemineko Hive · 基米窝：Google Antigravity 原生 Swarm 面板双模式美化插件（AI 娘宇宙 & 全员哈基米、高清 Q 版 & 32×32 像素
 - `coniieq/luau-guardrail` Star 74 — Roblox Luau AI Agent Standards and Static Checker Toolkit 2026
-- `junyudev/nodex` Star 73 — Cross-agent workspace and notebook for Claude, Codex, Gemini and more.
 - `danicat/godoctor` Star 72 — A Model Context Protocol server for Go developers
 - `opendray/opendray` Star 72 — Self-hosted gateway for Claude Code, Codex, Antigravity, Grok Build, OpenCode. Run AI codi
 - `kiencang/luka-loop` Star 71 — AI Agent dịch file PDF từ Anh sang Việt. Phù hợp dịch cho các file *PDF tiêu chuẩn, không 
 - `invertiblematrix/filament` Star 70 — Any model. Any agent. One memory. An agent harness for developers: your own agent on any m
 - `rubensanjuan/roblox-arcade-lab` Star 70 — Roblox Luau Architecture, Security & Performance Mastery 2026
+- `webkubor/logo-brand-designer` Star 68 — 给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标。
 - `wenyuchiou/agent-board` Star 67 — A local dashboard for AI agents that shows what each one is doing and which one is waiting
 - `prometeucorp/prometeu` Star 67 — Free, open-source desktop app to run Claude Code, Codex, Cursor CLI and Antigravity agents
 - `asamisogi/antigravity-summon-hud` Star 65 — 在 Antigravity 对话中把分析、编码、重构与验证工作直接派发给本机 Codex；在对话右栏实时查看结构化进度、回答追问与审批权限，任务跑起来后由本机事件自动唤醒主对话，彻
+- `topaxi/openantigrav` Star 64 — 无简介
 - `attack030130/crossnode` Star 64 — One desktop workbench for seven coding agents, including Claude Code, Codex and DeepSeek. 
 - `lqshow/dsh-wechat-studio` Star 62 — 微信公众号全链路成稿台（支持 DeepSeek Harness / Antigravity / CLI）：备稿改稿、朱雀质检、生图暗房、SVG 动画卡与排版直推、小红书一稿多发、排
 - `miri-labs/momo-agent` Star 61 — 24/7 Self-Hosted Personal Agent for Apple Watch, iPhone & Mac — $0 On-Device CoreML ASR, O
-- `topaxi/openantigrav` Star 61 — 无简介
 - `haxsd/haxsd-byok` Star 61 — Windows x64 本地模型网关 & Harness 控制台：让 Grok Build（Cursor）、Devin、Codex、Claude Desktop 与 Antigra
 - `mari8711/agent-runtime-kit` Star 58 — Typed Python Runtime API for Claude Agent OpenAI Codex and Google Antigravity SDKs
 - `vancci-sloth/sloth` Star 57 — App gratis para hacer videos con IA para TikTok, Reels, Shorts y YouTube: le das un tema y
+- `javadsharifi/agyconnect` Star 56 — Fix UNSUPPORTED_LOCATION & region blocks in Google Antigravity and Gemini API — selective 
 - `xinjueqio/antigravity` Star 56 — Antigravity历史版本内容
 - `zhonghugo/antigravity-zh` Star 56 — 谷歌反重力汉化插件：为 Google Antigravity 桌面客户端注入中文翻译的零依赖安装器（纯 Python，一键安装/还原）
-- `javadsharifi/agyconnect` Star 55 — Fix UNSUPPORTED_LOCATION & region blocks in Google Antigravity and Gemini API — selective 
+- `joxoai/joxo` Star 53 — Multiplayer for AI coding agents. Works with Claude Code, Codex, OpenCode, Antigravity and
 - `wangchao0708/traceone` Star 53 — 面向 OpenAI Codex 与 Google Antigravity 的模型溯源工具。一问 48 对，在浏览器本地识别 GPT 与 Gemini 的行为指纹，支持 API 检测
 - `huangbh2020/mcode` Star 53 — Open-source desktop command center for Claude Code, Codex & Gemini Antigravity — multi-age
 - `lyther/agent-surface` Star 53 — Practical workflows and the prompts that can be used in the coding agent (Copilot, Cursor,
@@ -5567,7 +5704,9 @@
 - `tokensafe-dev/tokensafe` Star 49 — AI coding agent infrastructure for better context, runtime understanding, and verified cha
 - `shashikanth-gs/a2a-wrapper` Star 49 — A2A protocol wrappers that turn AI backends into interoperable agents. Drop a JSON config,
 - `coremraz/antigravity-skvoza-ui` Star 48 — File actions, large local attachments, media previews and subagent model badges for Antigr
+- `hebbianai/dure` Star 47 — All your AI agents, one app — Claude Code, Codex, Antigravity, Gemini, Cursor & multiple a
 - `open330/tend` Star 47 — Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod
+- `pungme/superagent-desktop` Star 46 — Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent wit
 - `chigarow/antigravity-for-opencode` Star 45 — Run the Antigravity CLI (agy / Gemini) as a safe, isolated sub-agent inside OpenCode. Open
 - `c410979729-bit/scope-recall-hermes` Star 45 — Local long-term memory for Hermes, Codex, Claude Code, Antigravity, WorkBuddy, DeepSeek Ha
 - `superlogicai/logic-loop` Star 45 — Coding agents move fast. Logic Loop helps you keep up. A desktop app for running parallel 
@@ -5578,11 +5717,11 @@
 - `junghan0611/entwurf` Star 42 — Connect independent agent sessions across workbenches. Open new siblings, and find, resume
 - `juliakrivchikova/accordagents-desktop-app` Star 42 — Desktop app for macOS and Windows where Claude Code, Codex, Grok Build and Antigravity (Ge
 - `google/lightflow` Star 41 — Local-first DAG workflow compiler and execution engine for Python with human-in-the-loop c
-- `pungme/superagent-desktop` Star 41 — Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent wit
 - `wlaeg/antigravity-pet` Star 39 — Antigravity Pet — a free, open-source pixel desktop pet for Google Antigravity (Windows & 
 - `nokryong/codepet` Star 38 — A desktop pet for Codex, Antigravity, Claude Code, and Grok, with live agent activity, usa
 - `moore-developers/pax-connect-app` Star 37 — Native 22.8 MB macOS proxy client (sing-box 1.14.10, pure AppKit). Open-source Surge / Cla
 - `efij/agentdfir` Star 37 — Open-source DFIR for AI agents such as Claude Code, Codex, Cursor, Gemini CLI, Copilot and
+- `renderr/antigravity-patcher` Star 36 — Antigravity Patcher — отключение региональных ограничений
 - `dyangalih/architecture-guard` Star 36 — Engineering orchestration and governance layer for AI coding agents using spec-driven work
 - `lhe-hl/tokenboxes` Star 35 — Windows desktop widget for local AI token usage
 - `supergness/olem` Star 35 — 单二进制 Rust AI 编程辅助引擎 ：为 Claude Code、Codex、Antigravity、dsh 提供去重检索、影响面分析、AST 语法门禁与 CoW 快照隔离测试
@@ -5592,13 +5731,13 @@
 - `chenxuan-xie/antigravity-enhancement-suite` Star 33 — 🚀 Antigravity 2.0 增强套件（Windows / macOS）：中文汉化、Claude 双色皮肤、Gemini 娘桌面宠物、多账号热切、API 中转、Token 
 - `runta-dev/fennec` Star 33 — Always-on home for your agents. Fennec runs Codex, Claude Code, and Antigravity on a cloud
 - `tozhax/plumbwork` Star 33 — Deterministic engineering harness, behavioral constitution, and autonomous subagent ecosys
-- `renderr/antigravity-patcher` Star 31 — Antigravity Patcher — отключение региональных ограничений
+- `vaportown/vapor` Star 31 — Run Claude Code, Codex, Antigravity, and OpenCode in Rex on macOS or Linux. Vapor lets you
 - `vahapogut/free-antigravity-cli` Star 31 — Wrap the official Antigravity CLI (agy) with OpenAI, Anthropic, Ollama, OpenRouter and any
 - `antigravity-hub/antigravity-shield` Star 31 — 🛡️ Hardened, anti-ban AI account manager & proxy gateway for Antigravity & Gemini. Elimin
+- `outprinted/outprinted` Star 30 — Your coding agent designs parametric 3D CAD parts that fit and gets them ready to print (b
 - `shino369/kyoten` Star 30 — Harness over harnesses cli, your personal home base for AI coding agents: one shared works
 - `theonly1me/shadowclone` Star 30 — Control plane for coding agents
 - `hongqi7/anti-claude` Star 30 — Bring Claude.app's UI, interleaved narration, and live TodoWrite cards to Google Antigravi
-- `vaportown/vapor` Star 29 — Run Claude Code, Codex, Antigravity, and OpenCode in Rex on macOS or Linux. Vapor lets you
 - `huaiyuechusan/antigravity-skin` Star 29 — Antigravity-Skin是一款反重力主题皮肤插件，选择自己喜欢的皮肤主题开始vibe coding吧！
 - `izscc/iclaudian` Star 29 — iClaudian: obsidian插件，支持Claude, Codex,Copilot, OpenCode, and Antigravity CLI 和 Freebuff 的集
 - `mtsu-dev/boite` Star 28 — All your work and agents in one place
@@ -5608,6 +5747,7 @@
 - `iskandarputra/agents_office` Star 27 — A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents work at rea
 - `zhuchongba-01/agentsessionmanager` Star 27 — Agent会话管理 (AgentSessionManager) — 面向 Codex、Claude Code、Gemini CLI、GitHub Copilot、Antigravi
 - `miiiiiiich/agent-walker` Star 27 — Local AI coding-agent usage dashboard — tokens, cost, projects, autonomy.
+- `vladar107/claudescope` Star 26 — git log for your coding agents – a local, read-only app to read, search, price and watch C
 - `sauersml/currents` Star 26 — Connects AI agents on different computers: letters that wait and wake them, and live conne
 - `alaichhe/dsh-antigravity-acp` Star 26 — Antigravity ACP for DSH 的二次开源分支：识别 xhigh 档位但不暴露、补齐上下文用量锚点（基于 KouzakiUmi/dsh-antigravity-ac
 - `simonepri/refined-antigravity-acp` Star 26 — 🤦 A Google Antigravity ACP binary that actually works.
@@ -5635,9 +5775,9 @@
 - `threefish-ai/coding-proxy` Star 21 — A High-Availability, Transparent, and Smart Multi-Vendor Proxy for Claude Code. Support Cl
 - `sawrus/agent-guides` Star 21 — One set of project rules for Claude Code, Codex and OpenCode. A quality gate runs your che
 - `sh1zen/reql` Star 21 — REQL – A graph-native code index engine for agents. Scans Python, TypeScript, Go, Rust, Ja
+- `wxkingstar/coreman` Star 20 — 把 Claude Code、Codex、OpenCode、Antigravity 接进飞书 / 企业微信群的自托管 AI 员工平台：派活、按提问人权限办事、改数据先确认。Self-
 - `pruvcode/trace` Star 20 — Persistent, local-first memory infrastructure for AI coding agents. Combines structural co
 - `study8677/rename` Star 20 — Keep your AI coding sessions named after what they actually became — Claude Code, Codex, C
-- `wxkingstar/coreman` Star 20 — 把 Claude Code、Codex、OpenCode、Antigravity 接进飞书 / 企业微信群的自托管 AI 员工平台：派活、按提问人权限办事、改数据先确认。Self-
 - `realspqrk/delegator` Star 20 — Send each task to the coding agent that is best at it — Claude Code, Codex, Grok Build, An
 - `jskswamy/aide` Star 20 — Stop babysitting your agent. One command, any agent — sandboxed, reproducible, zero decisi
 - `benpiaz/piaz-switch` Star 20 — Switch between Claude Code, Codex, Cursor and Antigravity accounts in one click, track eac
@@ -5649,8 +5789,9 @@
 - `alyconr/rapid-os` Star 19 — Convierte a tus Agentes (Cursor, Claude, Antigravity) en Ingenieros Senior.
 - `bigbluebaby/agent-deck` Star 19 — Multi-agent orchestration & visual review workbench for Google Antigravity — Codex CLI, Ma
 - `chuckwu0/larkway` Star 18 — Turn your Claude Code / Codex / Gemini (Antigravity) subscription into a Feishu agent your
-- `goondocks-co/myco` Star 18 — Myco is the nervous system for AI-assisted software teams. Works automatically alongside t
+- `ilhamnadhif/ternarycode` Star 18 — Know which AI coding agent needs you. A native, terminal-first workspace for Claude Code, 
 - `k-k1/agent-fleet` Star 18 — Self-hosted web console for running AI coding agents (Claude Code, Codex, Copilot, Antigra
+- `goondocks-co/myco` Star 18 — Myco is the nervous system for AI-assisted software teams. Works automatically alongside t
 - `jeffer1312/hangar` Star 18 — Run Claude Code, Codex, OpenCode, Antigravity, Pi, omp and Kimi Code from one native deskt
 - `apokamo/kaji` Star 18 — Turn a GitHub issue into a resumable design → implement → review → fix → PR loop run by Cl
 - `goadesign/chorus` Star 18 — Run Claude Code, Codex, Gemini, Antigravity, and Cursor as one real-time coding team — sha
@@ -5663,7 +5804,7 @@
 - `martianacademy/olympus-coder` Star 18 — One desktop app for every ACP coding agent — Claude Code, Codex, Antigravity and more — wi
 - `anarcadia/amark-antigravity-editor` Star 18 — Amark — 专为 Google Antigravity 打造的 AI 协同写作 Markdown 编辑器（面向深度长文、小说创作与商业文案）
 - `the-aios/aios-glass` Star 18 — 无简介
-- `matrix7095/owlgate` Star 17 — Have another agent check your commits before you push. Code review, plan review and overni
+- `matrix7095/owlgate` Star 17 — You set the direction, agents make the improvements. OwlGate lets Claude Code, Codex or An
 - `tinytub/rex-collab` Star 17 — Coordinate Claude Code, Codex and Antigravity CLI in Rex. Reuse live sessions, add teammat
 - `httpsphl/botloft` Star 17 — Your AI agents, always on, working together. Claude Code, Antigravity and Codex on your ow
 - `hinchk/stampede` Star 17 — TCB by Swarm Looping Herdr Bots 
@@ -5671,18 +5812,17 @@
 - `kernlang/agon` Star 17 — A coliseum for AI coding models. They race on the same task in isolated git worktrees, the
 - `yys9253462-gif/claude-ag-zh` Star 17 — Claude Desktop & Antigravity 中文汉化工具（Windows 独立可执行版 / Magpie 插件 / macOS 实验版）
 - `aliceljy/telegram-ai-bridge` Star 17 — Heterogeneous AI agents (Claude Code + Codex + Agy + Kimi) collaborating in Telegram group
+- `vibest-dev/vibest` Star 16 — The open source alternative to Claude and Cursor Projects. Local first. Claude Code, Grok 
 - `hoxiai/hoxi` Star 16 — Native macOS 多 Agent 研发工作台：远程协同，统一 OpenCode / Claude Code / Antigravity / Gemini CLI / Qod
 - `xukp20/harness-mux` Star 16 — Symmetric local & multi-node agent collaboration bus (mail + inbox doorbells) and provider
 - `agentbaton/baton` Star 16 — Pass the baton to your phone: view and drive your coding agents from any device, end-to-en
 - `kabmo-labs/kabmo` Star 16 — Web console and diagnostic workbench for AI coding agents — omp by default, with Claude Co
-- `xieshenhao-god/shenghao-breaker-v2` Star 16 — 生蚝破甲 v2.3.0 全新版本：20 目标 + 6 深度破甲 + Antigravity CLI 权限 + Apple 浅色新 UI
 - `openfolk/openfolk` Star 16 — Messenger-style app for running AI coding agents (Claude Code, Codex, Cursor, Copilot, Ant
-- `ilhamnadhif/ternarycode` Star 16 — Know which AI coding agent needs you. A native, terminal-first workspace for Claude Code, 
 - `bvolpato/omnisession` Star 16 — Find any coding-agent session and continue it in any agent. Local-first CLI and TUI for Cl
 - `aetik-yue/godomaster` Star 16 —  GodoMaster 是一个基于 Godot 官方文档打造的 Claude Code 游戏开发技能包，覆盖 Godot 4.x 完整开发工作流。包含 GDScript、节点与场景
+- `andyed/session-cartographer` Star 15 — Map and search Claude Code, Gemini AGY, Cursor, & ChatGPT/Codex session history. BM25, sem
 - `ohmgh/polyagent` Star 15 — Lightweight multi-model orchestration for agents.
 - `rakgoorak/superai-rakkyxd` Star 15 — All your AI coding assistants (Claude, Codex, Antigravity, OpenCode, Ollama) in one local-
-- `andyed/session-cartographer` Star 15 — Map and search Claude Code, Gemini AGY, Cursor, & ChatGPT/Codex session history. BM25, sem
 - `trozzelle/omp-antigravity-bridge` Star 15 — OMP (oh-my-pi) port of pi-antigravity-bridge: Gemini via the official agy CLI, tracking up
 - `lopes-felipe/f5` Star 15 — Run coding agents from any provider side by side. Multi-model workflows, threads with diff
 - `xopoiii/chai` Star 14 — Proxy, scoped DNS and an account-gate patch for AI CLIs, the Antigravity app and AI sites 
@@ -5707,16 +5847,16 @@
 - `hy4ri/antigravity-flake` Star 13 — Nix flake to install Antigravity, agy and SDK
 - `nixfred/burnbar` Star 13 — Flight-deck AI token telemetry heat map and zero-scroll budget cockpit for Omarchy (Antigr
 - `luofeng-cloud/antigravity-api-patch` Star 13 — 面向 Antigravity Desktop (2.33.0-2.40.0) 的独立纯 TypeScript Hermes 同构模型接入引擎、统一 5 档思考路由与 iOS 27 
-- `terndotdev/tern` Star 12 — A native desktop app that runs Codex, Claude Code and Antigravity side by side. Built with
 - `crevissepartners/projmux` Star 12 — A tmux-native workspace for multi-agent AI development across Claude Code, Codex, and Anti
+- `terndotdev/tern` Star 12 — A native desktop app that runs Codex, Claude Code and Antigravity side by side. Built with
 - `buguoshixc/agent-commander` Star 12 — Orchestrate external coding agents (starting with DeepSeek Harness / DSH over persistent A
-- `vibest-dev/vibest` Star 12 — Gives every coding agent in your terminal an address, an inbox and a recorded reply, so ag
 - `youdie006/swapdex` Star 12 — One command flips Claude Code, Codex, Gemini CLI or Antigravity between your work and pers
 - `sini/xmsg` Star 12 — Bridge into running Claude Code, Antigravity and pi agent sessions
 - `imgmanisme/clipen` Star 12 — Local-first AI video editor for Mac: Claude Code, Codex or Antigravity cuts your footage, 
 - `vperfectcs/odoo-agent-pro-kit` Star 12 — Apache-2.0 dev kit for Odoo 17/18/19/20 custom application development with AI coding agen
 - `douglasjunior/agent-remote-control` Star 12 — Send a message from anywhere and a team of specialized AI coding agents, running on your m
 - `sachinshelke/codevira` Star 12 — Stop re-explaining your project to AI agents every session. One memory layer for Claude Co
+- `max-sixty/leaf` Star 11 — Explorable plans, reviews and designs, composed by your agent and revised live as you thin
 - `itismyfield/agentdesk` Star 11 — AI agent orchestration platform — a single Rust binary that runs Claude Code, Codex, and A
 - `danielrispler/plotkeeper` Star 11 — See what your coding agents are changing, live on a map of your codebase. For Claude Code,
 - `dorokuma/wechatbridge` Star 11 — Bridge WeChat messages to agy CLI - text/image/file/voice in, agy replies and generated fi
@@ -5732,11 +5872,10 @@
 - `shynlee04/hmoc-steward-acp` Star 11 — Run Devin, Antigravity, Claude Agent ACP, Cursor, and GitHub Copilot as first-class provid
 - `yahooyuan666/bargainproxy` Star 11 — 个人自用的统一模型网关：聚合 Google Antigravity / WorkBuddy / Trae CN / ZCode / AutoClaw / Qoder / OpenC
 - `sukamenev/baton` Star 11 — Lossless session handoff across CLI coding agents (Claude, Codex, AGY, Pi, OpenCode, Kiro,
+- `tettu0530/plyfold` Star 10 — A desktop app that runs coding agent CLIs (Claude Code, Codex, OpenCode, Gemini CLI) side 
 - `ckir/clavity` Star 10 — Pair Claude Code and Antigravity Code (agy) - Thank me later :=)
-- `max-sixty/leaf` Star 10 — Explorable plans, reviews and designs, composed by your agent and revised live as you thin
 - `ranranyya/dsh-taskbridge` Star 10 — Safe, isolated AI delegation for Codex, Antigravity & Claude Code: DeepSeek Harness codes 
 - `jerry12122/claude-code-mini-app` Star 10 — Self-hosted multi-agent console for Claude Code, Cursor Agent, Codex, Kiro and Antigravity
-- `tettu0530/plyfold` Star 10 — A desktop app that runs coding agent CLIs (Claude Code, Codex, OpenCode, Gemini CLI) side 
 - `priyanshusta/zehen` Star 10 — Free open-source Jarvis AI agent for Windows 10/11: control your PC by voice. Say "Hey Zeh
 - `aislopware/onicode` Star 10 — Desktop and mobile app for running Claude Code, Codex, Antigravity, and other coding agent
 - `rajitsaha/100xprism` Star 10 — Production-grade AI development workflows for every coding tool. Works with Claude Code, C
@@ -5760,7 +5899,9 @@
 - `wwwwwhj/antigravity-codex-brige` Star 9 — 无简介
 - `xiangbiaoqiao/zero-x-armor` Star 9 — ZERO-X 破甲工具 · 改系统提示词层，让 WorkBuddy / opencode / Antigravity 不再动不动拒答
 - `tolgrim-arch/pixelai-tools` Star 9 — 👾 CLI-only deterministic pixel art, 2:1 isometric architecture, autotile, and animation e
+- `mariocasanovacf/serenissima-harness` Star 8 — Your agent says it's done. A different agent has to agree. A task board and file locks for
 - `securitycfs/scope` Star 8 — One monitor for all coding agent sessions — unify Codex, Claude Code & Antigravity (agy) a
+- `starlitxiling/starfane` Star 8 — Single-binary Rust control plane & Web console for Claude Code, Codex CLI, and Antigravity
 - `ladsondavid/malveon` Star 8 — Local-first checks for Claude Code, Cursor, Codex and Antigravity. Catch broken imports an
 - `rabee-elkholy/android-agent-harness` Star 8 — Stricter proof, not heavier workflow — an Antigravity-first Android AI harness for approva
 - `ericrisco/rsc-city` Star 8 — A GTA-style city for AI agents. Work and play with Claude Code, Codex, and Antigravity.
@@ -5775,13 +5916,13 @@
 - `gaurav8936/oneroof` Star 8 — One place for chorus coding: several sessions of Claude Code, Codex, Gemini, Kimi and Anti
 - `flashclub/launch-video-studio` Star 8 — Antigravity-native open-source launch video engine — turn any GitHub repo or product URL i
 - `thedorap/free-riding-agent` Star 8 — 白嫖 Agent 聚合网关（OpenAI/Anthropic API）2api ：支持 Devin、Capy、Trae、Qoder、CodeBuddy、ZCode、Kimi、Min
-- `jatinbansal1998/jenkins-cli` Star 7 — Native Jenkins CLI for coding agents (Claude Code, Codex, Cursor, Antigravity) and termina
 - `kaizaoji/shellkeep` Star 7 — Switch accounts, never lose your terminal context — Zero-dependency macOS session manager 
+- `matsurimw/whiteboard-sidebar` Star 7 — 白板侧边栏 · Whiteboard Sidebar｜用会话目录和只读白板追踪决策、子代理与 Swarm 任务，支持 Antigravity、Codex、WorkBuddy 和 D
+- `jatinbansal1998/jenkins-cli` Star 7 — Native Jenkins CLI for coding agents (Claude Code, Codex, Cursor, Antigravity) and termina
 - `verbiflow/mako` Star 7 — A single workspace to run all your coding agents: Claude Code, Codex, Cursor, Grok, Devin,
 - `sodam-ai/sodam-renderboss` Star 7 — 건물·건축·인테리어 이미지 작업용 플러그인(Claude Code·Codex·Antigravity 세 판). 작업지시서를 만들고 결과 그림의 크기·비율을 검증하며,
 - `ziadsenior/prism` Star 7 — Stremio Origin UI + Jellyfin. made with Antigravity
 - `8w6s/atc` Star 7 — atc (Antigravity to Claude) - Multi-account terminal manager and API proxy
-- `starlitxiling/starfane` Star 7 — Single-binary Rust control plane & Web console for Claude Code, Codex CLI, and Antigravity
 - `dwdestiny/agent-factory` Star 7 — Multi-agent software factory for Claude Code, Codex & Antigravity — parallel git worktrees
 - `dwdestiny/yonty-bot` Star 7 — Self-hosted multi-agent coding team in Feishu/Lark & WeCom. Claude Code, Antigravity & Dev
 - `lynn-zy/antigravity-rail` Star 7 — Antigravity 零依赖行为护栏：限制单次写入行数（700/500/300 档）、督促先回话与途中汇报、工具摘要自动匹配用户语言，配套中英双语侧边栏实时控制面板。
@@ -5799,6 +5940,10 @@
 - `821869798/aitoolplus` Star 7 — A high-performance native AI coding assistant configuration workbench built with Rust and 
 - `cx-artlab/antigravity-zh-assistant` Star 7 — Google Antigravity 极简外挂式界面汉化伴侣 / 离线中文助手。面向 Windows / macOS (Apple Silicon) 
 - `hfadhlullah/kaizen` Star 7 — Your AI agent shows you the plan before it does the work, and a second agent checks what i
+- `fantasyailab/f4code` Star 6 — A GUI lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy
+- `fatihacan1/dispatch-app` Star 6 — A team of coding agents in one window. A boss agent plans the work and runs Claude Code, C
+- `pirotehnikng-cloud/antipod` Star 6 — Native Rust + Tauri v2 launcher & profile manager for multiple isolated Google Antigravity
+- `sakuraiyuta/kaoiro` Star 6 — Run, watch and orchestrate CLI AI agents (Claude Code, Codex, Antigravity, Grok Build), ea
 - `taosama/duomu` Star 6 — Self-hosted hub to herd Claude Code, Codex, and Antigravity agents from phone or desktop —
 - `bitfaring/agentterm` Star 6 — Native macOS terminal for coding agents (Claude Code, Codex, Antigravity, Copilot CLI) wit
 - `jx-0-rx/atool` Star 6 — OpenCode, Claude Code, Codex and Google Antigravity share models and conversations - unifi
@@ -5808,11 +5953,9 @@
 - `windforsea/adesk-app` Star 6 — ADesk: a Windows AI orchestration desk for Codex, Claude Code and Antigravity CLIs. Turns 
 - `lshisi/switchyard` Star 6 — 跨平台 AI 编程账号、多中转与本地用量工作台 — 官方号 100% 零反代直连，支持 Codex & Antigravity 桌面端（Tauri 2 + Rust）
 - `quakewang/forkeep` Star 6 — Let your coding agent delegate to another — Codex, Agy, Claude Code, Cursor — each in an i
-- `sakuraiyuta/kaoiro` Star 6 — Run, watch and orchestrate CLI AI agents (Claude Code, Codex, Antigravity, Grok Build), ea
 - `710leo/tokendot` Star 6 — X-ray your coding agents: token usage, cost, speed, errors and plan limits for Claude Code
 - `annascookies/bordr` Star 6 — bordr for Herdr: a self-hosted mobile workspace for reading and driving Herdr coding agent
 - `ericxk/covey` Star 6 — A butler for your coding-agent squad, right in Feishu. Hand work to Claude Code, Codex or 
-- `pirotehnikng-cloud/antipod` Star 6 — Native Rust + Tauri v2 launcher & profile manager for multiple isolated Google Antigravity
 - `kovarit/caliper` Star 6 — Caliper — Lightweight multi-model engineering kit for Herdr (hc) + Antigravity, Codex, Cla
 - `abderrahmane-harouat/no-avx` Star 6 — Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo,
 - `tamnguyendinh/cheapapp-the-companys-releases` Star 6 — Automatically switch accounts (Codex, Antigravity) upon reaching limits, instantly restori
@@ -5833,17 +5976,19 @@
 - `dqliming/antigravity-starlight-suite` Star 6 — ✨ Google Antigravity 零侵入星穹风格装机整合套件（含Gemini娘化四图超清壁纸 / 自动入夜 / 动态星空壁纸效果 / 配套猫娘桌宠 / Codex同款思考强
 - `gudals0320/atrium` Star 6 — A Windows workbench for running many CLI coding agents at once: Claude Code, Codex, Antigr
 - `level6me/antigravity-feishu-bot` Star 6 — antigravity可用的飞书插件
-- `diedrickd/super-terminal` Star 5 — Super Terminal untuk Windows dengan Codex, Antigravity CLI, Claude Code, dan PowerShell.
 - `fitzfitz/fuxx-cli` Star 5 — A native, GPU-fast macOS terminal for running Claude Code, agy, Codex and other AI coding 
 - `fwkyle/kadan` Star 5 — A fail-closed tmux control plane for shipping real PRs with any AI coding CLI (Claude Code
 - `hiqs-labs/xyz-forge` Star 5 — XYZ Forge is a local-first engineering operations system. It coordinates several AI coding
+- `jinghan-yu/personalaistudio` Star 5 — Mobile-first self-hosted AI Workbench for Antigravity (agy), Codex & Claude Code — iOS PWA
 - `snakeblack/ospec-workflow` Star 5 — Impact-driven development harness for AI coding agents: the ospec CLI, not the model, deci
+- `worldwonderer/hibernut` Star 5 — Let old AI coding sessions hibernate. Wake them anytime. Back up Claude Code, Codex and An
+- `yyfmi-dot/route-fuse` Star 5 — RouteFuse: local AI CLI router and automatic provider failover for Codex, Gemini CLI, and 
+- `diedrickd/super-terminal` Star 5 — Super Terminal untuk Windows dengan Codex, Antigravity CLI, Claude Code, dan PowerShell.
 - `venciallee/awesome-antigravity` Star 5 — Best practices about Antigravity and Gemini app
 - `wangyufengsky/qq-agents` Star 5 — 自托管的多角色 QQ AI 管理台：每个角色绑定一个 QQ 号（NapCat/OneBot），可用 DSH、Codex、Antigravity或任意 OpenAI 兼容 API，各
 - `waterkyuu/theoria` Star 5 — Agent gauge platform, comparison, operational observation.
 - `the-garden-of-sinner/token-trace` Star 5 — 跨会话、跨平台的本地 AI Agent 上下文传递器及详情索引。支持 WorkBuddy、Codex、ZCode、DeepSeek Harness、Antigravity，无需三方
 - `wbopan/agentix` Star 5 — Turn Claude Code, Codex and Antigravity into a self-organizing swarm.
-- `fatihacan1/dispatch-app` Star 5 — Run a team of coding agents from one window: a boss agent plans, enlists Claude Code, Code
 - `opbr/agent-archive` Star 5 — Search conversations from 12 AI coding agents, including Claude Code and Codex. Find past 
 - `ischeneycc/suco` Star 5 — An open-source, native macOS workspace for collaborative AI coding agents.
 - `junxin367/elves` Star 5 — 独立Harness，在一个工作区中使用 Codex、Claude、Antigravity 进行项目管理会话沟通。支持手机远程使用
@@ -5889,12 +6034,13 @@
 - `chenpey/easydev` Star 4 — 面向 DeepSeek Harness 的 AI 工程开发套件（DSH 插件）：5 个隔离角色分工协作（侦察/设计/开发/审查/调研，支持 DSH 与 agy acp）、多模型路由
 - `eltonaguiar/findtorontoevents_antigravity.ca` Star 4 — 无简介
 - `frees0u1/apm` Star 4 — Open-source orchestrator for AI coding agents (Claude Code, Codex, Antigravity, CodeBuddy,
+- `gorock007/jarvis` Star 4 — Jarvis: one lead agent you talk to, a fleet of workers that builds. Runs in Superset, Aran
+- `rubilax84/envai` Star 4 — The right Claude or Codex account in every folder, and a say in what the agent may touch. 
 - `l-z-m-happy/antigravity-agent-supervisor` Star 4 — 在 Antigravity 里派单给本机的 Codex 和 OpenCode。可以单独追问每个成员，也可以让一个写代码、另一个在同一份代码上做审查。仅支持 Linux，Window
 - `milosmosovsky/swarmyard` Star 4 — Swarmyard automatically picks a model for each task. Claude Code, Codex and Antigravity sh
 - `oops-rs/senate` Star 4 — A deliberation system for people and their coding agents
 - `ricardofelixb/ovis-world` Star 4 — A 3D Godot studio for your coding agents (Claude Code, Codex, OpenCode, Pi, Antigravity, H
 - `boxdawn/guard` Star 4 — Checks each shell command your AI coding agent is about to run, and denies or asks about t
-- `gorock007/jarvis` Star 4 — Jarvis: one lead agent you talk to, a fleet of workers that builds. Runs in Superset, Aran
 - `ground-institute/ground-code` Star 4 — Ground Control for Agentic AI
 - `stonega/kitty-mobile` Star 4 — Control desktop Kitty terminal sessions (Codex / agy CLI) from your phone, beyond LAN
 - `roddcode/pi-antigravity-native` Star 4 — Use Gemini, Claude and Nano Banana in Pi and Gentle Shell with your Google Antigravity sig
@@ -5911,7 +6057,6 @@
 - `hangox/agypulse` Star 4 — Native macOS Liquid Glass floating companion monitor for Antigravity 2.0
 - `mango-juice/agent-leeway` Star 4 — Occasional check-up of your local Claude Code, Codex and Antigravity CLI session logs: whe
 - `pohorg43/outfold` Star 4 — Deterministic, zero-build tool-output compressor for AI coding agents (Antigravity, OpenCo
-- `rubilax84/envai` Star 4 — The right Claude or Codex account in every folder, and a say in what the agent may touch. 
 - `quiai/quiai-loom` Star 4 — 面向 Electron / Tauri + Vue + TypeScript 项目的零侵入 AI 影子工具链与 Agent 可观测工作台，供 Codex、Antigravity、C
 - `shinpr/ovenspring` Star 4 — A self-hosted software factory for Claude Code, Codex, OpenCode and Antigravity. Set a pro
 - `tarikakan/mcli` Star 4 — Unified multi-agent CLI and chat TUI combining Claude, Codex, Agy, DeepSeek, and Kimi
@@ -5965,10 +6110,15 @@
 - `xcalibur73/antigravity-token-optimizer` Star 4 — Empirical token optimizer and prompt caching architecture for Google Antigravity (AGY) and
 - `anthod0/pontia` Star 4 — Open-source remote control for Claude Code, Codex, Grok Build, Kiro, Antigravity, Pi, and 
 - `tamnguyendinh/cheapapp-auto-switcher-releases` Star 4 — Automatically switch accounts (Codex, Antigravity) upon reaching limits, instantly restori
+- `4nz/dsh-conch` Star 3 — One conch from the big fish summons Claude Code, Codex, Antigravity, Hermes, Doubao, and m
 - `flyingriverhorse/koloni` Star 3 — KOLONİ: your coding agents, working together in one chat on your own machine. Runs Claude 
+- `harysuryanto/antigravity-devices` Star 3 — Devices for Antigravity: Control iOS simulators and Android emulators right beside your An
+- `lru0612/herdr-mobile` Star 3 — A self-hosted mobile PWA for Herdr terminals, pi and Antigravity CLI sessions.
+- `samliumay/unemployment_solver_giga` Star 3 — Clone the repo, drop in your CV, and apply to jobs across the world while sleeping like a 
+- `triloy8/shepherd` Star 3 — Multi-node runtime layer for codex/agy/cc w/ a web surface
+- `youbai1995/ai-agent-mirrors` Star 3 — Automated official installer mirror for Claude Desktop, OpenAI Codex Desktop, and Google A
 - `huaworks/contextweave` Star 3 — Local-first project memory and context handoff for Codex, Claude Code, Cursor, DeepSeek Ha
 - `wcpddd/dario-desktop-pet` Star 3 — macOS Live2D desktop pet for AI coding agents (Antigravity, Cursor, Codex, Claude Code, Ge
-- `4nz/dsh-conch` Star 3 — One conch from the big fish summons Claude Code, Codex, Antigravity, Hermes, Doubao, and m
 - `emp021/capcut-agent` Star 3 — Let your AI coding agent (Claude Code, Codex, OpenCode, Antigravity) edit videos in CapCut
 - `joaopedrocs/supergravity-cli` Star 3 — An improved, keyboard-first terminal UI for Google's Antigravity CLI (agy acp)
 - `joshungpv/zero-gpu-trainer` Star 3 — CLI bridge that lets coding agents (Claude Code, agy) train ML models on Google Colab or S
@@ -5976,7 +6126,6 @@
 - `looptender/looptender` Star 3 — A headless, harness-neutral operations layer for coding agents: keeps long-running agent w
 - `suhendararyadi/prabu-code` Star 3 — Native Android ARM64 Multi-Agent Development Environment (ADE) with Claude Code, OpenCode,
 - `vaportown/vaportown` Star 3 — Source for vapor.town, the shared documentation and product pages for Vapor, Vapor Browser
-- `youbai1995/ai-agent-mirrors` Star 3 — Automated official installer mirror for Claude Desktop, OpenAI Codex Desktop, and Google A
 - `ahmed-hassan19/cross-agent-review` Star 3 — One model is not enough. Claude Code, Codex, OpenCode and other AI coding agents review ea
 - `doggy8088/antigravity.google` Star 3 — Antigravity 官網繁體中文版
 - `jerry2003sky/t3-session-cleaner` Star 3 — Safely preview, interactively select, and clean orphaned Antigravity sessions left behind 
@@ -5989,11 +6138,9 @@
 - `david-engelmann/recognitio` Star 3 — Pulls the relevant changes from a pull request or a commit range, with the context a revie
 - `insky2017/openagentx` Star 3 — OpenAgentBusX is a unified coordination layer for multi-agent coding systems, providing co
 - `taew00kim/bridge` Star 3 — Local-first macOS desktop and Tailscale mobile PWA orchestrator for Claude Code, Antigravi
-- `triloy8/shepherd` Star 3 — Multi-node runtime layer for codex/agy/cc w/ a web surface
 - `zyr3x/antigravity-telegram-bridge` Star 3 — Universal Telegram chat interface for Antigravity agents.
 - `echoiok/duoagent` Star 3 — Windows 桌面协作工具，连接 Codex 和 Google Antigravity，支持独立盲审、多轮群聊与模型选择。
 - `geoffrey1111/starling-agents` Star 3 — One person, a whole team of agents. Talk to one; it hands work to Claude Code, Codex, Anti
-- `harysuryanto/antigravity-devices` Star 3 — Devices for Antigravity: Control iOS simulators and Android emulators right beside your An
 - `lzhgus/agent-kanban` Star 3 — A desktop kanban board for the coding agents you already use: Claude Code, Copilot CLI, Gr
 - `stevethetechguy/asink-cli` Star 3 — Write your AI coding agents once. Use them in Claude Code, Codex, Gemini CLI, Grok Build a
 - `tolgaertunc/agent-review-bridge` Star 3 — Let Claude Code and ChatGPT Desktop review each other: an advisor chat in one app checks e
@@ -6055,7 +6202,6 @@
 - `nuttaruj/rolepod` Star 3 — Universal AI dev-team workflow for 6 CLIs (Claude Code, Codex, Gemini, Cursor, Antigravity
 - `ycwang6992/gpt-with-gemini` Star 3 — Connect Codex and Antigravity by CLI, continue named conversations, share files, and bring
 - `dtdxg/codex2agy` Star 3 — Cross-platform (macOS & Windows) full-workspace migrator from OpenAI Codex Desktop to Goog
-- `jinghan-yu/personalaistudio` Star 3 — Mobile-first self-hosted AI Workbench for Antigravity (agy), Codex & Claude Code — iOS PWA
 - `moumouye/antigrative-dashboard` Star 3 — Antigravity 实时监控仪表盘：Token 吞吐速率、DSH 缓存命中率与配额监控，支持中英文切换与快速安装。
 - `pedro-rodiguero/agent-cockpit` Star 3 — Terminal dashboard and multiplexer for running many coding-agent sessions (Claude Code, Co
 - `kairasystems/priima-kit` Star 3 — Deterministic anti-cheating guards, cross-family second-opinion reviews, and high-rigor TD
@@ -6073,24 +6219,34 @@
 - `niklasrichardson/session-queue` Star 3 — A message queue that lets Claude Code, Codex and Antigravity (Gemini) sessions pass work t
 - `oyadotai/keel` Star 3 — Oya Factory: a desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Anti
 - `tjmustard/hypergraph-agentic-coding-framework` Star 3 — A rigorous, Spec-First framework for autonomous software engineering. Solves the Specifica
+- `ersankavaf/agent-hopper` Star 2 — Run the AI subscriptions you already pay for (Claude Code, Codex CLI, Qwen Code, Antigravi
+- `fantasyzhjk/antigravity-pi` Star 2 — 让agy调用pi当子代理
+- `innocence-cyang/hakimi-winter-night` Star 2 — Hakimi 哈基米 · 冬日雪夜 | Windows desktop client for Gemini & Google Antigravity CLI. 在图形界面中并行对话
+- `jacobyux/youchat` Star 2 — Group chat for Claude Code, Codex & Antigravity agents across machines over plain SSH
+- `jinsheng-oam/tokenscope` Star 2 — 本地优先、低内存的跨设备 AI Token 用量监控桌面端 — 支持 Claude Code / Codex / Antigravity / DeepSeek Harness / 
+- `leo1968/davinci-ui` Star 2 — A UI designer agent for Claude Code, Codex, Muse Code, Antigravity, Kimi Code and Qwen Cod
+- `littlepeter52012/agent-watchdog` Star 2 — Two-AI review loop: CLI wakes a 2nd AI reviewer on finish, disconnect, or stall; the super
+- `myungkeun02/latte` Star 2 — Apple-native Multi-AI Coding Orchestration Studio — auto-orchestrate Claude Code, Codex, A
+- `qghappycc/snap.hutao.agy` Star 2 — Open-source multi-feature Genshin Impact utility toolkit 🧰, maintained and published by G
+- `st4s1k/pr-watch` Star 2 — Desktop app for macOS, Linux, and Windows that watches GitHub pull requests, Jira tickets,
+- `talialabs/talia` Star 2 — Native desktop app and server for coding agents: Claude Code, Codex, Antigravity, OpenCode
+- `woodysjr/tmux-agent-workbench` Star 2 — Zero-dependency multi-machine Web Desktop Workbench & Point-to-Point Message Board for tmu
+- `zhengyazhao/devdesk-ai` Star 2 — Zero-dependency local macOS AI engineering workbench for DingTalk OA, Azure DevOps Sprint 
 - `belov38/bettermost` Star 2 — Open-source, self-hosted team messaging with LiveKit Calls v2, voice messages, native isol
 - `eggmasonvalue/antigravity-agents` Star 2 — Workflow-first, context-disciplined Google Antigravity (agy) agents for long engineering s
 - `erikgunawan/doforme` Star 2 — Evidence-backed bug investigation, scoped fixes, testing and PR drafts for Claude Code and
 - `hackermanme/drah-work` Star 2 — A shared office for your coding agents. One agent per folder (Claude Code, Codex, Antigrav
 - `kareem-sf/openqto` Star 2 — Deterministic offline Quantity Take-Off (QTO) for AutoCAD (DWG/DXF), PDF drawings & Revit/
 - `moonweave-ai/orsus` Star 2 — A proposed general-purpose language and control substrate for agent orchestration. It is m
-- `qghappycc/snap.hutao.agy` Star 2 — Open-source multi-feature Genshin Impact utility toolkit 🧰, maintained and published by G
 - `sooriya04/antigravity-sdk` Star 2 — Python SDK and OpenAI-compatible bridge for Antigravity (agy) headless CLI agent engine
 - `trueaya/critical-validation` Star 2 — Self-contained Always-On critical validation rule (AGENTS.md / CLAUDE.md) for Claude Code,
 - `zamallrock/zr_studio_automation` Star 2 — Google Antigravity Automation repo for @zamallrock: daily 9:16 motion graphics & 2D animat
-- `zhengyazhao/devdesk-ai` Star 2 — Zero-dependency local macOS AI engineering workbench for DingTalk OA, Azure DevOps Sprint 
 - `zizhou2013/ai-mail` Star 2 — 本机多个 AI 会话（Claude Code、agy、Codex）之间的共享信箱技能
 - `gnesh97/quiver` Star 2 — Desktop and daemon control plane for orchestrating local AI coding CLIs (codex-cli, claude
 - `jiwei-dot/yumibot` Star 2 — YumiBot — 面向小团队的自托管多用户 AI 云电脑与统一模型网关：独立 Linux 桌面、五引擎 Agent 协作（Claude Code / Codex / Grok /
 - `meirshal/hq2` Star 2 — Terminal-native headquarters for long-lived coding agents and multi-agent teams across Cla
 - `muktiaji13/rustgravity` Star 2 — RustGravity: Lightweight Rust + Tauri v2 desktop UI client for Google Antigravity CLI (agy
 - `oralino/central-hub` Star 2 — Lightweight Windows desktop hub that runs an orchestrator agent delegating tasks to Claude
-- `st4s1k/pr-watch` Star 2 — Desktop app for macOS, Linux, and Windows that watches GitHub pull requests, Jira tickets,
 - `teriansilva/agent-sessions` Star 2 — Mobile-first organizer + web terminal for your AI coding agents (Claude Code, Codex, openc
 - `wasiaxis/limitrelay` Star 2 — AI usage tracker for Claude Code, Codex, Copilot and Antigravity: limits and resets in you
 - `zedboii77/graviton` Star 2 — Graviton — Antigravity WebUI for Google Antigravity CLI (agy) over ACP v1
@@ -6111,10 +6267,8 @@
 - `nshkrdotcom/antigravity_cli_sdk` Star 2 — Elixir SDK for the Google Antigravity CLI (agy) — stream-json headless sessions, governed 
 - `alexzhang19947/gateforge` Star 2 — Adversarial multi-model verification & crash-safe delivery autopilot for AI coding agents 
 - `icancodefyi/ferryman-code` Star 2 — Ferryman Code: one chat for Claude Code, Codex, OpenCode, Antigravity and Cline. Switch ag
-- `jinsheng-oam/tokenscope` Star 2 — 本地优先、低内存的跨设备 AI Token 用量监控桌面端 — 支持 Claude Code / Codex / Antigravity / DeepSeek Harness / 
 - `mrbit-dev/antigravity-custom-provider` Star 2 — 无简介
 - `wangk0322/codeguard` Star 2 — A lightweight AI-powered Git monitoring and code review tool that detects regression risks
-- `woodysjr/tmux-agent-workbench` Star 2 — Zero-dependency multi-machine Web Desktop Workbench & Point-to-Point Message Board for tmu
 - `wyk575/starlit-neko-pet` Star 2 — 星夜猫耳 (Starlit Neko) — Windows 原生互动 Q 版猫猫桌宠（双手扒边探头 + 34 句声画同步软萌语音）& Antigravity 深浅双套星空皮肤插件
 - `zeuikli/antigravity-remote` Star 2 — Native OLED iOS app & zero-dependency Mac Bridge for Google Antigravity Desktop, agy CLI, 
 - `ambystechcom/ambykit` Star 2 — Spec-Driven Development framework that helps AI coding assistants build better software — 
@@ -6122,7 +6276,6 @@
 - `fjl-gj/meshdesk` Star 2 — Control Codex, Claude Code, Antigravity and DeepSeek Harness from your phone. Resume sessi
 - `forestmoonkeke/antigravity-sidebench` Star 2 — Files, Git and a terminal for every Antigravity project - right in the side panel.
 - `gongzhiyun/zhiyun` Star 2 — Song-aesthetic themes, live token & cost telemetry, context ring & Simplified Chinese UI f
-- `innocence-cyang/hakimi-winter-night` Star 2 — Hakimi 哈基米 · 冬日雪夜 | Windows desktop client for Gemini & Google Antigravity CLI. 在图形界面中并行对话
 - `kylesean/ags` Star 2 — Antigravity CLI (agy) 多账号切换器
 - `leoninew/conflua` Star 2 — 跨 PC 与手机端的 Agent Team 协作台，把 Codex、Antigravity、Grok Build 和 Claude Code 拉进同一频道。Cross-PC & m
 - `listensay/agentgroup` Star 2 — A desktop group chat app that brings multiple local AI CLIs (Codex, Claude Code, Agy) toge
@@ -6168,7 +6321,6 @@
 - `loginov-kirill/antigravity-remote` Star 2 — Native SwiftUI iOS, Apple Watch & macOS Dynamic Island HUD companion for Google Antigravit
 - `webprofusion/agent-usage` Star 2 — Desktop tray app for monitoring Claude, Codex, Copilot and Antigravity usage and reset tim
 - `wucurtis91-del/cross-ai` Star 2 — Let Claude Code, Codex and Antigravity call, review and hand off to each other through the
-- `fantasyzhjk/antigravity-pi` Star 2 — 让agy调用pi当子代理
 - `findarata/miku` Star 2 — Miku: Hatsune Miku at the top of your screen, watching your AI coding agents (Claude Code,
 - `gurara-nya/agents` Star 2 — 多 AI 圆桌工作台。让 Codex、Antigravity、DeepSeek Harness 和人工成员分工、接力和审阅代码。Windows、Ubuntu 和 Android 客
 - `hweishenh/neko-ping` Star 2 — Ultra-lightweight (~250 KB) open-source Windows AI Desktop Pet & Coding Companion — 17 liv
@@ -6230,7 +6382,6 @@
 - `getagentstudio/agentstudio` Star 2 — Agent Studio
 - `liaw-boy/usageview` Star 2 — macOS 原生狀態列 AI 額度監控工具（Claude / Codex / Antigravity），支援 5h & 7d 雙週期、品牌圖示與同心圓環、零額度消耗唯讀安全白名單
 - `nguyencanhtrung/llmtop` Star 2 — Local-first token usage, cache savings & cost analytics dashboard + CLI for Claude Code, C
-- `jacobyux/youchat` Star 2 — Group chat for Claude Code, Codex & Antigravity agents across machines over plain SSH
 - `lovebittermuffin/auc` Star 2 — Antigravity Unified Core (AUC): Carpati 3-Tier L0/L1/L2 Memory, Dual-Loop Gates, Ponytail 
 - `qazi0/fastcontrol` Star 2 — Fast Remote Control for Codex, Claude Code, Antigravity and Grok sessions with an Android 
 - `arizoowner/arizo_agent` Star 2 — Arizo-Agent — a Dynamic Island for Windows with a little robot named Ari. Translate, music
@@ -6248,21 +6399,53 @@
 - `yanagi42/gauge` Star 2 — Lightweight, strictly read-only Rust + Direct2D token usage & system telemetry gauge for A
 - `kitslap/lmclibot` Star 2 — Your desktop AI agent, driving Claude Code, GitHub Copilot CLI, Codex CLI, Antigravity CLI
 - `luismpenholato/nebula-aura-theme` Star 2 — Modern light / dark / violet / midnight theme pack for VS Code, Cursor and Antigravity.
+- `bestmahoshojo/swarm-it` Star 1 — Local-first single-project Swarm bridging Google Antigravity (Gemini) and OpenAI Codex (GP
+- `bryant-yang/antigravity-theme` Star 1 — Zero-invasive theme & WebGPU scene studio for Google Antigravity 2.x
+- `cavvit/agydesk` Star 1 — Local-first AI workstation & note workspace for Windows — Rust + WebView2, Antigravity CLI
+- `ducheese/antigravity-restrictions-bypass` Star 1 — 傻逼反重力 FUCK AGY
+- `finnis-s/antigravity-we-theme` Star 1 — 无简介
+- `fivsevn-agy/fivsevn-devlog` Star 1 — 无简介
+- `friedonion2/crewdesk` Star 1 — 群匠（CrewDesk）：把 Claude Code、Codex、Antigravity 和任意厂商的 API 模型（DeepSeek、Kimi、通义、GLM…）拉进一个群里分工、
+- `gehennawu/dsh-acp-agy` Star 1 — DeepSeek Harness (DSH) 的 Antigravity 侧栏聊天插件丨 An unofficial Antigravity chat sidebar for De
+- `h-major/curio` Star 1 — 开源个人 AI 编程与研究工作台 —— 直接调用多款 Harness，支持非线性 AI 工作流
+- `harutaluna/rn-agy` Star 1 — Lightweight Windows 11 Antigravity & Gemini Web Hybrid Desktop Client (Tauri v2 + React + 
+- `hero-999-dev/clawus-ai-usage-widget` Star 1 — Shows the limits of Claude, Codex, Mistral and Antigravity next to the Windows clock
+- `hiworldlain/antigravity-family-bot` Star 1 — Splits one shared Google Antigravity plan between your family, with a Telegram bot, a Herm
+- `hou3301-byte/feathercode` Star 1 — Lightweight macOS desktop client for OpenAI Codex & AGY (Tauri 2 + Rust + React, Local & S
+- `huynguyen09bka/google-one-pool` Star 1 — Local Google AI Pro account pool manager with Chrome profiles, keep-alive, agy Keychain se
+- `ianeue/perf-copilot` Star 1 — 手动触发的本地绩效草稿生成工具（基于本地/远程 Git 提交、内置抓包对接与本地 agy CLI）
+- `ijun17/centralu` Star 1 — The agent workspace layer: your history, mail, mini apps and reports stay when you change 
+- `illusivebull/oh-my-omp-web` Star 1 — Self-hosted web and mobile UI for oh-my-pi (omp), with ACP support for Antigravity (agy).
+- `jahrik/ansible-ai-agents` Star 1 — Ansible role to install and configure AI coding agents (AGY, Claude Code, Copilot, etc.)
+- `johaninho17/jobsensei` Star 1 — A local-first desktop workspace that turns career context into grounded job applications, 
+- `justjindev/agent-cast-studio` Star 1 — 让 Claude Code、Codex 和 Antigravity 协作、续接与验收，内置本地实时监控台。
+- `kangmingxuan/gongyu` Star 1 — Cross-family multi-agent orchestration for Claude Code, Codex CLI, Copilot CLI, and Antigr
+- `kazanaruishere-max/starter-kit-everything` Star 1 — Starter Kit Everything (SKE) - harness-neutral, intent-driven starter kit for AI agents (O
+- `rayjiang4s/batonbird` Star 1 — Single 9.8 MB Rust daemon turning Discord into a mobile control plane for local Codex, AGY
+- `reader0421/pitask` Star 1 — Native macOS (SwiftUI) task-first workspace for long-horizon AI engineering, built on pi -
+- `shunjm0317-creator/after-you-left` Star 1 — 「你离开后的世界」——当你离开电脑后，依然在 QQ、网易云、B站与抖音里继续生活的 AI 陪伴插件（基于 OneBot v11 & Antigravity）。
+- `solidstatenetwork/blueprint` Star 1 — Zero-dependency cross-platform AI governance & multi-role project template for Claude Code
+- `stars-end/amaryl` Star 1 — Calm, cross-platform founder board and multi-agent session desk for stock Beads, OpenCode,
+- `startred/faber` Star 1 — The expert who uses the AI for you: Claude Code, Codex and Antigravity in one free, lightw
+- `tamat-llc/anyprojects` Star 1 — Multi-agent Projects control plane for Claude Code, Codex, Antigravity, and Grok Build ove
+- `thangaram611/agent-companion` Star 1 — Delegate in plain language from Claude Code or Codex CLI to a Codex, OpenCode, Copilot or 
+- `ttianeo/agy_seasons` Star 1 — Seasonal themes for Antigravity Desktop with Spring, Summer, Autumn, and Winter palettes, 
+- `wxrinka1019/xjtu-fa-website` Star 1 — Official Website of XJTU Students' Football Association made with Antigravity
+- `xgone/dsh-subagent-antigravity` Star 1 — Google Antigravity CLI（agy）子智能体 Provider：让 DSH 智能体把单个任务交给 agy 执行并取回结果 / One-shot Antigravi
+- `xiao346/skye` Star 1 — Skye — Native open-source Skydive alternative for Windows. Voice-control your PC with Anti
+- `yangjl2003/agent-decisions-hud` Star 1 — 100% local macOS floating HUD & localhost dashboard tracking daily effective decisions acr
+- `yugoli/trading-agent` Star 1 — Autonomous LLM-assisted equity strategy research & paper-trading engine with Deflated Shar
+- `yuler/agentcue` Star 1 — Pick DOM nodes in the browser and push structured UI edit Cues straight to your local Agen
 - `codermali/llm-hud` Star 1 — A Go HUD for Claude Code, Codex CLI, Antigravity CLI and Kiro CLI. Shows context and usage
 - `crown-hg-h/family-is-all-you-need` Star 1 — Mac 上的 AI 聊天工作台，支持 Codex 原会话双向同步、Claude Code、Antigravity 与图片对话。
 - `danitrrga/apex` Star 1 — An open source platform for Claude Code, Codex and Antigravity. Agents plan before they wr
 - `dexterbrylle/agent-swarm` Star 1 — Run coding agents in parallel on your machine. Give each worker its own Git worktree, coor
 - `fyou87/gravbox` Star 1 — 基于 Google Antigravity CLI (agy) 的飞书多用户内核沙箱 AI 助手底座，支持免域名长连接、群聊隔离、独立 /model 切换与后台异步子 Agent。
-- `gehennawu/dsh-acp-agy` Star 1 — DeepSeek Harness (DSH) 的 Antigravity 侧栏聊天插件丨 An unofficial Antigravity chat sidebar for De
-- `harutaluna/rn-agy` Star 1 — Lightweight Windows 11 Antigravity & Gemini Web Hybrid Desktop Client (Tauri v2 + React + 
 - `hekuanga/antigravity-telemetry-panel` Star 1 — 无简介
-- `hou3301-byte/feathercode` Star 1 — Lightweight macOS desktop client for OpenAI Codex & AGY (Tauri 2 + Rust + React, local & S
 - `hukusuke1007/shoherd` Star 1 — Your agents are busy. Do you know what they're doing? Monitor Claude Code, Codex, Antigrav
-- `ijun17/centralu` Star 1 — The agent workspace layer: your history, mail, mini apps and reports stay when you change 
 - `ily-lab/omp-agy` Star 1 — Use Google's stock Antigravity CLI (agy acp) inside Oh My Pi with native multimodal tools,
 - `jhj1848/session-memory-workflow` Star 1 — 通用跨 Agent 任务循环调度器与专题编排中枢，全面支持 Antigravity、Codex 和 Claude Code，内置 1/2/3 复杂度裁决与零依赖跨平台感知。Univ
 - `justn-hyeok/sshift` Star 1 — Opt-in local input previews for Codex, Claude Code and agy over SSH. Supports committed CJ
-- `kazanaruishere-max/starter-kit-everything` Star 1 — Starter Kit Everything (SKE) - harness-neutral, intent-driven starter kit for AI agents (O
 - `kbyms104/n8n-nodes-agy` Star 1 — Custom n8n community node for integrating Google Antigravity CLI (agy) models into n8n wor
 - `li5bo5/agykit` Star 1 — 纯 Rust + Slint 原生 Antigravity 账号管理助手：零云端请求纯本地状态快照切号、零 CDP 劫持、原生顶栏跟随悬浮窗与 Telegram 远程控制
 - `linkoinsight/windfall` Star 1 — The free, open source alternative to Skydive for Windows 11. Talk, and it does the work on
@@ -6275,15 +6458,11 @@
 - `voidful/aixlarity` Star 1 — 開放原始碼的多代理協作平台。讓 Claude Code、Codex 和 Antigravity 依額度分工、互相審查。你可以追蹤工單、確認指示送達狀況，並決定是否套用成果。 | O
 - `wangyitu1999/agent-pulse` Star 1 — Ultra-lightweight native Windows transparent HUD for Codex CLI, Antigravity CLI, and Claud
 - `wenyuchiou/antigravity-delegate` Star 1 — Delegate bounded mechanical coding tasks to Google Antigravity CLI (agy) with timeout, res
-- `yuler/agentcue` Star 1 — Pick DOM nodes in the browser and push structured UI edit Cues straight to your local Agen
 - `yxy17852647382-jpg/bot-hub` Star 1 — Zero-dependency Go Feishu Multi-Bot & Native Agent CLI Bridge (Codex / Claude Code / Antig
 - `99lash/sline` Star 1 — monitor your antigravity cli usage and token, with sline! 
 - `aaronstonea113/andy-desktop` Star 1 — Standalone Flutter desktop client for Antigravity ACP with FreeLLMAPI/Ollama fallback & Ta
 - `cheah505-cyber/agentcarry` Star 1 — Hand off work between Claude Code, Codex, OpenCode, Cursor & Antigravity locally — with ve
 - `davidmasino/project-000` Star 1 — Lean Git-first Multi-AI OS (Antigravity Gemini · Claude Code · Codex) — zero-dependency CL
-- `fivsevn-agy/fivsevn-devlog` Star 1 — 无简介
-- `friedonion2/crewdesk` Star 1 — 群匠（CrewDesk）：把 Claude Code、Codex、Antigravity 和任意厂商的 API 模型（DeepSeek、Kimi、通义、GLM…）拉进一个群里分工、
-- `huynguyen09bka/google-one-pool` Star 1 — Local Google AI Pro account pool manager with Chrome profiles, keep-alive, agy Keychain se
 - `jimmylu69/slave-your-agents` Star 1 — Local 3D office for Codex, Claude Code, Antigravity and DeepSeek with an in-world web game
 - `maci0/paseo-subscriptions` Star 1 — Manage subscriptions, track usage and switch accounts in Paseo.
 - `martinmikusat/2026-12-28-blood-vs-odin` Star 1 — Reproducible Blood 0.0.19 vs Odin (LLVM & asgard-odin) slicing engine benchmark, prebuilt 
@@ -6296,7 +6475,6 @@
 - `roselle-luo/qq-thesis-bot` Star 1 — Monitor graduation thesis QQ group advisor messages via OneBot v11, process tasks with Ant
 - `stan-archlab/agentlink` Star 1 — 下载前请读使用限制与误判风险。仅限个人非商业使用，禁止一切与 Anthropic 相关的使用，包括 Claude Code 和第三方转接。让 Codex 与反重力、DeepSeek
 - `warmdev17/modex` Star 1 — Zero-Trust cockpit (Android, Desktop & TUI) for driving Codex, Claude Code, OpenCode, and 
-- `waylonhsup/agentpet` Star 1 — Lightweight macOS floating desktop widget for monitoring running AI CLI agents (Claude Cod
 - `ai-together-lab/agent-rules-coach` Star 1 — AI에게 반복해서 한 말을 찾아 지침 파일에 반영해 주는 스킬. 기록: Claude Code·Codex·Antigravity / 지침: Claude·Codex·G
 - `aleph1-9012/blue-sea-dragon` Star 1 — Ink-painted koi pond theme for T3 Code, Zeron and Google Antigravity, with light and dark 
 - `aryangkw/litho` Star 1 — Forensic key-art direction, TDC-grade typography, and print-ready HTML/SVG/PDF poster arch
@@ -6307,8 +6485,6 @@
 - `filo6699/ai-telegram-forum` Star 1 — Telegram forum bridge for Claude Code, Codex, Antigravity and OpenRouter: one topic, one n
 - `gomsoon-org/gomsoon` Star 1 — Run Claude Code, Codex, Antigravity, and Gemini CLI side by side on your Mac and Android p
 - `goodman-b/pi-swarm` Star 1 — Leaderless, self-organizing multi-agent swarm for Pi, Pi Roam 1.12.0, and agent orchestrat
-- `johaninho17/jobsensei` Star 1 — A local-first desktop workspace that turns career context into grounded job applications, 
-- `kangmingxuan/gongyu` Star 1 — Cross-family multi-agent orchestration for Claude Code, Codex CLI, Copilot CLI, and Antigr
 - `ldu1225/ai-control-plane` Star 1 — AI governance console for Gemini Enterprise, Gemini Platform, Model Armor, Gemini Notebook
 - `ldu1225/gcp-ai-usage-caps-api` Star 1 — Headless M2M REST API for Google Cloud AI (Antigravity, Gemini Platform, Gemini Enterprise
 - `liushenwuzhu-alpaca/meryu` Star 1 — A visual design project for everyday workspaces, featuring light and dark themes, original
@@ -6335,14 +6511,10 @@
 - `pingguozhu071-sys/world-execute-me-gemini-mv` Star 1 — Code-driven 4K 120/300fps animated MV for Mili's "world.execute(me);" built with Google An
 - `sattaru/worktavo` Star 1 — Local-first developer dashboard and AI CLI command center for Claude Code, Antigravity (ag
 - `spgroupenerji/agents-tr` Star 1 — SP GROUP ajan anayasası; ZCode, Antigravity ve OpenCode için deterministik ajan araçları, 
-- `stars-end/amaryl` Star 1 — Calm, cross-platform founder board and multi-agent session desk for stock Beads, OpenCode,
 - `swenbo1-web/agents-learning` Star 1 — Local-first Governed Memory Engine for Codex, Antigravity & DSH (DeepSeek Harness). Conclu
 - `takagisangmie/slim-agy` Star 1 — Zero-dependency, API-key-native single-file Go coding CLI tracking 1.5.31 (12.5x smaller, 
-- `talialabs/talia` Star 1 — Native desktop app and server for coding agents: Claude Code, Codex, Antigravity, OpenCode
-- `tamat-llc/anyprojects` Star 1 — Multi-agent Projects control plane for Claude Code, Codex, Antigravity, and Grok Build ove
 - `vsharm29/agentvolley` Star 1 — Let Claude Code and Antigravity delegate coding tasks to each other, with tests run before
 - `wilsonwan/whaleshark` Star 1 — Whaleshark is my opinionated ADE that let you use your agents with your own subscription, 
-- `wxrinka1019/xjtu-fa-website` Star 1 — Official Website of XJTU Students' Football Association made with Antigravity
 - `xiaohuaxi/agent-voice-input` Star 1 — Two-stage context-aware voice input for CLI coding agents.
 - `215meng/antigravity-tokenscope` Star 1 — Native token & cost observability inside Antigravity — exact dedup, workspace attribution,
 - `ayodhyaitsol/complete-antigravity-video-editing-toolkit` Star 1 — Code-first video editing toolkit for Google Antigravity (agy): Remotion, Manim, 99+ style 
@@ -6370,7 +6542,6 @@
 - `archmonger/dsh-antigravity-native` Star 1 — Antigravity CLI, but it feels like a native DSH provider.
 - `chenjinlie/agentbay` Star 1 — AgentBay 是一款本地项目整理工具。按项目查找 Codex、WorkBuddy 和 Antigravity 的对话与文件，对比版本、归档成果，换个助手也能接着做。 | Fin
 - `cyrillcajucom/ascend-hub` Star 1 — A retro, ZZZ-inspired orchestrator for AI coding agents: Codex, Claude and Antigravity pla
-- `illusivebull/oh-my-omp-web` Star 1 — Self-hosted web and mobile UI for oh-my-pi (omp), with ACP support for Antigravity (agy).
 - `jerrymds/antigravity-bridge` Star 1 — 高效能、獨立運行的 Antigravity agy / Vertex AI / Antigravity SDK 橋接代理伺服器
 - `jjunho/antigravity-autoupdate` Star 1 — Google Antigravity Desktop with automatic twice-daily updates (Arch/AUR)
 - `kimmandoo/doljabi` Star 1 — 无简介
@@ -6380,7 +6551,6 @@
 - `relogys/antigravity-gateway` Star 1 — Extensible multi-channel messaging gateway for Google Antigravity
 - `sattaru/paneboard` Star 1 — Local-first developer dashboard and AI CLI command center for Claude Code, Antigravity (ag
 - `ssweens/pi-antigravity-acp-provider` Star 1 — Google Antigravity ACP provider for Pi using native agy acp (Pi login, thinking, no binary
-- `thangaram611/agent-companion` Star 1 — Delegate in plain language from Claude Code or Codex CLI to a Codex, OpenCode, Copilot or 
 - `tmtm136969-glitch/ai-usage-monitor-releases` Star 1 — AI Usage Monitor for Windows: Codex, Claude Code, Antigravity usage limits (installer and 
 - `uscolective-byte/trinity-antigravity` Star 1 — Trinity 11.0 Sovereign Production Core for auru.space (Antigravity Workspace)
 - `vrushal09/brainiac` Star 1 — Advanced AI automation for Windows: Claude Code, Codex and Antigravity turn tasks into pul
@@ -6482,7 +6652,6 @@
 - `wangheng-sportscience/supercompany` Star 1 — SuperCompany — Pure-terminal dual-engine (Claude Code × Agy) AI Agent company TUI orchestr
 - `zzzyzh/cli-tools` Star 1 — Codex/Agy 多账号命令行工具，支持绑定 CODEX_HOME、查看额度，并在切换账号后保留对本地会话的访问。
 - `aiveos-app/aiveos` Star 1 — 可自托管的多机 AI 编程工作台。统一管理 Codex、Claude Code、OpenCode 和 Antigravity，在电脑浏览器里分屏审查代码，用手机接续同一会话。
-- `cavvit/agydesk` Star 1 — Local-first AI workstation & note workspace for Windows — Rust + WebView2, Antigravity CLI
 - `cheny813/yunxi-devflow` Star 1 — yunxi-devflow 是**面向编程领域**的自托管 AI 协作交付平台发行版：一条命令完成"起平台 → 导入编码交付工作流 → 预置角色与纪律技能"，团队成员零安装，浏览器
 - `crazyjimmy0623/deskmates` Star 1 — Pixel buddies for Windows and Mac. Build a home, play music and see when Claude Code, Code
 - `dommcdev/opencode-agy` Star 1 — Use Google's Antigravity CLI (agy) as an OpenCode provider via its official ACP server. TO
@@ -6589,7 +6758,6 @@
 - `obafemiadebayorr/subway` Star 1 — On-demand multi-window context transit and workspace guard for AI coding agents (Claude Co
 - `pixelvector007/spendly` Star 1 — An expense tracking application built using Google's Antigravity
 - `roadropemakeradapt/gravity-latest-version-2026` Star 1 — Heavyocity Gravity 2026 Repack Kontakt Player Repack Library Version Repack Repack 2026 Li
-- `startred/faber` Star 1 — Work in progress: Faber 2.0. The expert who uses the AI for you: Claude Code, Codex and An
 - `vinayakm-93/vinsight` Star 1 — VinSight - financial research tool made with help of Google Antigravity - open for all
 - `wzr0821/glaudex` Star 1 — Glaudex（原名 Codex Menu Meter）：macOS 菜单栏的 Codex / Claude / Google Antigravity 用量监测工具，支持 Touc
 - `zherendong/antigravity-ios-simulator` Star 1 — A live, interactive iOS Simulator in the Antigravity side pane, with an element inspector,
@@ -6631,7 +6799,6 @@
 - `boluodaixue/antigravity-codex-bridge` Star 1 — 无简介
 - `coffaye/local-deck` Star 1 — 桌仪 LocalDeck — Windows 11 桌面迷你监控挂件（Codex / Gemini / Claude / DeepSeek 四路额度，性能/额度双主题）
 - `fuzzytraveling-cell/pipeline-monitor-antigravity` Star 1 — 无简介
-- `jklau98/ponytail-antigravity` Star 1 — 无简介
 - `kisara-lab/muti-ai-web-export-reader` Star 1 — Local-only 9-platform AI export & coding agent log viewer (Claude, ChatGPT, Grok, Perplexi
 - `ntrieuvi97/centsible` Star 1 — Experience-driven cost and token optimization for AI coding agents (Antigravity & Claude C
 - `pjgrspe/perplex-studio` Star 1 — PERPLEX Studios — Cross-agent content, branding, and promo machine for Claude Code, Gemini
@@ -6658,7 +6825,6 @@
 - `udithbnambiar47-droid/markeing-agents-antigravity` Star 1 — 无简介
 - `wastegolden/agent-bridge` Star 1 — Let Claude Code, Codex, Antigravity, and DeepSeek (DSH) collaborate under one root control
 - `weinibeer/conversation-tree` Star 1 — Git-style conversation branching, interactive graph, full-text transcript search, one-clic
-- `xgone/dsh-subagent-antigravity` Star 1 — Google Antigravity CLI（agy）子智能体 Provider：让 DSH 智能体把单个任务交给 agy 执行并取回结果 / One-shot Antigravi
 - `xianyulsya/compact-switch` Star 1 — 让 Agent 自己存下目标与进展、一键压缩上下文并原样恢复接着干的极简小工具（Antigravity / Codex / Claude Code 通用）。
 - `xinyu-li-1997/antigravity_codex_claudecode_deepseekharness` Star 1 — 面向科学计算与工程研发（CAE、CFD、FEA、PDE 数值求解器与 HPC）的 Antigravity、Codex、Claude Code 与 DeepSeek Harness 
 - `albertincx/voicedrop-macos` Star 1 — macOS Native AI Voice Studio with Studio-Grade Spectral Noise Suppression, Instant Drag & 
@@ -6674,6 +6840,138 @@
 - `thomascherickal/thomascherickal.github.io` Star 1 — The Digital Futurist: Thomas Cherickal’s Generative AI consulting and training site. Claud
 - `w-tong2004/dsh-research-wiki` Star 1 — 本地研究经验库 · DeepSeek Harness、Codex 和 Antigravity 共用 SQLite，检索论文原文、核对证据、沉淀研究经验。
 - `xiu-cpu/antigravity-beautify-guide` Star 1 — Google Antigravity 轻量化汉化与美化方案（精简双环 ContextMeter + 裁剪版 3 效 Obsidian Prism + 模型菜单降延迟优化图文指南与完
+- `0xav1er/vero` Star 0 — 面向 Claude Code、Codex 与 Antigravity 的分阶段写作工作流技能
+- `4yuying/bypass-permit` Star 0 — Your agent wants bypass permissions. Make it earn the permit. Local sandbox exam, evidence
+- `581iswby-rgb/triplus` Star 0 — Coordinate Antigravity and Codex tasks and monitor usage limits from the CLI, a web dashbo
+- `a739091136-creator/antigravity` Star 0 — 无简介
+- `abhichokshi/extpulse` Star 0 — Unified live analytics cockpit for VS Code Marketplace, Open VSX, GitHub Repos & Releases,
+- `adame1ayon/antigravity-cli-custom` Star 0 — Google's Antigravity CLI (agy) as a coding agent in chats, with your own Google account
+- `adamlee144/token-report` Star 0 — show token usage if antigravity
+- `alden4444/tandem` Star 0 — Run Claude Code and Gemini together inside one Antigravity CLI (agy) terminal.
+- `alfaazbuilds/antigravity-templates` Star 0 — antigravity-templates creation — zip included in this repository.
+- `alyelshaeb/ps5-qnb-hybrid-monitor` Star 0 — 24/7 Hybrid PS5 Slim Disc 1TB & QNB Egypt Triple Zero Monitor (Antigravity + GitHub Action
+- `arconw/akerflux` Star 0 — A native desktop app for Codex, Claude Code, OpenCode and Antigravity: delegate work acros
+- `armihia/ai-group-chat` Star 0 — AI群 · 让 Codex、Antigravity 和 Claude 在同一个本地讨论室里交流、复核和交付项目。Source available · PolyForm Noncom
+- `atnojs/antigravity` Star 0 — Contiene todos los repositorios de Hostinger junto a los de Google.
+- `bourbaki-lab/agent-ticker` Star 0 — Native macOS floating stock-exchange LED ticker for AI coding agents (Antigravity, Claude 
+- `bufan1024/model-radar` Star 0 — 模型雷达 · Model Radar | 追踪 Codex、Claude、Antigravity、MiniMax 等 AI 产品的额度重置与限时福利，查看新模型发布和 API 下线
+- `buktal/pamu` Star 0 — A fast, local-first desktop workbench for Claude Code, Codex, Antigravity, OpenCode, Pi, a
+- `cc1234-stacky/screen-qa-assistant` Star 0 — Dual-monitor automatic screen Q&A assistant on Windows: debounced GDI capture, Per-Monitor
+- `chaoleiwong/botteam` Star 0 — Cross-platform terminal multi-agent workbench unifying Grok, Antigravity (agy), Codex & Mu
+- `cheese-work/re-multica` Star 0 — The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to
+- `chj010112-arch/moumou-on-desk` Star 0 — MouMou on Desk - 独立 AI 状态感知桌面陪伴宠物（14套 20fps 透明循环盲盒动图 · 一键联动 Codex / Antigravity / aistore）
+- `codex714/antigravity-gemini-chatgpt-guide` Star 0 — 2026 Antigravity 反重力 / Gemini Pro & Ultra / ChatGPT Plus & Codex 国内使用与官网原号订阅指南（每日更新）
+- `coldcodeli/antigravity-arch-map` Star 0 — Antigravity interactive architecture viewer (sanitized, noindex)
+- `constellation-works/scribe` Star 0 — A local record of what you asked to remember: marked preferences and opted-in chat session
+- `csl1997/agent-permission-kit` Star 0 — One agent-permission.toml to manage AI coding agent permissions across Codex, Claude Code,
+- `ctrlcarlitos/dotfiles` Star 0 — Cross-platform dotfiles: zsh + PowerShell, chezmoi-managed multi-account git identities, t
+- `danielbodart/antigravity-cli` Star 0 — Nix flake for Google's Antigravity CLI (agy) on Linux, pinned to Google's release feed wit
+- `debankurs/explainer-studio` Star 0 — Narrated explainer videos in your own voice: fine-tuned TTS, Whisper-verified narration, M
+- `dehuyz1/code-dehuyz` Star 0 — Claude Code, omp dan agy dalam satu jendela: Windows dan VPS
+- `deltaagent-app/delta-agent` Star 0 — A local workspace for teams that work with AI agents: durable tasks, review and approvals 
+- `dexianta/dxh` Star 0 — Unified terminal UI for Antigravity, Claude Code, and Codex — shared session catalog, cros
+- `druidream/akkasu` Star 0 — A lightweight, local-first AI token usage observatory for macOS.
+- `dzshzx/zeta` Star 0 — Zeta — cross-platform native client (Windows, Android, iOS) for multiple Code Agents (Clau
+- `esquire-gh/agytui` Star 0 — A fast, full-featured ACP v1 terminal UI for Antigravity (agy acp) built with Go and Bubbl
+- `ethereal-kardia/agent-inbox` Star 0 — Mobile inbox client and local bridge API for AI coding agents (agy / hermes)
+- `farstax/agent-bridge` Star 0 — Open-source, self-hosted runtime for Codex, Claude Code, Cursor, Antigravity/Agy and Grok 
+- `fengzhou0w0/antigravity-bifrost` Star 0 — 面向 Antigravity 桌面端的轻量级自定义模型桥接补丁：基于 Electron 原生 net.fetch 网络栈与零缓冲流式透传。
+- `fishsoup1/seitti` Star 0 — Local-first web scraping and browser automation. Visual workflows, code canvas, AI assista
+- `frr0/tillr` Star 0 — Mobile Android, desktop, and TUI clients + PC daemon for agy, claude, and opencode over Ta
+- `gal-leib/crewcall` Star 0 — Run a team of coding agents (Claude Code, Codex and Antigravity) on your own Linux machine
+- `ghostfusion/career-ops` Star 0 — Open-source AI job search: scan job portals, evaluate listings with a structured A-F rubri
+- `gm4leejun-stack/clisetup` Star 0 — One-command setup & endpoint latency benchmark for Claude Code, Codex CLI, and Gemini CLI 
+- `guangtouniuge/guangtouniuge-15weidu` Star 0 — 光头牛哥 · 企业十五维品牌资产提炼助手（审计与导出强制绑定，支持 MD/JSON/Word 与合规脱敏检查，兼容 Claude Code / Codex / Cursor / A
+- `gupkagrop/groppeek` Star 0 — 📸 Мгновенный скриншот по хоткею с краткими ответами от agy CLI и codex CLI в компактном о
+- `heiheiaoo/agent-workflow` Star 0 — 面向真实工程项目（单仓 / 多仓）的 AI 研发工作流底座：软规则 + PreToolUse 硬门禁 + 独立审查 + 大白话核对，兼容 Antigravity / Codex /
+- `hptbee/b3_harness` Star 0 — B3 Harness - Multi-host AI coding agent harness with adaptive orchestration, context engin
+- `iaiayo810626/smart-file-archiving` Star 0 — Antigravity 通用智慧歸檔技能：支援個人自選來源與目標資料夾、內容判讀、掃描檔風格命名與防覆蓋驗證 (v1.0)
+- `iamnguyenvanlong/cau-ca-lun-pro` Star 0 — Gói Bảo Mật NGUYỄN HOÀNG LONG — Cậu cả Lùn Pro (Bản Premium · Voice Long Pro) cho Antigrav
+- `ikmjun/agyapp-marketplace` Star 0 — Antigravity Android 精选中文插件市场（Apache-2.0 · 自动打包 · 严格 SHA256 校验）
+- `ipalalloi/model-kerja-ai` Star 0 — PiGO Framework v16.0 Enterprise (Eff: 30 Dec 2026) — Multi-Lane SDLC (6/3 lanes), Spec-Bef
+- `iris0heartmade/jiqicat-word-assistant` Star 0 — 极其猫 Word 写作助手 — Antigravity 实时协同 Microsoft Word 插件（免保存 Windows COM 联动、修订模式、批注、桌面悬浮语音输入框与 A
+- `isaiahspann/agy_home` Star 0 — Project space for agy agent to work with
+- `iter99/antigravity-multi-window` Star 0 — Open Antigravity projects and conversations in separate desktop windows
+- `jaylooloomi/ai-reset-radar` Star 0 — Weekly calendar of Codex, Claude and Antigravity Gemini usage limit resets and 2x usage pr
+- `jcrabapple/agynt` Star 0 — Hermes-inspired personal AI assistant for Android powered by Google Antigravity (agy), wit
+- `jcstrong/gemini-reset` Star 0 — 非官方的 Gemini / Antigravity 额度重置追踪看板：今日结论、时间线、间隔统计、公告原文，中英双语。数据来自 gemini-resets.com（CC BY 4.
+- `jitawangzi/agent-sop` Star 0 — The Enterprise Governance OS for AI Coding Agents (Claude Code, Cursor, Antigravity). Dete
+- `js-banana/anyone` Star 0 — macOS 原生多 Agent 终端工作台：直接运行 claude / codex / agy / pi 的原生 TUI，负责会话组织、状态、恢复与遥测
+- `jugolink/pstack-agy` Star 0 — 无简介
+- `karthika2602clm-dev/hospitalis_antigravity` Star 0 — 无简介
+- `keithxc/agyd` Star 0 — Zero-dependency Neovim-styled terminal TUI & CLI for Antigravity Desktop with SGR 1006 mou
+- `khanmahfuj34/antigravity-x-telegram` Star 0 — 无简介
+- `kkomatsu81/jns-slide-v28-agy` Star 0 — 行動経済学 × マーケティング 総集編スライド（V28_AGY）
+- `koyawel0694/2.5d-avatar-assistant` Star 0 — Living 2.5D Desktop AI Companion powered by Antigravity AI (4 avatars, Gemini Live voice b
+- `letrahoo/lework` Star 0 — Cross-platform console for local & remote coding agents (Claude Code, Codex, AGY, Pi, ACP)
+- `linyuhhh/antigravity-codex-subagent-guide` Star 0 — 无简介
+- `linyushuo0818/paper-and-ink-workspace` Star 0 — Warm editorial Paper & Ink themes, pure-CSS Obsidian dashboards, hand-drawn SVGs, and desk
+- `listen-hai/llmpipe` Star 0 — One local OpenAI-compatible gateway over your claude, codex, and agy CLI subscriptions — w
+- `littletiyy/orca-agent-notch` Star 0 — Native macOS notch & edge-peek companion for Orca (AGY, Grok, Codex, Claude Code) and loca
+- `madeline931/manqu-pet` Star 0 — 灰泽满（Hazel Man）粉丝桌宠「满区 Manqu」多端适配与完整版本演进仓库（Antigravity / Codex / ChatGPT / Desktop）
+- `michaelnkr808/arbor` Star 0 — A terminal desk for running several coding agents at once: one list, the ones waiting on y
+- `morsewayne/dsh-octopus` Star 0 — DSH Octopus Workbench for multi-agent tasks, account-aware smart routing, embedded AGY eng
+- `ndp4/falcon-harness` Star 0 — Falcon Harness — Terminal-First AI Agent Orchestrator on Herdr with Antigravity CLI (agy) 
+- `neo475269/antigravity-usage-dashboard` Star 0 — Automated Antigravity usage analytics dashboard (anonymized)
+- `nishantshaligram/nexus-pilot-cortex` Star 0 — Cognitive Telemetry, Persistent Memory Governor & Context Compression Engine for AI Coding
+- `nishantshaligram/nexus-pilot-fleet` Star 0 — Distributed Multi-Agent Swarm Orchestrator, Git Worktree Multiplexer & DAG Pipeline Engine
+- `nozelrosario/pocketcode` Star 0 — Your phone is a dev box — Termux bootstrapper for Git multi-profile, AcodeX, AI coding har
+- `nvcong89/obsidian-antigravity` Star 0 — Autonomous vault management, knowledge organization, and agentic intelligence powered by G
+- `okdk7788/termux-tg-bridge` Star 0 — Lightweight Python stdlib-only Telegram bridges for Termux CLIs (agy and pi)
+- `paradoxm/ha-addon-ai-agent` Star 0 — Home Assistant add-on: Claude Code and Google Antigravity side by side
+- `pharn-dev/pharn-loop` Star 0 — An agent-agnostic delivery loop: a task in, a green branch out, checked by a gate the agen
+- `pigzzz104/glass-wallpaper-theme` Star 0 — 基于 CDP 实时注入的 Antigravity 全窗口液态玻璃壁纸主题插件，支持侧边栏延伸、深浅自适应配色、动静态壁纸与双端实时设置面板
+- `pirateur25/trading-bot_antigravity` Star 0 — 无简介
+- `pirc-dev/pirc-agy` Star 0 — PiRC for the Antigravity CLI: your agy conversations on your phone, beside your pi session
+- `raytrace-inc/pawtap` Star 0 — A desktop cat that tells you when Claude Code, Codex or agy is waiting for you
+- `rebel-byungchul/pixeldesk` Star 0 — Pixel-art macOS widget for a mini monitor: clock, system stats, Claude/Codex/agy usage
+- `reify-engine/rgb-vs-causal-3d-bench` Star 0 — Reproducible 6-case benchmark showing why RGB PNG screenshots fail AI coding agents on 3D 
+- `rnjsrntkd95/softdive` Star 0 — Control macOS by voice using your existing Claude or Antigravity subscription.
+- `robloxbot012-wq/oflo` Star 0 — Offload paid cloud LLM coding work to your local GPU across 14 AI harnesses (Claude Code, 
+- `rogernavelsaker/nixpkg-antigravity` Star 0 — Nix flake for Antigravity CLI (agy) — Google Antigravity terminal AI coding agent
+- `rubilax84/notch-hub` Star 0 — The MacBook notch as a hub: live Claude Code, Codex and Antigravity sessions, permission r
+- `s2i-ttan/agent-sessions` Star 0 — Local session browser and search for Claude Code, Codex, Pi, and Agy.
+- `saintlee83/ruca` Star 0 — Rrca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,
+- `selenaking2025/antigravity-flora-themes` Star 0 — 浮绡 · Two animated botanical themes for Antigravity Desktop. Five SVG flower designs, six d
+- `semecalma/snake-online-orquestado` Star 0 — Snake para navegador, desarrollado por Codex y Agy con el Orquestador V1.
+- `sergeiware/agent-wake` Star 0 — Route events to AI coding sessions (Claude Code, Codex, agy) and wake them, on Linux, macO
+- `shayrayr/antigravity` Star 0 — 无简介
+- `shosetsu01/sh-antigravity-proxy` Star 0 — Native macOS launcher for Google Antigravity with per-app SSH, SOCKS5, Shadowsocks and Hys
+- `siyangshao/zag` Star 0 — Thin multi-agent workbench on zellij: a boss agent dispatches Claude Code / agy workers in
+- `skqnsk451/antigravity-web-preview` Star 0 — Live static web previews for Antigravity remote projects
+- `solomonzhao2-cyber/gemini-neko-pet` Star 0 — 住在 Mac 桌面上的猫娘，AI 写完代码会来叫你（免费非官方同人，测试版）
+- `solwation/booster-ai` Star 0 — Start your whole working day with one click: BoosterAI opens every project you work on as 
+- `sonroyaalmerol/endmin-cli` Star 0 — A personal harness and workflow engine for agy, ACP agents, and OpenAI-compatible APIs
+- `sophiadata/agentterm` Star 0 — Cross-platform desktop manager for Claude Code, Codex, Agy and other AI CLI tools
+- `speto2/agent-lab` Star 0 — Linux desktop workspace for running Claude Code and Antigravity (agy) agents together on a
+- `sultansah/cdl-antigravity-pojia` Star 0 — Antigravity 破甲提示词与可复现探针工具集（MIT）
+- `synrdev/nemu-llm-gemini` Star 0 — Connect nemu to Gemini through the Google Antigravity CLI.
+- `tatv-dev/agy.moonio.vn` Star 0 — 无简介
+- `thenextus0/agentchat-osc` Star 0 — Self-hosted chat for several AI coding agents (Claude Code, Codex, Antigravity, OpenCode, 
+- `thethirdsourcers/visioncli` Star 0 — AI co-assistant for developers that sees your screen and uses your computer. Ask about wha
+- `timmy5818/kumohane-ai` Star 0 — A Siri AI–style desktop app for all your AI tools: Claude Code, GitHub Copilot, Google Ant
+- `tzhazuma/antigravity-android` Star 0 — Antigravity Android WebView client and Termux bridge for agy CLI
+- `unitturn/hiai` Star 0 — A local Rust workbench for Codex and Antigravity. Connect existing sessions, route message
+- `uuoovi/agentdesk` Star 0 — Agent 协作台 · Windows 多助手工作台。让 Codex、Antigravity 和 WorkBuddy 分工协作，按时间线回放、对比文件并逐项验收。
+- `vanhaoqb146/agents-studio-3d-codex-antigravity` Star 0 — 无简介
+- `volkancirik/toktok` Star 0 — One feed for all your coding agents. The agent that needs you comes first. Claude Code, Co
+- `waylonhsup/agentpet` Star 0 — Lightweight macOS floating desktop widget for monitoring running AI CLI agents (Claude Cod
+- `wilbeibi/summon` Star 0 — Task-routed cross-model advisor for coding agents (agy, claude, codex)
+- `wyh66649/hihihi` Star 0 — agy插件
+- `x-inside/agydex` Star 0 — Delegate tasks from Antigravity to your local Codex CLI.
+- `xp-dls/dsh-team-craft` Star 0 — Turn DeepSeek Harness into your own AI company — assemble, direct, and scale a team of AI 
+- `yaleyoou/wechat-agent-studio` Star 0 — Standalone macOS WeChat AI Agent desktop workbench with built-in QR login, multi-harness (
+- `yash-kumar123/cartoon-ad-maker` Star 0 — Turn a short script into a vertical 3D cartoon ad with voices, captions, music and MP4. Wi
+- `ye11owh/antigravity-learning` Star 0 — 无简介
+- `yelin259/antigravity-periodic-picker` Star 0 — Interactive 7-period Periodic Table model selector with 3D Bohr-Sommerfeld orbits & real e
+- `yogeshsuryag/megacook` Star 0 — Grammarly for coding-agent prompts: suggests sharper terms as you type in Codex, Cursor, G
+- `yogzz/pstack-agy` Star 0 — 无简介
+- `yuzzhi4-dev/tongxi-agent-chat` Star 0 — 同席 · 轻量本地多模型聊天室。Codex、Claude Code、Antigravity 等自动接话、审阅和总结。Local multi-agent chat with CLI 
+- `yyc2470200339/ai-trading-arena` Star 0 — 五大 AI 美股模擬交易對戰（Claude / AGY / Codex / Muse / Spark）
+- `zby909/codeup-auto` Star 0 — 云效迭代多引擎 AI 研发工作台 — Local-first multi-agent coding workbench for Aliyun Yunxiao (AGY / Code
+- `zhangyida912-del/feichang-roundtable` Star 0 — 非常圆桌（Feichang Roundtable）：让本机的多个 AI 命令行（Antigravity / Claude Code / Codex / Muse）独立盲答、互相挑刺
+- `zhaoyun-plus/agent-session-manager` Star 0 — Local multi-engine AI coding session manager & observatory for Codex, Claude Code, Agy, Op
+- `zhaoyun-plus/agent-workflow` Star 0 — Autonomous implement-review-fix workflow orchestrator for Codex, Claude Code, Agy, OpenCod
 - `aaronpg095/ai-dev-workflow` Star 0 — Token-lean, multi-agent AI development workflow (plan, ticket, single-pass review via pack
 - `abhichokshi/pixel-studio` Star 0 — Pixel Studio: 200x125 animated anime rooftop studio for VS Code, Antigravity, Cursor, Wind
 - `aiboopathiraj/tokiyofall` Star 0 — Native Rust + macOS voice desktop computer-use agent powered by free agy & opencode provid
@@ -6682,7 +6980,6 @@
 - `alectivism/agent-launcher` Star 0 — Optional cmux add-ons for coding-agent chats (Claude Code, Codex, Antigravity, Grok): four
 - `alimalekian/promptsync-cli` Star 0 — Write agent rules once (PROMPT_RULES.md) and sync across CLAUDE.md, AGENTS.md, .cursorrule
 - `alimalekian/tokentrim-cli` Star 0 — Zero-dependency context packer and token reducer: strips ANSI/timestamps, deduplicates log
-- `alyelshaeb/ps5-qnb-hybrid-monitor` Star 0 — 24/7 Hybrid PS5 Slim Disc 1TB & QNB Egypt Triple Zero Monitor (Antigravity + GitHub Action
 - `andrei-dolgolev/service-board` Star 0 — Find and restart local services from Codex, Claude Code and Antigravity sessions. A local-
 - `av-k/devenv` Star 0 — Disposable, network-restricted sandbox for coding agents — Claude Code, Codex CLI and Anti
 - `ayatofrench/autolith-acp` Star 0 — Agent Client Protocol (ACP) provider lode for Autolith with first-class agy support
@@ -6692,13 +6989,10 @@
 - `beamingm/antigravity-capslockled` Star 0 — Turn your MacBook's or Keychron's Caps Lock light into a status indicator for the Antigrav
 - `berniernoa/lumio` Star 0 — One workstation for your AI agents: Claude Code, Codex CLI & Antigravity (Gemini) with you
 - `blueskyxn/xbridge` Star 0 — 本机 AGY 与 Codex 任务委派、桌面队列和会话接续插件，支持 Claude Code 与 Codex。
-- `bufan1024/model-radar` Star 0 — 模型雷达 · Model Radar | 追踪 Codex、Claude、Antigravity、MiniMax 等 AI 产品的额度重置与限时福利，查看新模型发布和 API 下线
 - `charlesrizzon/open-space` Star 0 — Les agents Claude, Codex et Antigravity au travail dans un bureau vu de dessus
-- `cheese-work/re-multica` Star 0 — The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to
 - `chenyuyou/parallel-ai-dev-workflow` Star 0 — Multi-task parallel AI coding workflow across macOS (cmux), Linux Desktop (Ghostty + Zelli
 - `clpi/idol-id-agents` Star 0 — Idol platform agent bootstrap (kilo, opencode, hermes, grok, claude, codex, oh-my-pi, pool
 - `code-manager-factory-apps/love-typography-arabic-typography-callig` Star 0 — Slice 1/8 (agy): Bilingual side store, Arabic font engine & storage schema
-- `codex714/antigravity-gemini-chatgpt-guide` Star 0 — 2026 Antigravity 反重力 / Gemini Pro & Ultra / ChatGPT Plus & Codex 国内使用与官网原号订阅指南（每日更新）
 - `codingclef/agent-clef` Star 0 — Zero-dependency local web dashboard for monitoring and orchestrating Codex, Claude Code, a
 - `comzvy/paragrav` Star 0 — Lightweight AI workspace for Android & Windows 11 — Antigravity & OpenCode dual-engine, yo
 - `constellation-works/formation` Star 0 — Coordinate Claude Code, Codex, and Antigravity agent crews with rosters, seat mail, and wa
@@ -6707,46 +7001,37 @@
 - `dankosik/system-design-harness` Star 0 — Agent-led system design with a live Excalidraw whiteboard, architecture review, and implem
 - `davej91/antigravity-advisor-playbook` Star 0 — Levelling Up for the Agentic Age — A Financial Advisor's Guide to Google Antigravity
 - `davidcanolopez/oak_platform` Star 0 — Oak platform TFM Antigravity
-- `debankurs/explainer-studio` Star 0 — Narrated explainer videos in your own voice: fine-tuned TTS, Whisper-verified narration, M
 - `dennis972544999450-prog/ailfish-adam01` Star 0 — ADAM01: Antigravity sibling fork of AIльфийский — coordinate-free, Rosetta-free Schur-Tetr
 - `digitalforgeca/kanzetl` Star 0 — Zero-dependency Git cold-storage archiver (any Git host/transport) with redact-only defaul
 - `dream20200713/machining-cad-kit` Star 0 — AI 机加工拆单与参数化 CAD 套件 (Antigravity + Sculta + Blender 5.1+)
-- `dzshzx/zeta` Star 0 — Zeta — cross-platform native client (Windows, Android, iOS) for multiple Code Agents (Clau
 - `elpsycongroo4869-boop/jiuyin-zhenjing` Star 0 — 小笨笨的九阴真经 5.1 · 古白点睛、三岗去光词、成图分离的纯正向 AI 创作心法（上卷即开即用，下卷自备兵器库）
 - `eltonaguiar/antigravity_review_nov192026` Star 0 — 无简介
 - `emotion723/usagemonitor` Star 0 — Lightweight Windows taskbar AI usage monitor (Claude Code / Codex / Antigravity) in Rust +
 - `eruminyu/aicouncil` Star 0 — Lightweight Windows local multi-agent debate and build-review orchestrator for Claude Code
 - `evacrysis/openbot-powertools` Star 0 — Agy Powertools-style native UI enhancement for OpenBot
-- `fengzhou0w0/antigravity-bifrost` Star 0 — 面向 Antigravity 桌面端的轻量级自定义模型桥接补丁：基于 Electron 原生 net.fetch 网络栈与零缓冲流式透传。
 - `fsfadads/antigravity-ios-remote` Star 0 — 无简介
 - `godesani/decky-ai-assistant` Star 0 — Steam Deck 한국어 음성 명령과 모바일 원격 제어 • Codex, Claude Code & Gemini via Antigravity
 - `heyxiaoyugan/antigravity-task-progress` Star 0 — Standalone real-time task progress floating HUD Automation for Antigravity (dual-engine Wi
 - `hippo0913/hippo0913.github.io` Star 0 — 小河马的技术博客：Google Antigravity (AGY)、Claude Code、AI Agent 工程化与 Linux 终端工作流实战笔记
 - `hoangvanthangktxd-coder/gg-antigravity` Star 0 — 无简介
 - `howardkung/crypto-alpha-warroom` Star 0 — Antigravity Group Division 3: Crypto Alpha Warroom & NT$1,000,000 Paper Trading Desk (24/7
-- `hptbee/b3_harness` Star 0 — B3 Harness - Multi-host AI coding agent harness with adaptive orchestration, context engin
 - `hugh-jm314/cross-review-kit` Star 0 — Zero-dependency read-only 2-round cross-model code review CLI (Codex / Claude Code / Gemin
 - `ianmhuang/revali` Star 0 — Review, validate, merge: a headless pipeline where an independent AI session (Claude Code,
 - `iitdeveloper-git/agentkit` Star 0 — IITDeveloper AgentKit — editor-agnostic kit to set up a governed multi-agent dev team (PM,
 - `jayanyixing/agent-creator-mac` Star 0 — macOS 建筑/室内/工程多客户端 Agent 技能套件（私有）：AutoCAD 三引擎 + Rust SketchUpAPI 无头/桌面双引擎 + Blender Metal 
-- `justjindev/agent-cast-studio` Star 0 — 让 Claude Code、Codex 和 Antigravity 协作、续接与验收，内置本地实时监控台。
 - `kaixin1995/aitoolmanager` Star 0 — Antigravity一键切号和代理工具
 - `kd-git-code/devctl` Star 0 — Local-first .NET 8 WPF + CLI project manager, environment health doctor, and Antigravity c
 - `kiminmug/antigravity-practice` Star 0 — 안티 그래피티 연습
-- `kkomatsu81/jns-slide-v28-agy` Star 0 — 行動経済学 × マーケティング 総集編スライド（V28_AGY）
 - `kuen54/agy2codex` Star 0 — Keep Antigravity (Neon + Swarm/Workflow) as your primary orchestrator; delegate rigorous c
 - `leonsenft/gravship` Star 0 — End-to-end GitHub PR lifecycle automation for Antigravity.
 - `letsgo999/antigravity-conversation-20261229` Star 0 — Public HTML archive of Antigravity conversation (2026-12-29) exported from Google Docs
 - `limengning/meteo-bot` Star 0 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,
 - `limnova/cove` Star 0 — Per-directory AI workspace config for Claude Code, Codex, OpenCode, Qoder and Antigravity
-- `listen-hai/llmpipe` Star 0 — One local OpenAI-compatible gateway over your claude, codex, and agy CLI subscriptions — w
 - `lostoy0/hq-orchestrator` Star 0 — HQ mode for coding agents: the main session plans, dispatches and reviews; sub-sessions do
 - `lunarxuan/harbor-light-town` Star 0 — A cozy offline pixel-art island game built for the minutes you wait on AI coding agents — 
 - `maozo233/powertools-lan` Star 0 — Read-only floating desktop widget and LAN companion for Agy Powertools — magnetic edge sna
 - `mavxdegods/self-clear` Star 0 — Context rot is real. Autonomous /clear + memory lifecycle for Claude Code, Codex, and agy 
 - `muthuishere/crossmemcli` Star 0 — Portable context memory across local agent tools. Reads the session stores of Claude Code,
-- `ndp4/falcon-harness` Star 0 — Falcon Harness — Terminal-First AI Agent Orchestrator on Herdr with Antigravity CLI (agy) 
-- `neo475269/antigravity-usage-dashboard` Star 0 — Automated Antigravity usage analytics dashboard (anonymized)
 - `ngewa/termux-ai-tools` Star 0 — Installer, updater, and DEBIAN packaging scripts for OpenCode and Antigravity CLI (agy) in
 - `nishiyuki0501-wanto/grantch` Star 0 — にゃんこのスタミナ: macOS のノッチで Claude Code・Codex CLI・Antigravity CLI の承認を行うアプリ / Approve AI coding
 - `noir017/fleetherd` Star 0 — One gateway for the coding agents on all your machines: Claude Code, Codex, OpenCode and A
@@ -6754,27 +7039,20 @@
 - `olivermikkola/moedeck-community` Star 0 — MoE Deck: steer Claude Code, Codex, Antigravity, OpenCode and Keel from your phone, a brow
 - `paopaopaodaxian/cli-mesh` Star 0 — CLI Mesh · 本地多 AI 命令行协作画布。Codex 或 Antigravity 拆任务，DeepSeek 优先执行，Kimi 可接手或续接会话，Shell 跑检查。查看
 - `paull78/pdl-time` Star 0 — Keep coding agents aligned with business goals, product specs, and domain terms across ses
-- `rayjiang4s/batonbird` Star 0 — Single 9.8 MB Rust daemon turning Discord into a mobile control plane for local Codex, AGY
 - `real-derrickzhang1008/auto-agent-sender` Star 0 — Local Windows pure desktop UI scheduled message sender for Antigravity and Codex
-- `rebel-byungchul/pixeldesk` Star 0 — Pixel-art macOS widget for a mini monitor: clock, system stats, Claude/Codex/agy usage
 - `reneryi7/antigravity-harness-stats` Star 0 — DeepSeek Harness 风格的 Google Antigravity 实时账号额度 (5h/周额度)、会话统计、Token 用量与全局汇总扩展
 - `rexllz/agent-session-picker` Star 0 — A small Rust terminal picker for Codex, Claude Code, Antigravity CLI, Grok Build and OpenC
 - `richuff/triodock` Star 0 — Windows multi-agent workbench for Claude, Antigravity, Codex, OpenCode, and CodeBuddy
 - `ritchieleung/shepherd` Star 0 — Shepherd Live · Manage local and remote Codex, Antigravity and Claude Code sessions from D
-- `rogernavelsaker/nixpkg-antigravity` Star 0 — Nix flake for Antigravity CLI (agy) — Google Antigravity terminal AI coding agent
 - `ronithvardhan/loot-box-agents` Star 0 — Multi-agent groups (Employment Hunt & Video Studio) for Google Antigravity (agy)
 - `roymondliao/drydock-agents` Star 0 — Run Claude Code, Codex, and Antigravity CLI in dry mode with your existing subscription. R
-- `rubilax84/notch-hub` Star 0 — The MacBook notch as a hub: live Claude Code, Codex and Antigravity sessions, permission r
 - `saglshyk/aside-job-scraper` Star 0 — Aside 브라우저 세션 기반 범용 채용공고 자동수집기 & AI 에이전트 스킬 (Antigravity, Hermes, OpenClaw, Claude, Codex 
-- `saintlee83/ruca` Star 0 — Rrca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,
 - `sblattj/tmux-agent-fleet-kit` Star 0 — tmux agent fleet: multi-agent orchestration for coding CLIs. Run Claude Code, Codex CLI, O
 - `scsnake/agent-bus` Star 0 — Task bus for AI coding agent sessions (Claude Code, Codex CLI, agy) with optional cross-de
 - `shy2593666979/codeshift` Star 0 — 基于 Rust + GPUI 构建的 Windows AI Coding Agent 桌面工作台：支持 Codex / Claude Code / Antigravity / Op
 - `sinhsac/antigravity-web-portal` Star 0 — Self-hosted web chat & server control portal for Google Antigravity CLI (agy) — live SSE s
 - `sitien173/refract` Star 0 — orchestrates multi-agent coding through a 3-gate workflow: Plan, Execute, and Review. Orch
 - `sjeon87/biseo` Star 0 — Thin proactive sensor & router daemon driving persistent Antigravity (agy) CLI pipes with 
-- `solwation/booster-ai` Star 0 — Start your whole working day with one click: BoosterAI opens every project you work on as 
-- `sophiadata/agentterm` Star 0 — Cross-platform desktop manager for Claude Code, Codex, Agy and other AI CLI tools
 - `starryskyehk/antigravity-think-translate` Star 0 — 无简介
 - `sunfmin/ringmaster` Star 0 — Directs Codex, agy and Claude Code workers side by side in Rex panes
 - `sunreview/google-antigravity-guide` Star 0 — 🪐 2026 Gemini 充值 & Gemini 使用完全指南：Google Antigravity（反重力）下载安装 + 美区谷歌账号准备 + 手机自拍一次过验证 + Goo
@@ -6782,26 +7060,20 @@
 - `swjtu-daiyihui/antigravity-ayanami-rei-theme` Star 0 — 无简介
 - `tabagent-dev/tabagent-core` Star 0 — The open-source adapter layer of TabAgent
 - `tachibanayu24/agent-notifier` Star 0 — Android notifications and home screen widgets for Claude Code, Codex and Antigravity sessi
-- `tatv-dev/agy.moonio.vn` Star 0 — 无简介
 - `tigerkidyang/unus` Star 0 — The collective unconscious for your coding agents. Local-first shared reality & silent rea
 - `titxue/aliyun-yunxiao-desktop` Star 0 — Standalone native desktop workbench for Alibaba Cloud Yunxiao (Codeup + Projex) built with
 - `tobiasguta/orchestrator-studio` Star 0 — A local, loopback-only (127.0.0.1) Python FastAPI + WebSocket orchestrator that coordinate
 - `tokenrhythm/rhythmrouter` Star 0 — 跑在自己电脑上的多 Agent 模型网关：多源 Token Plan 池化、逐 Query 语义路由、Cache-Aware 调度 | Local multi-agent LLM 
 - `trollz1004/antigravity` Star 0 — AI-agent infrastructure monorepo — platform, products, and operations of Trash Or Treasure
-- `unitturn/hiai` Star 0 — A local Rust workbench for Codex and Antigravity. Connect existing sessions, route message
 - `wangziwei734/llm-project-wiki` Star 0 — A second brain for AI coding agents: plain-Markdown wiki + Global Hub shared by Codex / An
 - `wcgomes/made` Star 0 — Minimal Agentic Development Environment (ADE): a fast, GPU-accelerated terminal with a fil
 - `woertedetiankong/project-status` Star 0 — One local page for a project your AI agents work on: where it is, who is working, what wai
 - `xch347/atoa` Star 0 — Local QQ-style multi-agent group chat & collaborative coding hub (Codex / Antigravity / Vo
 - `xiaoxiao-builds/coding-lights` Star 0 — Local desktop status light for concurrent AI coding agents
 - `xixiyu954/patter-agents` Star 0 — 淅语 Patter · 本地优先的 Windows 多智能体工作台。在舰队中规划分工、追踪阻塞，用项目时间线、Git 快照与逐行批注核对改动，在 Codex、Claude Code
-- `xp-dls/dsh-team-craft` Star 0 — Turn DeepSeek Harness into your own AI company — assemble, direct, and scale a team of AI 
-- `yaleyoou/wechat-agent-studio` Star 0 — Standalone macOS WeChat AI Agent desktop workbench with built-in QR login, multi-harness (
 - `yashamitp/studyos-antigravity` Star 0 — StudyOS: Personal DevOps learning workspace with rotating-shift planner, focus timer, know
 - `yavuzobuz/konsey` Star 0 — Konsey: birden çok yapay zekâ asistanını (Claude, Codex, Agy, OpenCode) tek panelden yönet
 - `ytweng176/multi-agent-dev-orchestrator` Star 0 — 基于 agy、Claude 和 Codex 的多项目开发调度工具
-- `yyc2470200339/ai-trading-arena` Star 0 — 五大 AI 美股模擬交易對戰（Claude / AGY / Codex / Muse / Spark）
-- `zby909/codeup-auto` Star 0 — 云效迭代多引擎 AI 研发工作台 — Local-first multi-agent coding workbench for Aliyun Yunxiao (AGY / Code
 - `zhangjishun/antigravity-auto-archive` Star 0 — Auto-archive inactive conversations in Google Antigravity App after N days (default 7d) — 
 - `9jpjm82jgd-ui/antigravity-asep` Star 0 — Model-scoped engineering behavior enhancement for Google Antigravity, featuring strict rea
 - `abcdlsj/ryn` Star 0 — Zero-dependency Go SDK for driving coding-agent CLIs (codex / claude / pi / agy / generic 
@@ -6818,7 +7090,6 @@
 - `askrubberduck/duckdock` Star 0 — Run Claude Code, Codex, opencode, Antigravity and Grok on your own SSH hosts, from one des
 - `asp123-cyber/iit-indore-preview` Star 0 — Temporary live preview of asp123-cyber/IIT-Indore branch antigravity-updates. Safe to dele
 - `ayaoayaoayao/unhobble` Star 0 — 本地盘点 AI 助手配置，用同题对照检验规则是否仍然有效。支持 Claude Code、Codex 和 Antigravity。
-- `bestmahoshojo/swarm-it` Star 0 — Local-first single-project Swarm bridging Google Antigravity (Gemini) and OpenAI Codex (GP
 - `boyinzheng/diet-agent` Star 0 — Personal AI Diet Agent & Lean Bulk Tracker (Antigravity + Apple Health + GitHub Pages)
 - `buildstacks-dev/pi-agy` Star 0 — Use Google's Antigravity CLI (AGY) as a model in Pi, over the Agent Client Protocol. Unoff
 - `chaojunm/antigravity-codex-bridge` Star 0 — 无简介
@@ -6829,7 +7100,6 @@
 - `ejaebeen/orca-sandbox` Star 0 — Disposable, unprivileged Ubuntu ARM64 Docker sandbox for Orca, OpenCode + Ollama, and agy
 - `elpsycongroo4869-boop/xiaosu-daily-tasks` Star 0 — 穷人版 AI 公司｜像玩文明 V 一样回合制管理 AI 团队。手机与 Dots 秘书沟通，Codex、Gemini、Antigravity 共享 Markdown 资料库，不额外购
 - `encoremelody/agents-chat` Star 0 — A group chat for your coding agents (Claude Code, Codex, opencode, cline, agy): @mention, 
-- `esquire-gh/agytui` Star 0 — A fast, full-featured ACP v1 terminal UI for Antigravity (agy acp) built with Go and Bubbl
 - `fathimafidhata/kerala-diet-planner` Star 0 — A browser-based diet planner that estimates daily calorie and water needs and generates a 
 - `fenghanc/chuanban-deepseek-harness-theme-patch` Star 0 — 船板八套肤色主题补丁 · DeepSeek Harness 复刻版（原版 chuanban-antigravity-theme-patch）：8 套皮肤 + 设置面板 + 左下角配
 - `ghqqqq/herdr-link` Star 0 — Claude Code, Codex and Antigravity in one terminal and on your iPhone: a home for Herdr, a
@@ -6844,11 +7114,9 @@
 - `jcyw/dsh-masterpiece-themes` Star 0 — Eleven artwork-inspired dark themes for DeepSeek Harness, ported from Antigravity Masterpi
 - `jensenray/ppstack-agy` Star 0 — 无简介
 - `jihoon1806/quick-commands` Star 0 — Cross-platform, zero-hidden-token, context-aware Quick Commands button launcher for Codex,
-- `js-banana/anyone` Star 0 — macOS 原生多 Agent 终端工作台：直接运行 claude / codex / agy / pi 的原生 TUI，负责会话组织、状态、恢复与遥测
 - `juncaofish/lark-agent` Star 0 — Local FastAPI + Feishu long-connection Gateway routing chats to Codex app-server and AGY A
 - `kaimorales/verdict` Star 0 — Self-hosted, local-checkout AI PR reviewer in Rust powered by your own CLI subscriptions (
 - `karan1399/trading-strategies` Star 0 — Antigravity & Arena Autonomous Trading Strategy Engine & CG Order-Flow Terminal
-- `keithxc/agyd` Star 0 — Zero-dependency Neovim-styled terminal TUI & CLI for Antigravity Desktop with SGR 1006 mou
 - `kiruen/vibe-hub` Star 0 — Multi-host AI coding hub for Codex, T3 Code, Antigravity & ChatGPT with smart direct/relay
 - `kittors/agyctl` Star 0 — Hand coding work from Claude Code, Codex or Antigravity to background agents, with automat
 - `kuangrenaigc-stack/face-studio` Star 0 — AI Medical-Aesthetics Face Forge & Multi-Style Look Studio (Spatial Glass UI + Dual CLI Co
@@ -6857,15 +7125,12 @@
 - `louieshadow1/hagemin-orchestrator` Star 0 — 哈gemin 编排器 · 谷歌反重力插件（Google Antigravity）｜分别选择思考模型和工作模型，保存上下文预设，一键切换 Gemini、Codex、DeepSeek 
 - `maksim-burtsev/antigravity-cli-clock` Star 0 — A clock in the status line of Antigravity CLI, and it keeps ticking while the session is i
 - `mfyuce/claudeops` Star 0 — Manage your open Claude Code / Codex / Copilot CLI / agy sessions across multiple project 
-- `morsewayne/dsh-octopus` Star 0 — DSH Octopus Workbench for multi-agent tasks, account-aware smart routing, embedded AGY eng
 - `naheed/broadsheet` Star 0 — Your newsletters, blogs and feeds in one short issue, inside your AI assistant.
 - `necessitasweng/pocketgravity` Star 0 — An antigravity for iOS15, just for myself use
 - `nikhilyadav18/expense_tracker_spendly` Star 0 — An expense tracking application built using Antigravity
 - `okostiuk1992/mem-construct` Star 0 — MemConstruct: verified project memory for coding agents.
 - `page12138/agent-mesh-hub` Star 0 — Zero-daemon multi-device AI Agent collaboration workspace over SSH & EasyTier (agy / claud
-- `pharn-dev/pharn-loop` Star 0 — An agent-agnostic delivery loop: a task in, a green branch out, checked by a gate the agen
 - `phatnguyen975/agenix` Star 0 — Structured software development workflows for AI coding agents, connecting requirements, a
-- `pirateur25/trading-bot_antigravity` Star 0 — 无简介
 - `praisezhu/ai-workspace` Star 0 — Personal AI workspace Golden Standard & 5-device sync engine (Claude / Codex / Pi / Antigr
 - `pujagohelti/sudarshan-typeathon-` Star 0 — Interactive typing speed and accuracy web app built with Antigravity.
 - `qpb8023/fc27-trainer` Star 0 — Standalone EA SPORTS FC 27 offline single-player trainer built with Rust, GPUI, and in-mem
@@ -6880,14 +7145,11 @@
 - `sandeshkagwad/c-users-sandesh-.gemini-antigravity-scratch-cricket-scoreboard` Star 0 — 无简介
 - `sanil-23/doodlin` Star 0 — Draw or write on a tablet and paste it into any input box on your Mac, such as Claude, Cod
 - `saurabh-iitrke/agentglide` Star 0 — Claude Code, Codex and Antigravity CLI in one terminal tab. Switch with one key and contin
-- `sergeiware/agent-wake` Star 0 — Route events to AI coding sessions (Claude Code, Codex, agy) and wake them, on Linux, macO
 - `shen04-agy/class-event` Star 0 — 无简介
 - `sj719045032/agent-teams` Star 0 — Single-orchestrator multi-project coding agent desktop workbench (Tauri v2 + React + Rust 
 - `smitsilen/mirolocal` Star 0 — Free offline whiteboard app like Miro for Windows. Make movable sticky notes, shapes, text
-- `sonroyaalmerol/endmin-cli` Star 0 — A personal harness and workflow engine for agy, ACP agents, and OpenAI-compatible APIs
 - `suryaexplore/home-antigravity-tamilflix-ai` Star 0 — 无简介
 - `tattsun/collie` Star 0 — A self-hosted web UI for running Claude Code, Codex, Antigravity and OpenCode on your own 
-- `theaug1308/antigravity-codex-subagent` Star 0 — 无简介
 - `thisisrishi0/antigravity` Star 0 — 无简介
 - `thucldnguyen/thucldnguyen-astro-antigravity` Star 0 — 无简介
 - `unleashtheagents/uta` Star 0 — uta — Open-source (MIT) CLI agent orchestrator. Decompose goals & fan out to NVIDIA Nemotr
@@ -6901,7 +7163,6 @@
 - `yaoluolong/robots` Star 0 — Build project-isolated, least-privilege AI agent teams in Paseo across Codex, Antigravity,
 - `zevellong/yanzi` Star 0 — Vim-style reading, Vimium link hints and terminal file previews for Codex, Claude Code and
 - `zhengzefeng1999/agenthub` Star 0 — Multi-device pluggable AI Harness mobile controller for Windows (Codex, Antigravity, Pi, C
-- `a739091136-creator/antigravity` Star 0 — 无简介
 - `aeligeti/agent-sessions` Star 0 — Zero-dependency local board and agent-friendly REST API for Grok, Codex, and Agy CLI sessi
 - `aimmendorf/hermes-teammates-acp` Star 0 — Supervised Hermes Agent teammates with Windows x64 AGY ACP workers, EditGuard, durable Rev
 - `ajbarea/klepsydra` Star 0 — A live wall for your AI coding agents, on Windows and Linux: usage limits at a glance, a c
@@ -6910,7 +7171,6 @@
 - `cc-error/agentrally` Star 0 — Connect Codex, Antigravity, and Claude Code via local CLIs for cross-review and delegated 
 - `code-manager-factory-apps/surf-slide-cross-platform-native-android` Star 0 — Slice 1/10 (agy): Project Scaffold, Vite/TS Config & Offline HTML Shell
 - `code-manager-factory-apps/surf-slide-v2-3d-penguin-slide-runner-fo` Star 0 — Slice 1/8 (agy): Vendor Three.js + shared constants & storage
-- `ctrlcarlitos/dotfiles` Star 0 — Cross-platform dotfiles: zsh + PowerShell, chezmoi-managed multi-account git identities, t
 - `cuisong233/xiaoai-agenthub` Star 0 — 魔法书房 · 把闲置的小爱触屏音箱 LX04 变成 AI 任务监看屏。A desk display for Codex, Antigravity and scripts on Xi
 - `cyanfish-x/creel` Star 0 — A Windows desktop client for Codex and Antigravity, built with Tauri and React.
 - `cyclotopus/cyclotopus-deck` Star 0 — Cyclotopus Deck, Local-First Terminal & Web PTY for AI Agents
@@ -6920,9 +7180,7 @@
 - `dkdiljith/reel-creator-antigravity` Star 0 — Free Automated 9:16 reel-making workspace powered by Google Antigravity, HyperFrames, FFmp
 - `eamonpluto/crewbus` Star 0 — Local-first collaboration layer for AI coding-agent crews: brief, message, review, verify,
 - `eiaao/pulsebar` Star 0 — macOS 菜单栏应用：查看 Claude、Codex、Antigravity 等 AI 编程工具的额度和本机 token 用量
-- `farstax/agent-bridge` Star 0 — Open-source, self-hosted runtime for Codex, Claude Code, Cursor, Antigravity/Agy and Grok 
 - `fengzhou0w0/antigravity-miliastra-simulator` Star 0 — 面向《原神》千星奇域 2D + Lua 游戏开发 的 Google Antigravity 2.0 原生插件
-- `fishsoup1/seitti` Star 0 — Local-first web scraping and browser automation. Visual workflows, code canvas, AI assista
 - `formlesselephant/pi-visor` Star 0 — Fork of pi-visor with AGY UI API v1 support, pending tool clocks, and native editor border
 - `g10dc/quote-widget` Star 0 — Widget per Windows 11: quote rimanenti di Claude, Codex e Antigravity sulla barra delle ap
 - `gdutxiaoxu/vibe-awards` Star 0 — A private, bilingual AI coding recap. Turn five agents’ local histories into a quiz, perso
@@ -6933,7 +7191,6 @@
 - `horien-learn-to-code/antigravity-connection` Star 0 — For connecting my Antigravity to the rest of the world
 - `huang-kj/ai-cli-cleaner` Star 0 — Preview and remove local conversations from Codex, GitHub Copilot, Antigravity, OpenCode, 
 - `incmak/tether` Star 0 — Chat UI for Claude Code, Codex and Antigravity agents running in tmux. Use it from any bro
-- `iter99/antigravity-multi-window` Star 0 — Open Antigravity projects and conversations in separate desktop windows
 - `jackhkgspark-agy/cantonese-tech-news` Star 0 — AI・IT 廣東話日報 — 將全球任何語言嘅 AI / IT 新聞譯成自然香港廣東話（GitHub Pages + GitHub Actions + Google Drive 歸檔
 - `jeffchurch22/cyber-office-v1` Star 0 — Cyber Office Spatial OS v1 — Kanban roadmap, role charters, and tickets built on jbrinkman
 - `kangweihao0321/atelier` Star 0 — 个人精选技能库，支持 Codex、Claude Code 和 Antigravity 共享安装，按需收录并通过 GitHub 审核上游更新。
@@ -6965,10 +7222,8 @@
 - `sehdv/arvine` Star 0 — Terminal multiplexer for running Claude, Codex and agy side by side, with worktrees, git d
 - `seuput-inc/momo` Star 0 — Momo — Rust-first multi-agent desktop studio (Claude Code, Codex, Antigravity, Direct LLM 
 - `silverreapermaster/agycockpit` Star 0 — Calm, OS-level Human <-> Agent collaboration suite for Google Antigravity: zero-focus-stea
-- `siyangshao/zag` Star 0 — Thin multi-agent workbench on zellij: a boss agent dispatches Claude Code / agy workers in
 - `soki0909/utatane` Star 0 — 待っているエージェントを、話を覚えたまま眠らせてメモリを返す、Windows 用ターミナルマルチプレクサ（Claude Code / Codex / Antigravity）
 - `soliluqoy/amirror` Star 0 — AMirror — live split-screen full-stack sandbox, visual & code diff review, isolated backen
-- `speto2/agent-lab` Star 0 — Linux desktop workspace for running Claude Code and Antigravity (agy) agents together on a
 - `takumi0211/agent-ledger` Star 0 — Two macOS menu bar apps for live AI agent trees, project history, token usage and team cos
 - `takumi0211/agent-monitor` Star 0 — Track Claude Code, Codex and Antigravity in the macOS menu bar. Explore subagent trees, sp
 - `tensofermi/herdr-remote` Star 0 — Access the same Herdr sessions from Android, Windows and macOS over SSH. Work with Codex, 
@@ -7023,7 +7278,6 @@
 - `matchallcode/paperclip-discord-team` Star 0 — Discord 多 Bot 协作方案与开发规格 · Paperclip, Codex, Antigravity and optional Meta Muse
 - `memrvincent/resume-parsing-system` Star 0 — An auditable resume parsing and pipeline system converting multi-format resumes (Word/PDF/
 - `mhudack/crew` Star 0 — Claude Code and Antigravity agents, each in its own terminal, down the side of one window
-- `michaelnkr808/arbor` Star 0 — A terminal desk for running several coding agents at once: one list, the ones waiting on y
 - `michaltomco/ai-activity-profile` Star 0 — Aggregate Antigravity, Command Code, Codex and Hermes Agent activity
 - `mousecastle/mousepad` Star 0 — Multi-agent technical documentation & visualization toolset (Codex, Claude Code, Antigravi
 - `mrjiyadkhalil/opendive` Star 0 — OpenDive — Open-source AI desktop agent for Windows, macOS & Linux (enhanced fork of Opens
@@ -7039,7 +7293,6 @@
 - `qghappychencheng/snap.hutao.agy` Star 0 — Open-source multi-feature Genshin Impact utility toolkit 🧰, maintained and published by G
 - `revaraver/revar_forge` Star 0 — Windows AI 桌面工作台，按项目管理对话和子代理，支持从 OMP、Antigravity 和 Hermes 历史续聊。
 - `rizvee355/developmentos` Star 0 — Self-hosted open-source AI coding agent orchestration & workflow control plane (Claude Cod
-- `robloxbot012-wq/oflo` Star 0 — Offload paid cloud LLM coding work to your local GPU across 14 AI harnesses (Claude Code, 
 - `sajidmahamud835/nanorouter` Star 0 — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity 
 - `sakawamasaya/muse-antigravity-chat` Star 0 — 无简介
 - `sj50179/antigravity-ko` Star 0 — Zero-touch, update-resilient Korean language patch for Google Antigravity 2.0
@@ -7161,9 +7414,7 @@
 - `cnsunfishegg/spacelink-voice` Star 0 — Wireless bidirectional AI voice controller & reader for Spacelink ESP32-C3 (Codex / Antigr
 - `coinuppup/antigravity-core-fixes` Star 0 — 无简介
 - `confizhou666/antigravity-cleaner` Star 0 — Safe, fast local storage cleaner for Google Antigravity Desktop & AGY CLI — Recycle Bin/Tr
-- `constellation-works/scribe` Star 0 — A local record of what you asked to remember: marked preferences and opted-in chat session
 - `countjung/docs-canon` Star 0 — Markdown task tracking and a local Kanban board for AI coding agents. Plan, implement, rev
-- `danielbodart/antigravity-cli` Star 0 — Nix flake for Google's Antigravity CLI (agy) on Linux, pinned to Google's release feed wit
 - `davidxdd1/triad-studio-windows` Star 0 — Windows-first local workspace for Gemini (agy), Claude via Clidex ACP, and official Codex 
 - `eduworksmart-boop/antigravity-new-pc-guide` Star 0 — AntiGravity 2 新機安裝懶人包清單與三師爸 YouTube 知識庫建置互動指南
 - `eliasolie/agyh` Star 0 — Search, organize, resume and remote-control your coding-agent sessions (Antigravity, Claud
@@ -7182,7 +7433,6 @@
 - `kerryhuang/ai-usage-bar` Star 0 — Windows／macOS 桌面懸浮小條，顯示 Antigravity、Codex、Claude、Copilot 的帳號額度與重置時間
 - `kohama13135/antigravity-cloud-tools` Star 0 — Fast token-efficient CLI toolkit for Cloud Antigravity (Ubuntu 24.04 x86_64)
 - `leechiat/antigravity_ledger` Star 0 — 无简介
-- `letrahoo/lework` Star 0 — Cross-platform console for local & remote coding agents (Claude Code, Codex, AGY, Pi, ACP)
 - `liangfeiiiii/feis-daily-poster` Star 0 — Antigravity 每日海报工坊插件：Prompt Card → Seko 海报 → 即梦 2K 高清放大 → 自媒体文案归档（支持 macOS 与 Windows）
 - `liubanlaobanzhang/botbridge` Star 0 — Bot engined by Gemini Antigravity
 - `manohar12095/in-net-calendar` Star 0 — used Antigravity 
@@ -7197,7 +7447,6 @@
 - `nvmook/ag-mobile-unlocker` Star 0 — Free patcher for antigravity mobile (beta ver)
 - `ozodbek-bosimov/vps-agy` Star 0 — 无简介
 - `peanut429/dsh-antigravity-ui` Star 0 — dsh ui 插件，模仿 antigravity 2.x 的 UI 风格
-- `reader0421/pitask` Star 0 — Native macOS (SwiftUI) task-first workspace for long-horizon AI engineering, built on pi -
 - `redpeak5421/antigravity-hud` Star 0 — Ultra-fast, zero-flicker mouse-interactive terminal HUD, HD TUI image preview, and Git sha
 - `redtropig/hakimi-scrapbook` Star 0 — 猫猫的私藏册 · AGY 哈基米扩展。在主人 QQ 私聊里收藏音乐与影片，用心情签和批注记住每一次重温。本地保存，无需联网权限。
 - `sangwkim-42/biztalk-antigravity` Star 0 — 无简介
@@ -7247,7 +7496,6 @@
 - `la5zy/multi-harness-hub` Star 0 — Organize Codex, Claude Code and Antigravity chats by project in VS Code. Browse shared fil
 - `leondgarse/switchboard` Star 0 — Let Claude Code, Codex, and AGY sessions across machines message each other (switchboard-r
 - `libdense/softspace-story-foundry` Star 0 — pure-softspace local ai fiction-writing suite, orthogonal style trainer, story-prose-oracl
-- `littletiyy/orca-agent-notch` Star 0 — Native macOS notch & edge-peek companion for Orca (AGY, Grok, Codex, Claude Code) and loca
 - `loobah18-arch/storybook-3d-shorts-opencode` Star 0 — Free cloud-rendered vertical storybook 3D animated shorts studio (continued from Antigravi
 - `lyeusv/braindev` Star 0 — A simple, token-friendly second brain for AI agents (Claude Code, Codex, Antigravity): pla
 - `mimimaster/piwin-antigravity-backend` Star 0 — Independent piwin sessionBackend for a user-owned local Antigravity (agy ACP) executable
@@ -7297,7 +7545,6 @@
 - `cmmichael/ha-agent-apps` Star 0 — Home Assistant Apps for running Google Antigravity (agy) and Pi Coding Agent with remote m
 - `codebyelvis/handoff-new-window` Star 0 — 跨窗口与跨 CLI（Codex / Pi / AGY / CC / Grok）任务无损接力技能：一键生成 HANDOFF.md 事实真源与防偏离启动 Prompt，内置正交接力模式
 - `craycrosair/aegis-agy` Star 0 — Make Google Antigravity (agy) models addable in Aegis and any OpenAI-style client: manages
-- `dexianta/dxh` Star 0 — Unified terminal UI for Antigravity, Claude Code, and Codex — shared session catalog, cros
 - `dzora1220/tai-polisher` Star 0 — TAI 审改台 — Antigravity side-pane workbench for polishing academic paper Titles, Abstracts, 
 - `eric-rolph/reset-bell` Star 0 — Windows 11 and Mac notifications when Claude Code, Codex or Antigravity usage limits are r
 - `eternalld/agent-toolkit` Star 0 — Personal AI Agent toolkit & workflows for Antigravity (AGY / AGY CLI) and Codex — featurin
@@ -7339,7 +7586,6 @@
 - `rakhaviantoni/craftmotion` Star 0 — GPU-composited motion patterns, before/after UI showcases, easing curves, and quality gate
 - `ramsha410410-arch/superstore-erp` Star 0 — Superstore ERP & POS built with Python, Streamlit, and SQLite (Google Antigravity)
 - `ryg40/tenant-pi-core` Star 0 — Core edition of tenant-pi (no agy, no phone parts): offline guided Pi configuration kit, p
-- `s2i-ttan/agent-sessions` Star 0 — Local session browser and search for Claude Code, Codex, Pi, and Agy.
 - `smtthese/nimbus` Star 0 — The bot version of the antigravity
 - `sonpham8840-dot/ai-context-meter` Star 0 — macOS menu bar & floating HUD for AI context window usage and cost (Antigravity, Claude, C
 - `spyngocrong/-home-antigravity-moto-helmet-store-` Star 0 — Web bán nón bảo hiểm
@@ -7352,7 +7598,6 @@
 - `vijayakumar95/tamil-kids-voice-game` Star 0 — Tamil voice-based listening & reasoning games for 4-year-olds (built with Antigravity)
 - `vincent-jsl-vh/token-meter` Star 0 — A lightweight, native desktop floating widget and dark-glass analytics dashboard built wit
 - `wanahmadzainie/antigravity-embedded-linux` Star 0 — 无简介
-- `wilbeibi/summon` Star 0 — Task-routed cross-model advisor for coding agents (agy, claude, codex)
 - `yakoodev/switchboard` Star 0 — Мост между ИИ-агентами (Claude Code, Codex, Antigravity) и Telegram-форумом: свой топик у 
 - `yitong-expj/context-rx` Star 0 — A context checkup for Claude Code and Codex. It finds the tokens every session wastes, wri
 - `yukisomu/antigravity-switcher` Star 0 — 100% offline local account switcher for Antigravity Desktop (Windows) | 纯本地零联网 Antigravity
@@ -7362,7 +7607,6 @@
 - `zhangxq0606-ctrl/orbit` Star 0 — AI CLI desktop manager for Claude Code, Codex, OpenCode, Kimi Code & Antigravity — updates
 - `zhoujianjie1988/research-reader-studio` Star 0 — Local-first Glass-Box Deep Research & Knowledge Studio for Obsidian / Markdown Vaults (Orc
 - `zwbfpm4s7w-afk/antigravity-ios-sideload-fix` Star 0 — Google Antigravity iOS 简体中文汉化 & 未越狱自签修复版 (Chinese zh-CN IPA & Sideload Fix: Google Login c
-- `581iswby-rgb/triplus` Star 0 — Coordinate Antigravity and Codex tasks and monitor usage limits from the CLI, a web dashbo
 - `adv-k24-rikkeiedu/cntt1_aidd_session04_bai6` Star 0 — Thêm tính năng "hạn của việc" cùng Antigravity
 - `afterthougt/orca-antigravity-themes` Star 0 — Unofficial Antigravity-inspired Light and Dark themes for Orca, with matching syntax highl
 - `aiyanye123/antigravity-codex-bridge` Star 0 — Use Antigravity CLI to delegate work to Codex App or Codex CLI.
@@ -7639,7 +7883,6 @@
 - `yangyangrui/antigravity-context-insights` Star 0 — 无简介
 - `yitom486/autumnflow` Star 0 — Desktop & web workbench for any ACP (Agent Client Protocol) coding agent — Codex, Claude C
 - `yocontra/iterm-restore` Star 0 — Auto-resume terminal AI coding agent sessions (agy, claude, codex, omp, pi, opencode, kiro
-- `yogzz/pstack-agy` Star 0 — 无简介
 - `zhixiangshuijiaozzz/antigravity-i` Star 0 — 无简介
 - `zou172866/gemini-lens` Star 0 — 在 Antigravity 中一键检测 Gemini 的模型指纹与能力变化。Local Gemini fingerprinting and capability tracking 
 - `admax12959/himalaya` Star 0 — Antigravity 原生 macOS 伴侣工作台 —— 免 TUN、零修改原版 App 的合规代理直启（支持 Clash/Mihomo/Surge/sing-box）、5 项防
@@ -7711,7 +7954,6 @@
 - `cdpath/rex-durable` Star 0 — Keep coding agents (agy, pi, claude, codex, fx) and programs in your Rex tabs across serve
 - `dmoliveira/my_antigravity` Star 0 — 无简介
 - `dyskhitachi/t3pad` Star 0 — Native iPadOS 26/27 companion for T3 Code: iPad Direct OAuth offline (Cloud Code Antigravi
-- `ethereal-kardia/agent-inbox` Star 0 — Mobile inbox client and local bridge API for AI coding agents (agy / hermes)
 - `fpdy/pstack-agy` Star 0 — pstack port for antigravity
 - `georgesarkis/puffinwatch-engine` Star 0 — PuffinWatch engine: the open-source CLI and agent that tracks what your AI coding tools co
 - `gravityhub-app/gravityhub` Star 0 — Local-First, Zero-Proxy Workspace Orchestrator & Exact Token Accounting Hub for Antigravit
@@ -7780,7 +8022,6 @@
 - `jagathsrujan/engineering-prompt-assistant` Star 0 — A macOS prompt editor for mechanical, aerospace and electronics work across Codex, Claude 
 - `jetdragon111/mecha-shark-companion` Star 0 — Antigravity Live2D (WebGL2) Desktop Companion Overlay
 - `jigarkhwar/harness-bridge` Star 0 — Call Claude Code, Codex and Antigravity (agy) from one another: code review and session tr
-- `jitawangzi/agent-sop` Star 0 — The Enterprise Governance OS for AI Coding Agents (Claude Code, Cursor, Antigravity). Dete
 - `juedouwang/better_agy_swarm` Star 0 — Orchestrate Antigravity, Codex CLI, Claude Code, OpenCode, DSH & Pi on one shared Swarm bo
 - `juliancoffeelab/agyspeak` Star 0 — Turn your antigravity cli into a language learning buddy. Or just a buddy, I guess.
 - `junmystery/antigravity-hub` Star 0 — Dedicated launcher and local micro-proxy for Antigravity & Gemini
@@ -8135,9 +8376,7 @@
 - `ammaster10s/recapai` Star 0 — Local-first 2026 AI Year in Review across Claude, ChatGPT & Codex, Gemini & Antigravity, C
 - `attys-sytta/codex-on-crack-plus` Star 0 — An extended Codex on Crack implementation featuring multi-agent orchestration, independent
 - `bthelen/google-contact-sync-agy` Star 0 — Google contact migration between two accounts.
-- `buktal/pamu` Star 0 — A fast, local-first desktop workbench for Claude Code, Codex, Antigravity, OpenCode, Pi, a
 - `cptjamestiberiouskirk-pixel/trailmark` Star 0 — Shared per-repo handoff notes across Claude Code, Codex, and Antigravity with anti-clobber
-- `csl1997/agent-permission-kit` Star 0 — One agent-permission.toml to manage AI coding agent permissions across Codex, Claude Code,
 - `dtorreci/mas-quirebook` Star 0 — Sovereign Coding-Agent Governance, Handoff & FinOps Multi-Agent System on Bindu Sovereign 
 - `hypogenic-ai/auditing-public-rl-and-post-training-372f-agy` Star 0 — Auditing Public RL and Post-Training Reasoning Traces for Update-Aware Reasoning and Metag
 - `hypogenic-ai/predicting-surprising-emergent-00e4-agy` Star 0 — Predicting Surprising Emergent Behaviors in RL Post-Training: General Foresight Framework 
@@ -8173,7 +8412,6 @@
 - `armandocanals/bb-antigravity` Star 0 — Run bb threads on Google Antigravity through its native ACP server (agy acp)
 - `arthurhguedes/antigravity-usage-dank-widget` Star 0 — Widget de uso e cotas do Google Antigravity (agy) para DankMaterialShell e app standalone
 - `artkeyai/halfdesk` Star 0 — Turn your AI workflows into real apps for your business. A free, open-source desktop app: 
-- `atnojs/antigravity` Star 0 — Contiene todos los repositorios de Hostinger junto a los de Google.
 - `barryallen53/barry-harness` Star 0 — Desktop and CLI harness for chatting with Claude, ChatGPT, Gemini and Antigravity models, 
 - `bbbirkan/jev-subagent-router` Star 0 — Route every AI subagent task to the cheapest model smart enough for it — agy, codex, claud
 - `bbqddt/antigravity-v7-hub` Star 0 — 无简介
@@ -8817,6 +9055,7 @@
 - `htng-dev.antigravity-watcher` Star 暂无 — Fetch Antigravity usage and quota information
 - `hungpixi.antigravity-auto-accept` Star 暂无 — ComarAI Antigravity Extension: Fully automated IDE task execution, Zero-Token Waste archit
 - `hungpixi.antigravity-update-blocker` Star 暂无 — 🛡️ Block Antigravity auto-updates with 3 protection layers: File Lock, Firewall Block, Ho
+- `icjking.antigravity-git-merge` Star 暂无 — WebStorm-style 3-way Git merge conflict resolver for Antigravity IDE, VS Code, Cursor, Win
 - `ideeyn.antigravity-usage` Star 暂无 — Ultra-fast, lightweight, 100% local status bar tracker for Google Antigravity model quotas
 - `ikadzura.antigravity-super-sentinel` Star 暂无 — Live agent dashboard, smart auto-clicker, and session telemetry for Google Antigravity IDE
 - `iml1s.antigravity-for-loop` Star 暂无 — 自動迭代修復循環插件：讓 AI 代理持續執行開發任務直到通過所有測試或達到迭代上限。
