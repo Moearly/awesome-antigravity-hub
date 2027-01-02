@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2027-01-01T10:11:23.574Z",
+  "updatedAt": "2027-01-02T09:34:03.049Z",
   "note": "stars、forks、下载量和 data/history 由每日任务写入。失败时保留原数字，不把缺失写成 0。addedAt 缺省时记为目录建档日 2026-11-29。",
   "items": [
     {
@@ -18,7 +18,7 @@
         "standalone-ide"
       ],
       "version": "1.5.2",
-      "stars": 612,
+      "stars": 613,
       "lastPushedAt": "2027-01-01",
       "license": "MIT",
       "riskFlags": [
@@ -35,7 +35,7 @@
       "unavailable": false,
       "unavailableReason": null,
       "forks": 29,
-      "openIssues": 3,
+      "openIssues": 2,
       "archived": false,
       "topics": [
         "antigravity",
@@ -48,13 +48,13 @@
       ],
       "homepage": null,
       "createdAt": "2026-11-14",
-      "detailCheckedAt": "2027-01-01T10:11:04.604Z",
-      "releaseTag": "v2.0.3",
+      "detailCheckedAt": "2027-01-02T09:33:48.034Z",
+      "releaseTag": "v2.0.5",
       "releaseAt": "2027-01-01",
       "commits30d": 100,
       "commits30dCapped": true,
       "addedAt": "2026-11-29",
-      "openvsxDownloads": 884,
+      "openvsxDownloads": 892,
       "openvsxVersion": "0.2.5"
     },
     {
@@ -89,7 +89,7 @@
       "topics": [],
       "homepage": "https://lumidarin.github.io/agy-capsule-cli/",
       "createdAt": "2026-11-20",
-      "detailCheckedAt": "2027-01-01T10:11:05.870Z",
+      "detailCheckedAt": "2027-01-02T09:33:49.230Z",
       "releaseTag": "v0.2.3",
       "releaseAt": "2026-12-05",
       "commits30d": 32,
@@ -142,7 +142,7 @@
       ],
       "homepage": "https://n2ns.com/projects/antigravity-panel",
       "createdAt": "2025-12-09",
-      "detailCheckedAt": "2027-01-01T10:11:07.036Z",
+      "detailCheckedAt": "2027-01-02T09:33:49.971Z",
       "releaseTag": "v2.10.0",
       "releaseAt": "2026-12-25",
       "commits30d": 31,
@@ -161,7 +161,7 @@
         "standalone-ide"
       ],
       "version": null,
-      "stars": 4887,
+      "stars": 4886,
       "lastPushedAt": "2026-12-27",
       "license": "MIT",
       "riskFlags": [
@@ -181,7 +181,7 @@
       "topics": [],
       "homepage": null,
       "createdAt": "2025-12-08",
-      "detailCheckedAt": "2027-01-01T10:11:08.083Z",
+      "detailCheckedAt": "2027-01-02T09:33:50.757Z",
       "releaseTag": "v2.1.53",
       "releaseAt": "2026-11-12",
       "commits30d": 1,
@@ -241,7 +241,7 @@
       ],
       "homepage": "https://quota-ai.my",
       "createdAt": "2026-06-26",
-      "detailCheckedAt": "2027-01-01T10:11:09.013Z",
+      "detailCheckedAt": "2027-01-02T09:33:51.386Z",
       "releaseTag": "v1.7.1",
       "releaseAt": "2026-10-29",
       "commits30d": 0,
@@ -263,8 +263,8 @@
         "standalone-ide"
       ],
       "version": null,
-      "stars": 1431,
-      "lastPushedAt": "2026-12-29",
+      "stars": 1440,
+      "lastPushedAt": "2027-01-02",
       "license": "GPL-3.0",
       "riskFlags": [
         "pure-local"
@@ -277,8 +277,8 @@
       "verified": true,
       "unavailable": false,
       "unavailableReason": null,
-      "forks": 125,
-      "openIssues": 22,
+      "forks": 126,
+      "openIssues": 16,
       "archived": false,
       "topics": [
         "antigravity",
@@ -301,7 +301,7 @@
       ],
       "homepage": null,
       "createdAt": "2026-10-13",
-      "detailCheckedAt": "2027-01-01T10:11:09.984Z",
+      "detailCheckedAt": "2027-01-02T09:33:52.203Z",
       "releaseTag": "v1.6.7",
       "releaseAt": "2026-12-29",
       "commits30d": 100,
@@ -320,7 +320,7 @@
         "desktop-app"
       ],
       "version": null,
-      "stars": 537,
+      "stars": 538,
       "lastPushedAt": "2026-12-31",
       "license": "MIT",
       "riskFlags": [
@@ -349,7 +349,7 @@
       ],
       "homepage": null,
       "createdAt": "2026-11-14",
-      "detailCheckedAt": "2027-01-01T10:11:10.901Z",
+      "detailCheckedAt": "2027-01-02T09:33:52.947Z",
       "releaseTag": "v1.0.43",
       "releaseAt": "2026-12-31",
       "commits30d": 100,
@@ -368,7 +368,7 @@
         "desktop-app"
       ],
       "version": null,
-      "stars": 28,
+      "stars": 29,
       "lastPushedAt": "2026-12-30",
       "license": "MIT",
       "riskFlags": [
@@ -397,7 +397,7 @@
       ],
       "homepage": null,
       "createdAt": "2026-11-07",
-      "detailCheckedAt": "2027-01-01T10:11:12.000Z",
+      "detailCheckedAt": "2027-01-02T09:33:53.902Z",
       "releaseTag": "v1.6.1",
       "releaseAt": "2026-12-30",
       "commits30d": 11,
@@ -416,7 +416,7 @@
         "desktop-app"
       ],
       "version": "2.34.0",
-      "stars": 8103,
+      "stars": 8096,
       "lastPushedAt": "2026-12-31",
       "license": "MIT",
       "riskFlags": [
@@ -444,7 +444,7 @@
       ],
       "homepage": null,
       "createdAt": "2026-05-25",
-      "detailCheckedAt": "2027-01-01T10:11:12.910Z",
+      "detailCheckedAt": "2027-01-02T09:33:54.527Z",
       "releaseTag": "v2.43.1",
       "releaseAt": "2026-12-24",
       "commits30d": 100,
@@ -463,7 +463,7 @@
         "desktop-app"
       ],
       "version": null,
-      "stars": 3986,
+      "stars": 3983,
       "lastPushedAt": "2026-12-25",
       "license": "MIT",
       "riskFlags": [
@@ -477,7 +477,7 @@
       "verified": true,
       "unavailable": false,
       "unavailableReason": null,
-      "forks": 187,
+      "forks": 188,
       "openIssues": 0,
       "archived": true,
       "topics": [
@@ -489,7 +489,7 @@
       ],
       "homepage": null,
       "createdAt": "2026-05-29",
-      "detailCheckedAt": "2027-01-01T10:11:14.091Z",
+      "detailCheckedAt": "2027-01-02T09:33:55.355Z",
       "releaseTag": "v2.43.0_001",
       "releaseAt": "2026-12-23",
       "commits30d": 38,
@@ -510,7 +510,7 @@
         "cli"
       ],
       "version": null,
-      "stars": 346710,
+      "stars": 347137,
       "lastPushedAt": "2027-01-01",
       "license": "MIT",
       "riskFlags": [
@@ -524,8 +524,8 @@
       "verified": true,
       "unavailable": false,
       "unavailableReason": null,
-      "forks": 30728,
-      "openIssues": 257,
+      "forks": 30762,
+      "openIssues": 258,
       "archived": false,
       "topics": [
         "ai",
@@ -539,7 +539,7 @@
       ],
       "homepage": null,
       "createdAt": "2025-10-09",
-      "detailCheckedAt": "2027-01-01T10:11:14.894Z",
+      "detailCheckedAt": "2027-01-02T09:33:56.135Z",
       "releaseTag": "v7.1.0",
       "releaseAt": "2026-12-12",
       "commits30d": 1,
@@ -560,8 +560,8 @@
         "cli"
       ],
       "version": null,
-      "stars": 56203,
-      "lastPushedAt": "2027-01-01",
+      "stars": 56287,
+      "lastPushedAt": "2027-01-02",
       "license": "MIT",
       "riskFlags": [
         "pure-local"
@@ -574,7 +574,7 @@
       "verified": true,
       "unavailable": false,
       "unavailableReason": null,
-      "forks": 8068,
+      "forks": 8084,
       "openIssues": 18,
       "archived": false,
       "topics": [
@@ -601,9 +601,9 @@
       ],
       "homepage": "https://aaskills.tech/",
       "createdAt": "2026-01-14",
-      "detailCheckedAt": "2027-01-01T10:11:15.637Z",
-      "releaseTag": "v23.9.0",
-      "releaseAt": "2026-12-31",
+      "detailCheckedAt": "2027-01-02T09:33:56.777Z",
+      "releaseTag": "v23.10.0",
+      "releaseAt": "2027-01-02",
       "commits30d": 100,
       "commits30dCapped": true,
       "addedAt": "2026-11-29"
@@ -623,7 +623,7 @@
       ],
       "version": null,
       "stars": 17,
-      "lastPushedAt": "2026-12-31",
+      "lastPushedAt": "2027-01-01",
       "license": "MIT",
       "riskFlags": [
         "pure-local"
@@ -642,7 +642,7 @@
       "topics": [],
       "homepage": "https://github.com/sickn33/antigravity-awesome-skills",
       "createdAt": "2026-01-23",
-      "detailCheckedAt": "2027-01-01T10:11:16.573Z",
+      "detailCheckedAt": "2027-01-02T09:33:57.563Z",
       "releaseTag": null,
       "releaseAt": null,
       "commits30d": 33,
@@ -696,7 +696,7 @@
       ],
       "homepage": "https://github.com/smartworldarafath/Google_Antigravity_Plugins",
       "createdAt": "2026-10-16",
-      "detailCheckedAt": "2027-01-01T10:11:17.606Z",
+      "detailCheckedAt": "2027-01-02T09:33:58.257Z",
       "releaseTag": "v1.1.0",
       "releaseAt": "2026-11-21",
       "commits30d": 3,
@@ -717,7 +717,7 @@
         "cli"
       ],
       "version": null,
-      "stars": 2442,
+      "stars": 2451,
       "lastPushedAt": "2026-12-13",
       "license": "MIT",
       "riskFlags": [
@@ -740,7 +740,7 @@
       ],
       "homepage": "https://github.com/rmyndharis/antigravity-skills",
       "createdAt": "2026-01-17",
-      "detailCheckedAt": "2027-01-01T10:11:18.391Z",
+      "detailCheckedAt": "2027-01-02T09:33:58.919Z",
       "releaseTag": "v2.0.1",
       "releaseAt": "2026-12-13",
       "commits30d": 7,
@@ -816,7 +816,7 @@
       "topics": [],
       "homepage": null,
       "createdAt": "2026-10-27",
-      "detailCheckedAt": "2027-01-01T10:11:19.394Z",
+      "detailCheckedAt": "2027-01-02T09:33:59.701Z",
       "releaseTag": "v1.0.3",
       "releaseAt": "2026-12-17",
       "commits30d": 14,
@@ -855,7 +855,7 @@
       "topics": [],
       "homepage": null,
       "createdAt": "2026-02-13",
-      "detailCheckedAt": "2027-01-01T10:11:20.267Z",
+      "detailCheckedAt": "2027-01-02T09:34:00.407Z",
       "releaseTag": null,
       "releaseAt": null,
       "commits30d": 0,
@@ -899,7 +899,7 @@
       ],
       "homepage": null,
       "createdAt": "2026-03-23",
-      "detailCheckedAt": "2027-01-01T10:11:21.069Z",
+      "detailCheckedAt": "2027-01-02T09:34:01.069Z",
       "releaseTag": "v0.0.3",
       "releaseAt": "2026-03-27",
       "commits30d": 0,
@@ -920,7 +920,7 @@
       ],
       "version": null,
       "stars": 65,
-      "lastPushedAt": "2026-12-28",
+      "lastPushedAt": "2027-01-01",
       "license": "MIT",
       "riskFlags": [
         "pure-local"
@@ -933,8 +933,8 @@
       "verified": true,
       "unavailable": false,
       "unavailableReason": null,
-      "forks": 137,
-      "openIssues": 34,
+      "forks": 138,
+      "openIssues": 35,
       "archived": false,
       "topics": [
         "agent-skills",
@@ -948,7 +948,7 @@
       ],
       "homepage": "https://discord.gg/X3um7vxX8J",
       "createdAt": "2025-11-24",
-      "detailCheckedAt": "2027-01-01T10:11:21.914Z",
+      "detailCheckedAt": "2027-01-02T09:34:01.722Z",
       "releaseTag": null,
       "releaseAt": null,
       "commits30d": 100,
@@ -998,7 +998,7 @@
       ],
       "homepage": "https://www.awesome-antigravity.com/",
       "createdAt": "2025-11-20",
-      "detailCheckedAt": "2027-01-01T10:11:23.072Z",
+      "detailCheckedAt": "2027-01-02T09:34:02.659Z",
       "releaseTag": null,
       "releaseAt": null,
       "addedAt": "2026-11-29",
